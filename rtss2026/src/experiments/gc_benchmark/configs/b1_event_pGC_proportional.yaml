@@ -1,0 +1,53 @@
+%YAML 1.2
+# B1 — microbench base, Event-based scheduler, pGC proportional partition.
+#
+# Runtime env (set by run.sh, NOT in the yaml):
+#   HOLOSCAN_SCHEDULER=event_based
+#
+# Proportional partition (kernel-size ratios from 12288²/10240²/8192²):
+#   Mid1: 31 groups → 62 SMs (47% of 134)
+#   Mid2: 22 groups → 44 SMs (33%)
+#   Mid3: 14 groups → 28 SMs (21%)
+# Total: 67 groups = 134 SMs (8 SMs left over of 142). group_size=2.
+# Source/Sink unpartitioned.
+---
+
+replayer_count: 10000
+
+gc_disabled: false
+
+policy:
+  group_size: 2
+  operator_groups:
+    Mid1: 31
+    Mid2: 22
+    Mid3: 14
+
+Source:
+  matrix_size: 4096
+  num_iterations: 100
+
+Mid1:
+  matrix_size: 12288
+  num_iterations: 1500
+  op_id: 2
+
+Mid2:
+  matrix_size: 10240
+  num_iterations: 1500
+  op_id: 3
+
+Mid3:
+  matrix_size: 8192
+  num_iterations: 1500
+  op_id: 4
+
+Sink:
+  matrix_size: 4096
+  num_iterations: 100
+
+scheduler:
+  worker_thread_number: 5
+  check_recession_period_ms: 0
+  stop_on_deadlock: true
+  stop_on_deadlock_timeout: 500

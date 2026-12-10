@@ -1,0 +1,26 @@
+diff --git a/src/operators/holoviz/holoviz.cpp b/src/operators/holoviz/holoviz.cpp
+--- a/src/operators/holoviz/holoviz.cpp
++++ b/src/operators/holoviz/holoviz.cpp
+@@ -18,6 +18,7 @@
+ #include "holoscan/operators/holoviz/holoviz.hpp"
+ 
+ #include <cuda_runtime.h>
++#include <nvtx3/nvToolsExt.h>
+ 
+ #include <algorithm>
+@@ -2087,6 +2088,16 @@
+ 
+   viz::End();
+ 
++  // Experiment-only opt-in: drain exactly the CUDA stream selected above.
++  // A primary-context or device-wide fence is invalid when a complementary
++  // Green Context continuously submits memory-hammer work.
++  if (std::getenv("HOLOSCAN_SYNC_HOLOVIZ_STREAM_AT_OP_END")) {
++    nvtxRangePushA("app_stream_sync:holoviz");
++    HOLOSCAN_CUDA_CALL_THROW_ERROR(cudaStreamSynchronize(cuda_stream),
++                                   "Failed to synchronize Holoviz CUDA stream");
++    nvtxRangePop();
++  }
++
+   // check if the render buffer should be output
+   if (render_buffer_output_enabled_) {

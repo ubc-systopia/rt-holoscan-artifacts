@@ -1,0 +1,15 @@
+diff --git a/modules/holoviz/thirdparty/imgui/CMakeLists.txt b/modules/holoviz/thirdparty/imgui/CMakeLists.txt
+--- a/modules/holoviz/thirdparty/imgui/CMakeLists.txt
++++ b/modules/holoviz/thirdparty/imgui/CMakeLists.txt
+@@ -61,1 +61,1 @@
+-add_library(holoscan::viz::imgui ALIAS holoviz_imgui)
++add_library(rtss_holoviz::viz::imgui ALIAS holoviz_imgui)
+diff --git a/modules/holoviz/src/CMakeLists.txt b/modules/holoviz/src/CMakeLists.txt
+--- a/modules/holoviz/src/CMakeLists.txt
++++ b/modules/holoviz/src/CMakeLists.txt
+@@ -24,1 +24,1 @@
+-add_library(holoscan::viz ALIAS ${PROJECT_NAME})
++add_library(rtss_holoviz::viz ALIAS ${PROJECT_NAME})
+@@ -105,1 +105,1 @@
+-        holoscan::viz::imgui
++        rtss_holoviz::viz::imgui

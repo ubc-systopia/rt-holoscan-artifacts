@@ -1,0 +1,189 @@
+%YAML 1.2
+# Table VII row (ii): fixed partition selected by exhaustive RTA using
+# concurrent-CPU and memory-contention GPU profiles.
+# SMs: [4, 2, 2, 26, 54, 48, 6]; paper WCRT: 642.193 ms.
+---
+extensions:
+  - /opt/nvidia/holoscan/lib/libgxf_pinned_host_allocator.so
+
+source: "replayer"
+gc_disabled: false
+
+policy:
+  group_size: 2
+  operator_groups:
+    plax_cham_pre: 2
+    aortic_ste_pre: 1
+    b_mode_pers_pre: 1
+    plax_inference: 13
+    aortic_inference: 27
+    bmode_inference: 24
+    multiai_postprocessor: 3
+
+replayer:
+  basename: "icardio_input1"
+  frame_rate: 60
+  repeat: true
+  # Pace the source to the recorded frame rate.  On faster x86 hosts an
+  # unpaced headless run can outrun Holoviz fence reclamation and exhaust host
+  # memory before the bounded queues apply backpressure.
+  realtime: true
+  count: 20000
+
+record_type: "none"
+
+aja:
+  width: 1920
+  height: 1080
+  rdma: true
+  enable_overlay: false
+
+plax_cham_pre:
+  out_tensor_name: plax_cham_pre_proc
+  out_dtype: "float32"
+  resize_width: 320
+  resize_height: 320
+
+aortic_ste_pre:
+  out_tensor_name: aortic_pre_proc
+  out_dtype: "float32"
+  resize_width: 300
+  resize_height: 300
+
+b_mode_pers_pre:
+  out_tensor_name: bmode_pre_proc
+  out_dtype: "float32"
+  resize_width: 320
+  resize_height: 240
+
+plax_inference:
+  backend: "trt"
+  pre_processor_map:
+    "plax_chamber": ["plax_cham_pre_proc"]
+  inference_map:
+    "plax_chamber": "plax_cham_infer"
+  in_tensor_names: ["plax_cham_pre_proc"]
+  out_tensor_names: ["plax_cham_infer"]
+  parallel_inference: false
+  infer_on_cpu: false
+  enable_fp16: false
+  input_on_cuda: true
+  output_on_cuda: true
+  transmit_on_cuda: true
+  is_engine_path: false
+
+aortic_inference:
+  backend: "trt"
+  pre_processor_map:
+    "aortic_stenosis": ["aortic_pre_proc"]
+  inference_map:
+    "aortic_stenosis": "aortic_infer"
+  in_tensor_names: ["aortic_pre_proc"]
+  out_tensor_names: ["aortic_infer"]
+  parallel_inference: false
+  infer_on_cpu: false
+  enable_fp16: false
+  input_on_cuda: true
+  output_on_cuda: true
+  transmit_on_cuda: true
+  is_engine_path: false
+
+bmode_inference:
+  backend: "trt"
+  pre_processor_map:
+    "bmode_perspective": ["bmode_pre_proc"]
+  inference_map:
+    "bmode_perspective": "bmode_infer"
+  in_tensor_names: ["bmode_pre_proc"]
+  out_tensor_names: ["bmode_infer"]
+  parallel_inference: false
+  infer_on_cpu: false
+  enable_fp16: false
+  input_on_cuda: true
+  output_on_cuda: true
+  transmit_on_cuda: true
+  is_engine_path: false
+
+multiai_postprocessor:
+  process_operations:
+    "plax_cham_infer": ["max_per_channel_scaled"]
+  processed_map:
+    "plax_cham_infer": "plax_chamber_processed"
+  in_tensor_names: ["plax_cham_infer", "aortic_infer", "bmode_infer"]
+  out_tensor_names: ["plax_chamber_processed"]
+  transmit_on_cuda: true
+
+visualizer_icardio:
+  in_tensor_names: ["plax_chamber_processed"]
+  out_tensor_names: ["keypoints", "keyarea_1", "keyarea_2",
+                 "keyarea_3", "keyarea_4", "keyarea_5", "lines", "logo"]
+  input_on_cuda: true
+
+holoviz:
+  tensors:
+    - name: ''
+      type: color
+      priority: 0
+    - name: logo
+      type: color
+      priority: 0
+      opacity: 0.5
+    - name: keyarea_1
+      type: ovals
+      color: [1.0, 0.0, 0.0, 1.0]
+      line_width: 4
+      opacity: 0.7
+      priority: 2
+    - name: keyarea_2
+      type: ovals
+      color: [0.0, 1.0, 0.0, 1.0]
+      line_width: 4
+      opacity: 0.7
+      priority: 2
+    - name: keyarea_3
+      type: ovals
+      color: [0.0, 1.0, 1.0, 1.0]
+      line_width: 4
+      opacity: 0.7
+      priority: 2
+    - name: keyarea_4
+      type: ovals
+      color: [1.0, 0.5, 0.5, 1.0]
+      line_width: 4
+      opacity: 0.7
+      priority: 2
+    - name: keyarea_5
+      type: ovals
+      color: [1.0, 0.0, 1.0, 1.0]
+      line_width: 4
+      opacity: 0.7
+      priority: 2
+    - name: keypoints
+      type: crosses
+      line_width: 4
+      color: [1.0, 1.0, 1.0, 1.0]
+      priority: 3
+    - name: lines
+      type: line_strip
+      line_width: 1
+      color: [1.0, 1.0, 0.0, 1.0]
+      priority: 1
+  window_title: "Multi AI Inference"
+  width: 320
+  height: 320
+  use_exclusive_display: false
+  headless: true
+
+recorder_format_converter:
+  in_dtype: "rgba8888"
+  out_dtype: "rgb888"
+
+recorder:
+  directory: "/tmp"
+  basename: "tensor"
+
+scheduler:
+  worker_thread_number: 8
+  check_recession_period_ms: 0
+  stop_on_deadlock: true
+  stop_on_deadlock_timeout: 30000

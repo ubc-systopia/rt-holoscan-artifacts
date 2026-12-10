@@ -1,0 +1,50 @@
+{
+  "files": [
+    {
+      "bytes": 185437703,
+      "kind": "nsys-rep",
+      "path": "profile_paper_event_pGC_memory_contention_seed1.nsys-rep",
+      "sha256": "320f8b8f9f9399afe35551b20bcd865aabebc36b6ac5766f86cc57b2d8f4f728"
+    },
+    {
+      "bytes": 465145856,
+      "kind": "sqlite",
+      "path": "profile_paper_event_pGC_memory_contention_seed1.sqlite",
+      "sha256": "30ed3db5d8a92f36349ca82a53bd5159dc2169c28a8b17d868fd690604a6f153"
+    },
+    {
+      "bytes": 185799824,
+      "kind": "nsys-rep",
+      "path": "profile_paper_event_pGC_memory_contention_seed2.nsys-rep",
+      "sha256": "36188aa6e3f790c79327f8656784b1a50971dfb8ead88b49dfe0fb01e5040bcc"
+    },
+    {
+      "bytes": 465203200,
+      "kind": "sqlite",
+      "path": "profile_paper_event_pGC_memory_contention_seed2.sqlite",
+      "sha256": "f271d1761392c73a4219c75b000565120b011b6b43422f0cada40a983f1f0333"
+    },
+    {
+      "bytes": 185425674,
+      "kind": "nsys-rep",
+      "path": "profile_paper_event_pGC_memory_contention_seed3.nsys-rep",
+      "sha256": "1149f4c6e14ac8c91c8d841ac7c9896af72d934712b131e9aad2b9d476d535bc"
+    },
+    {
+      "bytes": 465137664,
+      "kind": "sqlite",
+      "path": "profile_paper_event_pGC_memory_contention_seed3.sqlite",
+      "sha256": "8a390c69afcb1df52635de80b58ed7f34aa49db96570f741507846748c9501af"
+    }
+  ],
+  "frames_per_profile": 5000,
+  "profile_pairs": 3,
+  "raw_kinds": [
+    "sqlite",
+    "nsys-rep"
+  ],
+  "results_directory": "results_philip_memory_partition_20260816_v2",
+  "run_id": "revision_final_partition_memory_wcets",
+  "schema": 2,
+  "total_bytes": 1952149921
+}

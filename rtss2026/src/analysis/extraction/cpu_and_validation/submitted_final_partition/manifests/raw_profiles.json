@@ -1,0 +1,68 @@
+{
+  "dataset": "compact-sqlite-v1",
+  "files": [
+    {
+      "bytes": 794624,
+      "kind": "sqlite",
+      "path": "profile_paper_event_nGC_seed1.sqlite",
+      "sha256": "c826325e93d02a033e83d598d767640f8f8c554bab0716eed18acfa589f7c4c9"
+    },
+    {
+      "bytes": 794624,
+      "kind": "sqlite",
+      "path": "profile_paper_event_nGC_seed2.sqlite",
+      "sha256": "92ee8be7731a80bbf9c95265d37424b7c475babf580206d86fc61f4a78205634"
+    },
+    {
+      "bytes": 794624,
+      "kind": "sqlite",
+      "path": "profile_paper_event_nGC_seed3.sqlite",
+      "sha256": "19d9a8cc15e39e785bc39919043e8d3b337d0b411ec0951b9acd16f93198fac3"
+    },
+    {
+      "bytes": 794624,
+      "kind": "sqlite",
+      "path": "profile_paper_event_pGC_alg_v2_seed1.sqlite",
+      "sha256": "5d7a87a764867c5dbe315c02bfae7518f30c952057b96fccbcc7f188dabe83c9"
+    },
+    {
+      "bytes": 794624,
+      "kind": "sqlite",
+      "path": "profile_paper_event_pGC_alg_v2_seed2.sqlite",
+      "sha256": "9a58c641f3d32781ff2713b353b920b32837af5000db69995b8a521095e38061"
+    },
+    {
+      "bytes": 794624,
+      "kind": "sqlite",
+      "path": "profile_paper_event_pGC_alg_v2_seed3.sqlite",
+      "sha256": "24080cc557e2bc64eb0cac6f8aaa6e4afac2963b151f0e9de67f7c61a2f6a61c"
+    },
+    {
+      "bytes": 794624,
+      "kind": "sqlite",
+      "path": "profile_paper_event_pGC_handpicked_seed1.sqlite",
+      "sha256": "7e661ae9c4073fb961c3f5b907b40e35edee79e0dd6b1e6c3e4877658713396f"
+    },
+    {
+      "bytes": 794624,
+      "kind": "sqlite",
+      "path": "profile_paper_event_pGC_handpicked_seed2.sqlite",
+      "sha256": "b6d37e0a4149aecf30cf4d12e40f6925b7e804602b1b66c1b45cf2365b7e113a"
+    },
+    {
+      "bytes": 794624,
+      "kind": "sqlite",
+      "path": "profile_paper_event_pGC_handpicked_seed3.sqlite",
+      "sha256": "8fb536b07da82f247a7edeb2b09200c89a5f93b34d9df64949a58094d7f1eb81"
+    }
+  ],
+  "frames_per_profile": 5000,
+  "profile_pairs": 9,
+  "raw_kinds": [
+    "sqlite"
+  ],
+  "results_directory": "results",
+  "run_id": "submitted_final_partition_validation",
+  "schema": 2,
+  "total_bytes": 7151616
+}

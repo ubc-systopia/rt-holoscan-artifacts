@@ -1,0 +1,22 @@
+diff --git a/modules/holoviz/src/layers/geometry_layer.cpp b/modules/holoviz/src/layers/geometry_layer.cpp
+--- a/modules/holoviz/src/layers/geometry_layer.cpp
++++ b/modules/holoviz/src/layers/geometry_layer.cpp
+@@ -431,6 +431,7 @@
+       const CUstream stream = cuda_service->select_cuda_stream(primitive.cuda_stream_);
+       impl_->vertex_buffer_->begin_access_with_cuda(stream);
+ 
++      {
+       UniqueAsyncCUdeviceptr tmp_src_device_ptr;
+       CUdeviceptr src_device_ptr;
+ 
+@@ -463,6 +464,11 @@
+           stream);
+ 
+       impl_->vertex_buffer_->end_access_with_cuda(stream);
++      }  // enqueue temporary async free before recording the completion event
++
++      // Holoviz may select an internal primary-context stream. Propagate its
++      // completion back to the operator's external stream before compute returns.
++      CudaService::sync_with_selected_stream(primitive.cuda_stream_, stream);
+     }
+   }

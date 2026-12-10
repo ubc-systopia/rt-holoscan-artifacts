@@ -1,0 +1,33 @@
+{
+	"application": {
+		"name": "Microbench App",
+		"authors": [
+			{
+				"name": "GC Review",
+				"affiliation": "Research"
+			}
+		],
+		"language": "C++",
+		"version": "0.1",
+		"changelog": {
+			"0.1": "Initial: 5-op fan-in DAG for Green Context microbenchmarks"
+		},
+		"holoscan_sdk": {
+			"minimum_required_version": "3.6.0",
+			"tested_versions": [
+				"3.6.0"
+			]
+		},
+		"platforms": [
+			"x86_64",
+			"aarch64"
+		],
+		"tags": ["Microbenchmark", "Green Context", "GPU"],
+		"ranking": 4,
+		"requirements": {},
+		"run": {
+			"command": "<holohub_app_bin>/microbench_app",
+			"workdir": "holohub_app_bin"
+		}
+	}
+}

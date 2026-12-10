@@ -1,0 +1,31 @@
+*
+!src/
+!src/applications/
+!src/applications/**
+!src/experiments/
+!src/experiments/**
+!src/experiments/figure_8/
+!src/experiments/figure_8/cuda_host_contention.cu
+!src/experiments/figure_8/requirements.lock
+!src/experiments/figure_8/run_figure_8.py
+!src/analysis/
+!src/analysis/extraction/
+!src/analysis/extraction/compact_sqlite.py
+!src/analysis/extraction/compact_captured_profile.py
+!src/analysis/extraction/gpu/
+!src/analysis/extraction/gpu/memory_contention_sm_sweep/
+!src/analysis/extraction/gpu/memory_contention_sm_sweep/matrix.py
+!run.sh
+!container/
+!container/Dockerfile
+!container/capture.inc
+!container/build_applications.sh
+!container/prepare_base.sh
+!container/holoscan_patches/
+!container/holoscan_patches/**
+
+# Host-side analysis may create these ignored files. They are not image inputs
+# and must not invalidate an otherwise reusable experiment image.
+**/__pycache__/
+**/*.pyc
+**/.DS_Store

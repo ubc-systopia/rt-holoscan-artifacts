@@ -1,0 +1,35 @@
+{
+  "figures": {
+    "figure_2.png": {
+      "paper_sha256": "d011d4f41d6b11f5080d0460c2f7bcf933692ea348024adbb8418cdba469fc74",
+      "verification": "byte"
+    },
+    "figure_3.png": {
+      "paper_sha256": "3bb090afe0fbf41e94b68ec91bac91745d3944b52294c78945e6b4fedb820ce4",
+      "verification": "byte"
+    },
+    "figure_4.png": {
+      "paper_sha256": "2c41f87e8fec3e665c75680dec156033490e0d878c8a324f7be7b60e65905ca9",
+      "verification": "byte"
+    },
+    "figure_7.png": {
+      "height": 1671,
+      "paper_pixel_mode": "RGBA",
+      "paper_pixel_sha256": "af7a359ea8f505c2dbc77e624140a952cfac7b5c0a53cd3bfcd3af73747f411b",
+      "paper_sha256": "d0f28c60e243a57ea35303b1167c2b7c4f03f992c6d403cb6043aae6a1155578",
+      "verification": "decoded-pixel",
+      "width": 2551
+    },
+    "figure_8a.png": {
+      "height": 2520,
+      "verification": "measurement",
+      "width": 4320
+    },
+    "figure_8b.png": {
+      "height": 2520,
+      "verification": "measurement",
+      "width": 4320
+    }
+  },
+  "schema": 1
+}

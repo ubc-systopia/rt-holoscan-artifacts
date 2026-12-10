@@ -1,0 +1,46 @@
+%YAML 1.2
+# B1 — microbench base, Event-based scheduler, nGC (no Green Context).
+#
+# Runtime env (set by run.sh, NOT in the yaml):
+#   HOLOSCAN_SCHEDULER=event_based
+#
+# 5 worker threads in scheduler (one per op: Source + 3 Mids + Sink).
+# replayer_count is patched per-seed by run.sh via sed.
+---
+
+replayer_count: 10000
+
+gc_disabled: true
+
+policy:
+  group_size: 2
+  operator_groups: {}
+
+Source:
+  matrix_size: 4096
+  num_iterations: 100
+
+Mid1:
+  matrix_size: 12288
+  num_iterations: 1500
+  op_id: 2
+
+Mid2:
+  matrix_size: 10240
+  num_iterations: 1500
+  op_id: 3
+
+Mid3:
+  matrix_size: 8192
+  num_iterations: 1500
+  op_id: 4
+
+Sink:
+  matrix_size: 4096
+  num_iterations: 100
+
+scheduler:
+  worker_thread_number: 5
+  check_recession_period_ms: 0
+  stop_on_deadlock: true
+  stop_on_deadlock_timeout: 500

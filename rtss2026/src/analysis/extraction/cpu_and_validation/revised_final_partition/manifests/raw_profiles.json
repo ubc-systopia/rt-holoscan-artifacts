@@ -1,0 +1,32 @@
+{
+  "dataset": "compact-sqlite-v1",
+  "files": [
+    {
+      "bytes": 794624,
+      "kind": "sqlite",
+      "path": "profile_paper_event_pGC_memory_contention_seed1.sqlite",
+      "sha256": "be8c8d200b86d4ba334e82b2333cd7ee2ebae78a50d482edbf77983b17586c93"
+    },
+    {
+      "bytes": 794624,
+      "kind": "sqlite",
+      "path": "profile_paper_event_pGC_memory_contention_seed2.sqlite",
+      "sha256": "0756401ce55835fddf40d5461c95b54e38538c683a9c088e2e39d0b7d50e3efb"
+    },
+    {
+      "bytes": 794624,
+      "kind": "sqlite",
+      "path": "profile_paper_event_pGC_memory_contention_seed3.sqlite",
+      "sha256": "47b465e607cdd71b875548a1a1bd931366573e89859aa7ece0c23af74757c186"
+    }
+  ],
+  "frames_per_profile": 5000,
+  "profile_pairs": 3,
+  "raw_kinds": [
+    "sqlite"
+  ],
+  "results_directory": "results_philip_memory_partition_20260816_v2",
+  "run_id": "revision_final_partition_memory_wcets",
+  "schema": 2,
+  "total_bytes": 2383872
+}

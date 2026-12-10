@@ -1,0 +1,122 @@
+{
+  "files": [
+    {
+      "bytes": 184756495,
+      "kind": "nsys-rep",
+      "path": "profile_paper_event_nGC_seed1.nsys-rep",
+      "sha256": "baf22f34b69dce605347020fbbb9d0129660d402dcfe62c16fc2500e441e28a9"
+    },
+    {
+      "bytes": 464691200,
+      "kind": "sqlite",
+      "path": "profile_paper_event_nGC_seed1.sqlite",
+      "sha256": "af488b1e7f77129131c5b9985dcbb4f613f2df93109f72ebbc3a641d038461c3"
+    },
+    {
+      "bytes": 184839315,
+      "kind": "nsys-rep",
+      "path": "profile_paper_event_nGC_seed2.nsys-rep",
+      "sha256": "b81ba33bb90a2a05159080931172e424b45e11b748ebbf34fca84084bedd9ba6"
+    },
+    {
+      "bytes": 464756736,
+      "kind": "sqlite",
+      "path": "profile_paper_event_nGC_seed2.sqlite",
+      "sha256": "f01da8a23e4f9e2f5b66a9936f828b830cc72057ff50543d6218e62f5dc99738"
+    },
+    {
+      "bytes": 185070584,
+      "kind": "nsys-rep",
+      "path": "profile_paper_event_nGC_seed3.nsys-rep",
+      "sha256": "31c0e4f2931611d37058227471e43a707ace35b89bc37a6bad96ef9893337eab"
+    },
+    {
+      "bytes": 464838656,
+      "kind": "sqlite",
+      "path": "profile_paper_event_nGC_seed3.sqlite",
+      "sha256": "8609a5aacb558568566ea666a1c4e10c8dc5c0513305a773e654d6295520f8d5"
+    },
+    {
+      "bytes": 185469441,
+      "kind": "nsys-rep",
+      "path": "profile_paper_event_pGC_alg_v2_seed1.nsys-rep",
+      "sha256": "3d918121074933b973d62b7d2c14faeb433bf86ae335d11d4cea66e042ad0148"
+    },
+    {
+      "bytes": 465240064,
+      "kind": "sqlite",
+      "path": "profile_paper_event_pGC_alg_v2_seed1.sqlite",
+      "sha256": "c23821b99a746274f00dd824106aa0c4f4c7a4d52754280ac96c53b1d68cef69"
+    },
+    {
+      "bytes": 185116355,
+      "kind": "nsys-rep",
+      "path": "profile_paper_event_pGC_alg_v2_seed2.nsys-rep",
+      "sha256": "04904e51fc3a723cb9c9d4cb736080a6cb5221510e8a48ed7dc13bcb8391e0fb"
+    },
+    {
+      "bytes": 465145856,
+      "kind": "sqlite",
+      "path": "profile_paper_event_pGC_alg_v2_seed2.sqlite",
+      "sha256": "54db41aaca7fbdddecce729c93b57f15a830045d28bd92635c65152888902e6d"
+    },
+    {
+      "bytes": 185573065,
+      "kind": "nsys-rep",
+      "path": "profile_paper_event_pGC_alg_v2_seed3.nsys-rep",
+      "sha256": "9a25cf3fdc6729902e106d6d3e0d1f82b7bb2ad6cc2dc7cee294f8ca0a06b123"
+    },
+    {
+      "bytes": 465137664,
+      "kind": "sqlite",
+      "path": "profile_paper_event_pGC_alg_v2_seed3.sqlite",
+      "sha256": "7213ddeb2b6aa2e8f1cb03cc07127fe2b374789c775f3fbd82a7dc85d818046c"
+    },
+    {
+      "bytes": 185043119,
+      "kind": "nsys-rep",
+      "path": "profile_paper_event_pGC_handpicked_seed1.nsys-rep",
+      "sha256": "ef75f4a513da5e7562297d2871b0adc7bdd06d0e2e05e764619486d316ea07ff"
+    },
+    {
+      "bytes": 464973824,
+      "kind": "sqlite",
+      "path": "profile_paper_event_pGC_handpicked_seed1.sqlite",
+      "sha256": "deef3e27158513e95ba93262b7a2403541f805c4701a79f56bbcf43dd7bf5af3"
+    },
+    {
+      "bytes": 185011023,
+      "kind": "nsys-rep",
+      "path": "profile_paper_event_pGC_handpicked_seed2.nsys-rep",
+      "sha256": "2e570ecc85e6244b5b0d4ad1b0af936b652993bda9424b106c208769ced6c7af"
+    },
+    {
+      "bytes": 464891904,
+      "kind": "sqlite",
+      "path": "profile_paper_event_pGC_handpicked_seed2.sqlite",
+      "sha256": "8ff426124cc6da8eafec60bf287b20aa52f31ef58b21c8464a77b86490b945e2"
+    },
+    {
+      "bytes": 185296240,
+      "kind": "nsys-rep",
+      "path": "profile_paper_event_pGC_handpicked_seed3.nsys-rep",
+      "sha256": "49691049c945f260b4346b88c89dc0580d9e161c2d2325c7f9b12bbf1fbe309e"
+    },
+    {
+      "bytes": 464990208,
+      "kind": "sqlite",
+      "path": "profile_paper_event_pGC_handpicked_seed3.sqlite",
+      "sha256": "87018b918881da269de363a88f0b8770c088f3b11802dcb2679ff4666265a4f7"
+    }
+  ],
+  "frames_per_profile": 5000,
+  "profile_pairs": 9,
+  "raw_kinds": [
+    "sqlite",
+    "nsys-rep"
+  ],
+  "results_directory": "results",
+  "run_id": "submitted_final_partition_validation",
+  "schema": 2,
+  "total_bytes": 5850841749
+}

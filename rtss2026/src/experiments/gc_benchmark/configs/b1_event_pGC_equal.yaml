@@ -1,0 +1,50 @@
+%YAML 1.2
+# B1 — microbench base, Event-based scheduler, pGC equal partition.
+#
+# Runtime env (set by run.sh, NOT in the yaml):
+#   HOLOSCAN_SCHEDULER=event_based
+#
+# Equal-share strawman: 23 groups × group_size=2 = 46 SMs per Mid.
+# Total = 3 × 46 = 138 SMs allocated to Mids (Source/Sink not partitioned).
+# Under Event, 3 Mids dispatch concurrently → contention shows up here.
+---
+
+replayer_count: 10000
+
+gc_disabled: false
+
+policy:
+  group_size: 2
+  operator_groups:
+    Mid1: 23
+    Mid2: 23
+    Mid3: 23
+
+Source:
+  matrix_size: 4096
+  num_iterations: 100
+
+Mid1:
+  matrix_size: 12288
+  num_iterations: 1500
+  op_id: 2
+
+Mid2:
+  matrix_size: 10240
+  num_iterations: 1500
+  op_id: 3
+
+Mid3:
+  matrix_size: 8192
+  num_iterations: 1500
+  op_id: 4
+
+Sink:
+  matrix_size: 4096
+  num_iterations: 100
+
+scheduler:
+  worker_thread_number: 5
+  check_recession_period_ms: 0
+  stop_on_deadlock: true
+  stop_on_deadlock_timeout: 500

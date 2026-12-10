@@ -1,0 +1,5677 @@
+{
+  "compact_bytes": 4793622528,
+  "format": "rtss2026-compact-sqlite-v1",
+  "profiles": 190,
+  "receipts": [
+    {
+      "compact": "controlled_gc/profile_b1_event_nGC_seed0.sqlite",
+      "compact_bytes": 10858496,
+      "compact_sha256": "33ad7a34aebb7df0308c4119e46a71857766ec3dcc0e47d518760fe8d167ba55",
+      "elapsed_seconds": 0.398,
+      "family": "controlled_gc",
+      "source": "controlled_gc/profile_b1_event_nGC_seed0.sqlite",
+      "source_bytes": 31084544,
+      "source_sha256": "4b092019d158cf9d4fea57b375030729b6c8ba0e963b80daf4de6df943786adc",
+      "tables": {
+        "CUPTI_ACTIVITY_KIND_KERNEL": {
+          "compact": 50000,
+          "source": 50000
+        },
+        "NVTX_EVENTS": {
+          "compact": 100000,
+          "source": 200045
+        },
+        "StringIds": {
+          "compact": 134,
+          "source": 134
+        }
+      }
+    },
+    {
+      "compact": "controlled_gc/profile_b1_event_nGC_seed1.sqlite",
+      "compact_bytes": 10862592,
+      "compact_sha256": "6a20734f7b316965bdbd49bb1501945bac2eed1c48c9015c8b196978513bdaa1",
+      "elapsed_seconds": 0.809,
+      "family": "controlled_gc",
+      "source": "controlled_gc/profile_b1_event_nGC_seed1.sqlite",
+      "source_bytes": 31088640,
+      "source_sha256": "6eb70225c1c9b42ae900a7354a737bc45122b4cbe4e82ddd3c2c380b07a1f4d6",
+      "tables": {
+        "CUPTI_ACTIVITY_KIND_KERNEL": {
+          "compact": 50000,
+          "source": 50000
+        },
+        "NVTX_EVENTS": {
+          "compact": 100000,
+          "source": 200045
+        },
+        "StringIds": {
+          "compact": 134,
+          "source": 134
+        }
+      }
+    },
+    {
+      "compact": "controlled_gc/profile_b1_event_nGC_seed2.sqlite",
+      "compact_bytes": 10858496,
+      "compact_sha256": "d90a7df14836b1650810d002d70f2a525997ebc2cda4b2169a8c1fde23f0aced",
+      "elapsed_seconds": 0.917,
+      "family": "controlled_gc",
+      "source": "controlled_gc/profile_b1_event_nGC_seed2.sqlite",
+      "source_bytes": 31088640,
+      "source_sha256": "64c1bde58dcb6ea0c7491df216e538d0ca6e424142d6e638be532ef79d2f43e5",
+      "tables": {
+        "CUPTI_ACTIVITY_KIND_KERNEL": {
+          "compact": 50000,
+          "source": 50000
+        },
+        "NVTX_EVENTS": {
+          "compact": 100000,
+          "source": 200045
+        },
+        "StringIds": {
+          "compact": 134,
+          "source": 134
+        }
+      }
+    },
+    {
+      "compact": "controlled_gc/profile_b1_event_pGC_equal_seed0.sqlite",
+      "compact_bytes": 10887168,
+      "compact_sha256": "c0a6b510b9376a78d990880bc802816482fc092ad3040a700166225a2cf7fe23",
+      "elapsed_seconds": 0.938,
+      "family": "controlled_gc",
+      "source": "controlled_gc/profile_b1_event_pGC_equal_seed0.sqlite",
+      "source_bytes": 31150080,
+      "source_sha256": "c4dc310d87d25c4d78035c1b45be73050c80e3b111c08b4fe120ba873698acba",
+      "tables": {
+        "CUPTI_ACTIVITY_KIND_KERNEL": {
+          "compact": 50000,
+          "source": 50000
+        },
+        "NVTX_EVENTS": {
+          "compact": 100000,
+          "source": 200045
+        },
+        "StringIds": {
+          "compact": 142,
+          "source": 142
+        }
+      }
+    },
+    {
+      "compact": "controlled_gc/profile_b1_event_pGC_equal_seed1.sqlite",
+      "compact_bytes": 10891264,
+      "compact_sha256": "b15f7c5d6259d919f4325273800c85098dbb9675ac13c06f23c95058ec8d6806",
+      "elapsed_seconds": 0.917,
+      "family": "controlled_gc",
+      "source": "controlled_gc/profile_b1_event_pGC_equal_seed1.sqlite",
+      "source_bytes": 31150080,
+      "source_sha256": "72017fe9e82bc6e8fff859a8a15acc53384148ab67f98ef6d646844237f5fa56",
+      "tables": {
+        "CUPTI_ACTIVITY_KIND_KERNEL": {
+          "compact": 50000,
+          "source": 50000
+        },
+        "NVTX_EVENTS": {
+          "compact": 100000,
+          "source": 200045
+        },
+        "StringIds": {
+          "compact": 142,
+          "source": 142
+        }
+      }
+    },
+    {
+      "compact": "controlled_gc/profile_b1_event_pGC_equal_seed2.sqlite",
+      "compact_bytes": 10891264,
+      "compact_sha256": "e9ddbef5b12bed4058d0ed24cb89025d6f4eb6f7a43e18371e142fb836c5bf44",
+      "elapsed_seconds": 0.914,
+      "family": "controlled_gc",
+      "source": "controlled_gc/profile_b1_event_pGC_equal_seed2.sqlite",
+      "source_bytes": 31145984,
+      "source_sha256": "d3f2b760003820e07e5ac96bf474ba33f88303816890b57c2070c08ee5fd188b",
+      "tables": {
+        "CUPTI_ACTIVITY_KIND_KERNEL": {
+          "compact": 50000,
+          "source": 50000
+        },
+        "NVTX_EVENTS": {
+          "compact": 100000,
+          "source": 200045
+        },
+        "StringIds": {
+          "compact": 142,
+          "source": 142
+        }
+      }
+    },
+    {
+      "compact": "controlled_gc/profile_b1_event_pGC_proportional_seed0.sqlite",
+      "compact_bytes": 10891264,
+      "compact_sha256": "0cccade8be167983811c48bde2958e39924382df2fafe9d91c91bfce9cbe4a27",
+      "elapsed_seconds": 0.888,
+      "family": "controlled_gc",
+      "source": "controlled_gc/profile_b1_event_pGC_proportional_seed0.sqlite",
+      "source_bytes": 31141888,
+      "source_sha256": "7a3b017fb15a2fc1dbf1e4a1798a39c90a3d7b77b842680ef444fefb51245886",
+      "tables": {
+        "CUPTI_ACTIVITY_KIND_KERNEL": {
+          "compact": 50000,
+          "source": 50000
+        },
+        "NVTX_EVENTS": {
+          "compact": 100000,
+          "source": 200045
+        },
+        "StringIds": {
+          "compact": 142,
+          "source": 142
+        }
+      }
+    },
+    {
+      "compact": "controlled_gc/profile_b1_event_pGC_proportional_seed1.sqlite",
+      "compact_bytes": 10891264,
+      "compact_sha256": "a5acab65a28b63fd494b288a889c50b64d5f53e3a5779919c7a066ab0ffb1c9c",
+      "elapsed_seconds": 0.903,
+      "family": "controlled_gc",
+      "source": "controlled_gc/profile_b1_event_pGC_proportional_seed1.sqlite",
+      "source_bytes": 31145984,
+      "source_sha256": "9538a922879764d81ee39190b146004345754a0a33376330509f7a689aad40d8",
+      "tables": {
+        "CUPTI_ACTIVITY_KIND_KERNEL": {
+          "compact": 50000,
+          "source": 50000
+        },
+        "NVTX_EVENTS": {
+          "compact": 100000,
+          "source": 200045
+        },
+        "StringIds": {
+          "compact": 142,
+          "source": 142
+        }
+      }
+    },
+    {
+      "compact": "controlled_gc/profile_b1_event_pGC_proportional_seed2.sqlite",
+      "compact_bytes": 10887168,
+      "compact_sha256": "c1e47f3e90e12182d8f3b325829340fff8c8da7b3c13cf3873eb9567d9e18927",
+      "elapsed_seconds": 0.863,
+      "family": "controlled_gc",
+      "source": "controlled_gc/profile_b1_event_pGC_proportional_seed2.sqlite",
+      "source_bytes": 31141888,
+      "source_sha256": "64324db65b5d46c80adfebff22b4d9fac3160d51d965c24f6c030f8a0bd5ea4c",
+      "tables": {
+        "CUPTI_ACTIVITY_KIND_KERNEL": {
+          "compact": 50000,
+          "source": 50000
+        },
+        "NVTX_EVENTS": {
+          "compact": 100000,
+          "source": 200045
+        },
+        "StringIds": {
+          "compact": 142,
+          "source": 142
+        }
+      }
+    },
+    {
+      "compact": "isolated_sm_sweep/profile_sweep_sm100_seed1.sqlite",
+      "compact_bytes": 25600000,
+      "compact_sha256": "3bd3c3076fb5fbc6a49240bb12515c2f129e4ba97ed6b860b70f7e12db68c1dd",
+      "elapsed_seconds": 7.675,
+      "family": "isolated_sm_sweep",
+      "source": "isolated_sm_sweep/profile_sweep_sm100_seed1.sqlite",
+      "source_bytes": 486014976,
+      "source_sha256": "9a92f717ed9a734dcb03fc9559293690bcad11d2916c822a071a495baa70f2c7",
+      "tables": {
+        "CUPTI_ACTIVITY_KIND_GRAPH_TRACE": {
+          "compact": 14997,
+          "source": 14997
+        },
+        "CUPTI_ACTIVITY_KIND_KERNEL": {
+          "compact": 170683,
+          "source": 170683
+        },
+        "CUPTI_ACTIVITY_KIND_RUNTIME": {
+          "compact": 170683,
+          "source": 4487004
+        },
+        "NVTX_EVENTS": {
+          "compact": 50001,
+          "source": 4495103
+        }
+      }
+    },
+    {
+      "compact": "isolated_sm_sweep/profile_sweep_sm100_seed2.sqlite",
+      "compact_bytes": 25600000,
+      "compact_sha256": "6e30ee165ec958362ce17f2c5983116e832ecc1fb4df7b7ceb260f8c825bb12d",
+      "elapsed_seconds": 10.164,
+      "family": "isolated_sm_sweep",
+      "source": "isolated_sm_sweep/profile_sweep_sm100_seed2.sqlite",
+      "source_bytes": 486031360,
+      "source_sha256": "10cc68f283987ccff1162bfdfdac2c95ebbd8e92d602a86a725da2cef7cd8e8b",
+      "tables": {
+        "CUPTI_ACTIVITY_KIND_GRAPH_TRACE": {
+          "compact": 14997,
+          "source": 14997
+        },
+        "CUPTI_ACTIVITY_KIND_KERNEL": {
+          "compact": 170683,
+          "source": 170683
+        },
+        "CUPTI_ACTIVITY_KIND_RUNTIME": {
+          "compact": 170683,
+          "source": 4487004
+        },
+        "NVTX_EVENTS": {
+          "compact": 50001,
+          "source": 4495103
+        }
+      }
+    },
+    {
+      "compact": "isolated_sm_sweep/profile_sweep_sm100_seed3.sqlite",
+      "compact_bytes": 25600000,
+      "compact_sha256": "c947071e622d4ed22c72d3dcb6c8e391c80f8c205955d216b6a5293078e9e083",
+      "elapsed_seconds": 9.833,
+      "family": "isolated_sm_sweep",
+      "source": "isolated_sm_sweep/profile_sweep_sm100_seed3.sqlite",
+      "source_bytes": 486031360,
+      "source_sha256": "ca13caf19fc681c3996c13a7b8cd61cdb36f04c664eba00e7fdd87b9338e2f39",
+      "tables": {
+        "CUPTI_ACTIVITY_KIND_GRAPH_TRACE": {
+          "compact": 14997,
+          "source": 14997
+        },
+        "CUPTI_ACTIVITY_KIND_KERNEL": {
+          "compact": 170683,
+          "source": 170683
+        },
+        "CUPTI_ACTIVITY_KIND_RUNTIME": {
+          "compact": 170683,
+          "source": 4487004
+        },
+        "NVTX_EVENTS": {
+          "compact": 50001,
+          "source": 4495103
+        }
+      }
+    },
+    {
+      "compact": "isolated_sm_sweep/profile_sweep_sm100_seed4.sqlite",
+      "compact_bytes": 25600000,
+      "compact_sha256": "699dbb2c252e9b82f15a47c42e6ff63925e3bff41b74659c5f1991ffeffcfe68",
+      "elapsed_seconds": 9.839,
+      "family": "isolated_sm_sweep",
+      "source": "isolated_sm_sweep/profile_sweep_sm100_seed4.sqlite",
+      "source_bytes": 486006784,
+      "source_sha256": "c76fac368976bbf5e32939b6d180f425cfdf41576ae78888f79f8c863c9bd11c",
+      "tables": {
+        "CUPTI_ACTIVITY_KIND_GRAPH_TRACE": {
+          "compact": 14997,
+          "source": 14997
+        },
+        "CUPTI_ACTIVITY_KIND_KERNEL": {
+          "compact": 170683,
+          "source": 170683
+        },
+        "CUPTI_ACTIVITY_KIND_RUNTIME": {
+          "compact": 170683,
+          "source": 4487004
+        },
+        "NVTX_EVENTS": {
+          "compact": 50001,
+          "source": 4495103
+        }
+      }
+    },
+    {
+      "compact": "isolated_sm_sweep/profile_sweep_sm102_seed1.sqlite",
+      "compact_bytes": 25600000,
+      "compact_sha256": "eabe199ea670a42b4fc0f86d4c8cf7f5134db7f97d088cc0718b903637d03bc0",
+      "elapsed_seconds": 9.708,
+      "family": "isolated_sm_sweep",
+      "source": "isolated_sm_sweep/profile_sweep_sm102_seed1.sqlite",
+      "source_bytes": 486023168,
+      "source_sha256": "6d4b5d784c8ab410348edb10d2474e6d922319619d7f4e3849631bccbf340af0",
+      "tables": {
+        "CUPTI_ACTIVITY_KIND_GRAPH_TRACE": {
+          "compact": 14997,
+          "source": 14997
+        },
+        "CUPTI_ACTIVITY_KIND_KERNEL": {
+          "compact": 170683,
+          "source": 170683
+        },
+        "CUPTI_ACTIVITY_KIND_RUNTIME": {
+          "compact": 170683,
+          "source": 4487004
+        },
+        "NVTX_EVENTS": {
+          "compact": 50001,
+          "source": 4495103
+        }
+      }
+    },
+    {
+      "compact": "isolated_sm_sweep/profile_sweep_sm104_seed1.sqlite",
+      "compact_bytes": 25600000,
+      "compact_sha256": "c6f34912cb1156112a8a35761a221aebc13389dc121330ecd1a290861681b34c",
+      "elapsed_seconds": 9.833,
+      "family": "isolated_sm_sweep",
+      "source": "isolated_sm_sweep/profile_sweep_sm104_seed1.sqlite",
+      "source_bytes": 486043648,
+      "source_sha256": "2703d8d76f2b3cc0ba9fa3f4d12fe1d4089768c9098bf0e2a7a0d630bc77d5a1",
+      "tables": {
+        "CUPTI_ACTIVITY_KIND_GRAPH_TRACE": {
+          "compact": 14997,
+          "source": 14997
+        },
+        "CUPTI_ACTIVITY_KIND_KERNEL": {
+          "compact": 170683,
+          "source": 170683
+        },
+        "CUPTI_ACTIVITY_KIND_RUNTIME": {
+          "compact": 170683,
+          "source": 4487004
+        },
+        "NVTX_EVENTS": {
+          "compact": 50001,
+          "source": 4495103
+        }
+      }
+    },
+    {
+      "compact": "isolated_sm_sweep/profile_sweep_sm106_seed1.sqlite",
+      "compact_bytes": 25600000,
+      "compact_sha256": "7a3c4f5059624d3d28e888173e2004aa0637c7998b4d803173d061c5f64c16b0",
+      "elapsed_seconds": 9.869,
+      "family": "isolated_sm_sweep",
+      "source": "isolated_sm_sweep/profile_sweep_sm106_seed1.sqlite",
+      "source_bytes": 486023168,
+      "source_sha256": "bc652492804c2fe9cd4616cb3acfab2a50e72dc03182a06b247f82118a68b72b",
+      "tables": {
+        "CUPTI_ACTIVITY_KIND_GRAPH_TRACE": {
+          "compact": 14997,
+          "source": 14997
+        },
+        "CUPTI_ACTIVITY_KIND_KERNEL": {
+          "compact": 170683,
+          "source": 170683
+        },
+        "CUPTI_ACTIVITY_KIND_RUNTIME": {
+          "compact": 170683,
+          "source": 4487004
+        },
+        "NVTX_EVENTS": {
+          "compact": 50001,
+          "source": 4495103
+        }
+      }
+    },
+    {
+      "compact": "isolated_sm_sweep/profile_sweep_sm108_seed1.sqlite",
+      "compact_bytes": 25600000,
+      "compact_sha256": "91ea44d5856733dc5aabc9ae5fec55404f39e696f3e0b10cefc76a43f11ac830",
+      "elapsed_seconds": 9.97,
+      "family": "isolated_sm_sweep",
+      "source": "isolated_sm_sweep/profile_sweep_sm108_seed1.sqlite",
+      "source_bytes": 486019072,
+      "source_sha256": "364c5fef6208d39ece639cfa8dea7ee7a9e0125f6403ba2fd519529436a699e8",
+      "tables": {
+        "CUPTI_ACTIVITY_KIND_GRAPH_TRACE": {
+          "compact": 14997,
+          "source": 14997
+        },
+        "CUPTI_ACTIVITY_KIND_KERNEL": {
+          "compact": 170683,
+          "source": 170683
+        },
+        "CUPTI_ACTIVITY_KIND_RUNTIME": {
+          "compact": 170683,
+          "source": 4487004
+        },
+        "NVTX_EVENTS": {
+          "compact": 50001,
+          "source": 4495103
+        }
+      }
+    },
+    {
+      "compact": "isolated_sm_sweep/profile_sweep_sm10_seed1.sqlite",
+      "compact_bytes": 7688192,
+      "compact_sha256": "ce9051d9ce6033bbd41a79ff8dbb3afd7aceb8ae4e3ae3434067c7071f809690",
+      "elapsed_seconds": 3.157,
+      "family": "isolated_sm_sweep",
+      "source": "isolated_sm_sweep/profile_sweep_sm10_seed1.sqlite",
+      "source_bytes": 144519168,
+      "source_sha256": "4cfd53ae183d596a758e8a9161ea3cc9457f8efd540e2805cc0059b370d49472",
+      "tables": {
+        "CUPTI_ACTIVITY_KIND_GRAPH_TRACE": {
+          "compact": 4497,
+          "source": 4497
+        },
+        "CUPTI_ACTIVITY_KIND_KERNEL": {
+          "compact": 51683,
+          "source": 51683
+        },
+        "CUPTI_ACTIVITY_KIND_RUNTIME": {
+          "compact": 51683,
+          "source": 1351004
+        },
+        "NVTX_EVENTS": {
+          "compact": 15001,
+          "source": 1348603
+        }
+      }
+    },
+    {
+      "compact": "isolated_sm_sweep/profile_sweep_sm110_seed1.sqlite",
+      "compact_bytes": 25600000,
+      "compact_sha256": "2f3329381864ad3a6981152d7e27c6ed62e8ce6dc778f2a5fdd4a41c50e60959",
+      "elapsed_seconds": 9.861,
+      "family": "isolated_sm_sweep",
+      "source": "isolated_sm_sweep/profile_sweep_sm110_seed1.sqlite",
+      "source_bytes": 486014976,
+      "source_sha256": "d9c7f72f6c0f0dae4383cbf898fe99ee7324ca7953504f146b367400d78b44ac",
+      "tables": {
+        "CUPTI_ACTIVITY_KIND_GRAPH_TRACE": {
+          "compact": 14997,
+          "source": 14997
+        },
+        "CUPTI_ACTIVITY_KIND_KERNEL": {
+          "compact": 170683,
+          "source": 170683
+        },
+        "CUPTI_ACTIVITY_KIND_RUNTIME": {
+          "compact": 170683,
+          "source": 4487004
+        },
+        "NVTX_EVENTS": {
+          "compact": 50001,
+          "source": 4495103
+        }
+      }
+    },
+    {
+      "compact": "isolated_sm_sweep/profile_sweep_sm112_seed1.sqlite",
+      "compact_bytes": 25600000,
+      "compact_sha256": "22f60503862afd1e53b72619eeb97cb9f52acb6c60f30bbaa6c5e824a5a95fde",
+      "elapsed_seconds": 9.861,
+      "family": "isolated_sm_sweep",
+      "source": "isolated_sm_sweep/profile_sweep_sm112_seed1.sqlite",
+      "source_bytes": 486023168,
+      "source_sha256": "febcb6f61327933ed2933da0c5c9d4c9ec4e9b6520bee81ea59f14787255aefb",
+      "tables": {
+        "CUPTI_ACTIVITY_KIND_GRAPH_TRACE": {
+          "compact": 14997,
+          "source": 14997
+        },
+        "CUPTI_ACTIVITY_KIND_KERNEL": {
+          "compact": 170683,
+          "source": 170683
+        },
+        "CUPTI_ACTIVITY_KIND_RUNTIME": {
+          "compact": 170683,
+          "source": 4487004
+        },
+        "NVTX_EVENTS": {
+          "compact": 50001,
+          "source": 4495103
+        }
+      }
+    },
+    {
+      "compact": "isolated_sm_sweep/profile_sweep_sm114_seed1.sqlite",
+      "compact_bytes": 25600000,
+      "compact_sha256": "edad0969b49d50bef4153625888ba3ea493d84633883111b21fad136e3bc9d2e",
+      "elapsed_seconds": 10.094,
+      "family": "isolated_sm_sweep",
+      "source": "isolated_sm_sweep/profile_sweep_sm114_seed1.sqlite",
+      "source_bytes": 486019072,
+      "source_sha256": "044ebdfa20be511be07527160979e4e4743cb3f7ec138e7f4cc0bf93a2d8ba34",
+      "tables": {
+        "CUPTI_ACTIVITY_KIND_GRAPH_TRACE": {
+          "compact": 14997,
+          "source": 14997
+        },
+        "CUPTI_ACTIVITY_KIND_KERNEL": {
+          "compact": 170683,
+          "source": 170683
+        },
+        "CUPTI_ACTIVITY_KIND_RUNTIME": {
+          "compact": 170683,
+          "source": 4487004
+        },
+        "NVTX_EVENTS": {
+          "compact": 50001,
+          "source": 4495103
+        }
+      }
+    },
+    {
+      "compact": "isolated_sm_sweep/profile_sweep_sm116_seed1.sqlite",
+      "compact_bytes": 25600000,
+      "compact_sha256": "c98a036cd349f9def9205657271691da63d3151f3a14c2ac8b998b1ad0af21d4",
+      "elapsed_seconds": 9.92,
+      "family": "isolated_sm_sweep",
+      "source": "isolated_sm_sweep/profile_sweep_sm116_seed1.sqlite",
+      "source_bytes": 486023168,
+      "source_sha256": "aa353eb10b4222702bbd5d3a393773935ee8ffdd3fdd11b568db4d2375ac302e",
+      "tables": {
+        "CUPTI_ACTIVITY_KIND_GRAPH_TRACE": {
+          "compact": 14997,
+          "source": 14997
+        },
+        "CUPTI_ACTIVITY_KIND_KERNEL": {
+          "compact": 170683,
+          "source": 170683
+        },
+        "CUPTI_ACTIVITY_KIND_RUNTIME": {
+          "compact": 170683,
+          "source": 4487004
+        },
+        "NVTX_EVENTS": {
+          "compact": 50001,
+          "source": 4495103
+        }
+      }
+    },
+    {
+      "compact": "isolated_sm_sweep/profile_sweep_sm118_seed1.sqlite",
+      "compact_bytes": 25600000,
+      "compact_sha256": "178a9fd8867abbea4ee69cb3b7d888f9404cb036ef720966fbf98c89f31545df",
+      "elapsed_seconds": 9.877,
+      "family": "isolated_sm_sweep",
+      "source": "isolated_sm_sweep/profile_sweep_sm118_seed1.sqlite",
+      "source_bytes": 486014976,
+      "source_sha256": "a960d03958925c58df7e809198eea97c872261d882e4fef6d5720fef6e2cd0ad",
+      "tables": {
+        "CUPTI_ACTIVITY_KIND_GRAPH_TRACE": {
+          "compact": 14997,
+          "source": 14997
+        },
+        "CUPTI_ACTIVITY_KIND_KERNEL": {
+          "compact": 170683,
+          "source": 170683
+        },
+        "CUPTI_ACTIVITY_KIND_RUNTIME": {
+          "compact": 170683,
+          "source": 4487004
+        },
+        "NVTX_EVENTS": {
+          "compact": 50001,
+          "source": 4495103
+        }
+      }
+    },
+    {
+      "compact": "isolated_sm_sweep/profile_sweep_sm120_seed1.sqlite",
+      "compact_bytes": 25600000,
+      "compact_sha256": "fb60d397d902918f4faced4ea781c274cb3e5350eac77782d87bd60e66abfe72",
+      "elapsed_seconds": 9.966,
+      "family": "isolated_sm_sweep",
+      "source": "isolated_sm_sweep/profile_sweep_sm120_seed1.sqlite",
+      "source_bytes": 486043648,
+      "source_sha256": "f7a5d775ad994dac72ee7d6fa429d4946b4bfdfa3b337e3e7155b8f9590e3862",
+      "tables": {
+        "CUPTI_ACTIVITY_KIND_GRAPH_TRACE": {
+          "compact": 14997,
+          "source": 14997
+        },
+        "CUPTI_ACTIVITY_KIND_KERNEL": {
+          "compact": 170683,
+          "source": 170683
+        },
+        "CUPTI_ACTIVITY_KIND_RUNTIME": {
+          "compact": 170683,
+          "source": 4487004
+        },
+        "NVTX_EVENTS": {
+          "compact": 50001,
+          "source": 4495103
+        }
+      }
+    },
+    {
+      "compact": "isolated_sm_sweep/profile_sweep_sm120_seed2.sqlite",
+      "compact_bytes": 25600000,
+      "compact_sha256": "1894014dafe90852ede240571df0d292d59020d1d833ca66c5caeae8da2ddc34",
+      "elapsed_seconds": 9.976,
+      "family": "isolated_sm_sweep",
+      "source": "isolated_sm_sweep/profile_sweep_sm120_seed2.sqlite",
+      "source_bytes": 486006784,
+      "source_sha256": "55bc4ffa26a96f2a3e864ed4c8061c7c8901df03b2551afb413619c8082ff4e3",
+      "tables": {
+        "CUPTI_ACTIVITY_KIND_GRAPH_TRACE": {
+          "compact": 14997,
+          "source": 14997
+        },
+        "CUPTI_ACTIVITY_KIND_KERNEL": {
+          "compact": 170683,
+          "source": 170683
+        },
+        "CUPTI_ACTIVITY_KIND_RUNTIME": {
+          "compact": 170683,
+          "source": 4487004
+        },
+        "NVTX_EVENTS": {
+          "compact": 50001,
+          "source": 4495103
+        }
+      }
+    },
+    {
+      "compact": "isolated_sm_sweep/profile_sweep_sm120_seed3.sqlite",
+      "compact_bytes": 25600000,
+      "compact_sha256": "e8f3bb02fccfc3db1a104991448347cdac3d4e508c0e4747c95d3ed4dcee0f33",
+      "elapsed_seconds": 10.076,
+      "family": "isolated_sm_sweep",
+      "source": "isolated_sm_sweep/profile_sweep_sm120_seed3.sqlite",
+      "source_bytes": 486014976,
+      "source_sha256": "ea1ae4f5bf317daa3397caff783fdd5ede2705cb1779221675d8e9c220eadf29",
+      "tables": {
+        "CUPTI_ACTIVITY_KIND_GRAPH_TRACE": {
+          "compact": 14997,
+          "source": 14997
+        },
+        "CUPTI_ACTIVITY_KIND_KERNEL": {
+          "compact": 170683,
+          "source": 170683
+        },
+        "CUPTI_ACTIVITY_KIND_RUNTIME": {
+          "compact": 170683,
+          "source": 4487004
+        },
+        "NVTX_EVENTS": {
+          "compact": 50001,
+          "source": 4495103
+        }
+      }
+    },
+    {
+      "compact": "isolated_sm_sweep/profile_sweep_sm120_seed4.sqlite",
+      "compact_bytes": 25600000,
+      "compact_sha256": "ea16df8efbff33d4eaf7b87900f1e26cfdd396f7921cb18b3e19f568c21d0b10",
+      "elapsed_seconds": 9.999,
+      "family": "isolated_sm_sweep",
+      "source": "isolated_sm_sweep/profile_sweep_sm120_seed4.sqlite",
+      "source_bytes": 486010880,
+      "source_sha256": "2abd4919751c1080ea5982d9ad3f0aa758d6187361b2ddfb62371a573694e0c0",
+      "tables": {
+        "CUPTI_ACTIVITY_KIND_GRAPH_TRACE": {
+          "compact": 14997,
+          "source": 14997
+        },
+        "CUPTI_ACTIVITY_KIND_KERNEL": {
+          "compact": 170683,
+          "source": 170683
+        },
+        "CUPTI_ACTIVITY_KIND_RUNTIME": {
+          "compact": 170683,
+          "source": 4487004
+        },
+        "NVTX_EVENTS": {
+          "compact": 50001,
+          "source": 4495103
+        }
+      }
+    },
+    {
+      "compact": "isolated_sm_sweep/profile_sweep_sm122_seed1.sqlite",
+      "compact_bytes": 25600000,
+      "compact_sha256": "5bcce871a32c6e7f94a7b016f67fa780a285f698c4d072e1fb7ebc634c24823c",
+      "elapsed_seconds": 9.891,
+      "family": "isolated_sm_sweep",
+      "source": "isolated_sm_sweep/profile_sweep_sm122_seed1.sqlite",
+      "source_bytes": 486023168,
+      "source_sha256": "d721c59cb941319f878753a786a6d5343ce4754dd7b2a53d4eeb38deb973d4eb",
+      "tables": {
+        "CUPTI_ACTIVITY_KIND_GRAPH_TRACE": {
+          "compact": 14997,
+          "source": 14997
+        },
+        "CUPTI_ACTIVITY_KIND_KERNEL": {
+          "compact": 170683,
+          "source": 170683
+        },
+        "CUPTI_ACTIVITY_KIND_RUNTIME": {
+          "compact": 170683,
+          "source": 4487004
+        },
+        "NVTX_EVENTS": {
+          "compact": 50001,
+          "source": 4495103
+        }
+      }
+    },
+    {
+      "compact": "isolated_sm_sweep/profile_sweep_sm124_seed1.sqlite",
+      "compact_bytes": 25600000,
+      "compact_sha256": "e1e83db47d4e72a271c293e37ac0856eaa5643a491f9351f9728f56a848f8169",
+      "elapsed_seconds": 9.908,
+      "family": "isolated_sm_sweep",
+      "source": "isolated_sm_sweep/profile_sweep_sm124_seed1.sqlite",
+      "source_bytes": 486023168,
+      "source_sha256": "93a07b1df3565f3a00fbd7f65209cc3532e1f0b9ef4ea158648bdfb0e14b7bae",
+      "tables": {
+        "CUPTI_ACTIVITY_KIND_GRAPH_TRACE": {
+          "compact": 14997,
+          "source": 14997
+        },
+        "CUPTI_ACTIVITY_KIND_KERNEL": {
+          "compact": 170683,
+          "source": 170683
+        },
+        "CUPTI_ACTIVITY_KIND_RUNTIME": {
+          "compact": 170683,
+          "source": 4487004
+        },
+        "NVTX_EVENTS": {
+          "compact": 50001,
+          "source": 4495103
+        }
+      }
+    },
+    {
+      "compact": "isolated_sm_sweep/profile_sweep_sm126_seed1.sqlite",
+      "compact_bytes": 25600000,
+      "compact_sha256": "2b7a2dbe95dd5ebfcf958bb525ea88e594afdbf41221f307588eca57d6bc4e3b",
+      "elapsed_seconds": 10.129,
+      "family": "isolated_sm_sweep",
+      "source": "isolated_sm_sweep/profile_sweep_sm126_seed1.sqlite",
+      "source_bytes": 486035456,
+      "source_sha256": "cfb2d7ac628d3c8dcd955e4426a1a6e4353e8ef967cb02a5f666762b30e0f8a9",
+      "tables": {
+        "CUPTI_ACTIVITY_KIND_GRAPH_TRACE": {
+          "compact": 14997,
+          "source": 14997
+        },
+        "CUPTI_ACTIVITY_KIND_KERNEL": {
+          "compact": 170683,
+          "source": 170683
+        },
+        "CUPTI_ACTIVITY_KIND_RUNTIME": {
+          "compact": 170683,
+          "source": 4487004
+        },
+        "NVTX_EVENTS": {
+          "compact": 50001,
+          "source": 4495103
+        }
+      }
+    },
+    {
+      "compact": "isolated_sm_sweep/profile_sweep_sm128_seed1.sqlite",
+      "compact_bytes": 25600000,
+      "compact_sha256": "539a003898a99b6eb44dc344d4b721e898f662a59388492e381bca77931b7b97",
+      "elapsed_seconds": 9.984,
+      "family": "isolated_sm_sweep",
+      "source": "isolated_sm_sweep/profile_sweep_sm128_seed1.sqlite",
+      "source_bytes": 486031360,
+      "source_sha256": "be1582a5c0fe3ae8e88c49c078a2ff5a57c67ea4d25da0201d9340bda847e764",
+      "tables": {
+        "CUPTI_ACTIVITY_KIND_GRAPH_TRACE": {
+          "compact": 14997,
+          "source": 14997
+        },
+        "CUPTI_ACTIVITY_KIND_KERNEL": {
+          "compact": 170683,
+          "source": 170683
+        },
+        "CUPTI_ACTIVITY_KIND_RUNTIME": {
+          "compact": 170683,
+          "source": 4487004
+        },
+        "NVTX_EVENTS": {
+          "compact": 50001,
+          "source": 4495103
+        }
+      }
+    },
+    {
+      "compact": "isolated_sm_sweep/profile_sweep_sm12_seed1.sqlite",
+      "compact_bytes": 7692288,
+      "compact_sha256": "8557f65264b627660c90b28228c278d1f44deabdd7b944503a033f6bac0c5386",
+      "elapsed_seconds": 3.312,
+      "family": "isolated_sm_sweep",
+      "source": "isolated_sm_sweep/profile_sweep_sm12_seed1.sqlite",
+      "source_bytes": 144527360,
+      "source_sha256": "112c915ac1e75a58ee0f8569d99da0f2993338bdd10b3c3555f93b6819ab7be5",
+      "tables": {
+        "CUPTI_ACTIVITY_KIND_GRAPH_TRACE": {
+          "compact": 4497,
+          "source": 4497
+        },
+        "CUPTI_ACTIVITY_KIND_KERNEL": {
+          "compact": 51683,
+          "source": 51683
+        },
+        "CUPTI_ACTIVITY_KIND_RUNTIME": {
+          "compact": 51683,
+          "source": 1351004
+        },
+        "NVTX_EVENTS": {
+          "compact": 15001,
+          "source": 1348603
+        }
+      }
+    },
+    {
+      "compact": "isolated_sm_sweep/profile_sweep_sm12_seed2.sqlite",
+      "compact_bytes": 7688192,
+      "compact_sha256": "8f78ae5db5dbe9e58a2a5acf1b43426182593ab5d871fa3b889c0a95aeb24ddd",
+      "elapsed_seconds": 3.112,
+      "family": "isolated_sm_sweep",
+      "source": "isolated_sm_sweep/profile_sweep_sm12_seed2.sqlite",
+      "source_bytes": 144506880,
+      "source_sha256": "2872a14b04dc5d3a20fc6a6c3d778b399cf19cd7c36fb979220d9f2117675695",
+      "tables": {
+        "CUPTI_ACTIVITY_KIND_GRAPH_TRACE": {
+          "compact": 4497,
+          "source": 4497
+        },
+        "CUPTI_ACTIVITY_KIND_KERNEL": {
+          "compact": 51683,
+          "source": 51683
+        },
+        "CUPTI_ACTIVITY_KIND_RUNTIME": {
+          "compact": 51683,
+          "source": 1351004
+        },
+        "NVTX_EVENTS": {
+          "compact": 15001,
+          "source": 1348603
+        }
+      }
+    },
+    {
+      "compact": "isolated_sm_sweep/profile_sweep_sm12_seed3.sqlite",
+      "compact_bytes": 7688192,
+      "compact_sha256": "e21757cbbb6a8e1e060553260d02987f9c090bc7b4fda8540f116a1797ec6ed2",
+      "elapsed_seconds": 3.18,
+      "family": "isolated_sm_sweep",
+      "source": "isolated_sm_sweep/profile_sweep_sm12_seed3.sqlite",
+      "source_bytes": 144506880,
+      "source_sha256": "88e8c90a65a7a519518e86355c482b99cbe1bbb935d6abe7cbcc61a705e1ad3b",
+      "tables": {
+        "CUPTI_ACTIVITY_KIND_GRAPH_TRACE": {
+          "compact": 4497,
+          "source": 4497
+        },
+        "CUPTI_ACTIVITY_KIND_KERNEL": {
+          "compact": 51683,
+          "source": 51683
+        },
+        "CUPTI_ACTIVITY_KIND_RUNTIME": {
+          "compact": 51683,
+          "source": 1351004
+        },
+        "NVTX_EVENTS": {
+          "compact": 15001,
+          "source": 1348603
+        }
+      }
+    },
+    {
+      "compact": "isolated_sm_sweep/profile_sweep_sm12_seed4.sqlite",
+      "compact_bytes": 7688192,
+      "compact_sha256": "e42aa088bc59b71019d94def9b3a1dae049bcd5f22eb6fb60a400942b51b4ff6",
+      "elapsed_seconds": 5.137,
+      "family": "isolated_sm_sweep",
+      "source": "isolated_sm_sweep/profile_sweep_sm12_seed4.sqlite",
+      "source_bytes": 144506880,
+      "source_sha256": "f01ad4696c5484d744acb7268838a6d79ec1ed13c4da5591c4131d6b9de9e529",
+      "tables": {
+        "CUPTI_ACTIVITY_KIND_GRAPH_TRACE": {
+          "compact": 4497,
+          "source": 4497
+        },
+        "CUPTI_ACTIVITY_KIND_KERNEL": {
+          "compact": 51683,
+          "source": 51683
+        },
+        "CUPTI_ACTIVITY_KIND_RUNTIME": {
+          "compact": 51683,
+          "source": 1351004
+        },
+        "NVTX_EVENTS": {
+          "compact": 15001,
+          "source": 1348603
+        }
+      }
+    },
+    {
+      "compact": "isolated_sm_sweep/profile_sweep_sm130_seed1.sqlite",
+      "compact_bytes": 25604096,
+      "compact_sha256": "47803830e741460118076c2c3acf4074d560a6f9747c610547e65d667f2154e6",
+      "elapsed_seconds": 10.211,
+      "family": "isolated_sm_sweep",
+      "source": "isolated_sm_sweep/profile_sweep_sm130_seed1.sqlite",
+      "source_bytes": 486084608,
+      "source_sha256": "ff2424d3ae39a13ca669ce8d2f497f78d09693202cc4fa79b48db25b77eeed96",
+      "tables": {
+        "CUPTI_ACTIVITY_KIND_GRAPH_TRACE": {
+          "compact": 14997,
+          "source": 14997
+        },
+        "CUPTI_ACTIVITY_KIND_KERNEL": {
+          "compact": 170683,
+          "source": 170683
+        },
+        "CUPTI_ACTIVITY_KIND_RUNTIME": {
+          "compact": 170683,
+          "source": 4487004
+        },
+        "NVTX_EVENTS": {
+          "compact": 50001,
+          "source": 4495103
+        }
+      }
+    },
+    {
+      "compact": "isolated_sm_sweep/profile_sweep_sm132_seed1.sqlite",
+      "compact_bytes": 25604096,
+      "compact_sha256": "8e20878ffcd933476fda80094e1fed3e4fc56d2805801eabd0536e2dd3e6f5f8",
+      "elapsed_seconds": 9.95,
+      "family": "isolated_sm_sweep",
+      "source": "isolated_sm_sweep/profile_sweep_sm132_seed1.sqlite",
+      "source_bytes": 486055936,
+      "source_sha256": "5d9ad052c9261d68266195c0ab5a197af9e855c740e3f3dcd86148fff53406bd",
+      "tables": {
+        "CUPTI_ACTIVITY_KIND_GRAPH_TRACE": {
+          "compact": 14997,
+          "source": 14997
+        },
+        "CUPTI_ACTIVITY_KIND_KERNEL": {
+          "compact": 170683,
+          "source": 170683
+        },
+        "CUPTI_ACTIVITY_KIND_RUNTIME": {
+          "compact": 170683,
+          "source": 4487004
+        },
+        "NVTX_EVENTS": {
+          "compact": 50001,
+          "source": 4495103
+        }
+      }
+    },
+    {
+      "compact": "isolated_sm_sweep/profile_sweep_sm134_seed1.sqlite",
+      "compact_bytes": 25600000,
+      "compact_sha256": "5ebb752c4c5d0bd6033c78077fb34b1dafecd641414718d5ec4a1a78da2edb4b",
+      "elapsed_seconds": 9.958,
+      "family": "isolated_sm_sweep",
+      "source": "isolated_sm_sweep/profile_sweep_sm134_seed1.sqlite",
+      "source_bytes": 486031360,
+      "source_sha256": "de0c59415144a341b9f6ca7043c13f420b5916542f271b75dcce8f791eb889cf",
+      "tables": {
+        "CUPTI_ACTIVITY_KIND_GRAPH_TRACE": {
+          "compact": 14997,
+          "source": 14997
+        },
+        "CUPTI_ACTIVITY_KIND_KERNEL": {
+          "compact": 170683,
+          "source": 170683
+        },
+        "CUPTI_ACTIVITY_KIND_RUNTIME": {
+          "compact": 170683,
+          "source": 4487004
+        },
+        "NVTX_EVENTS": {
+          "compact": 50001,
+          "source": 4495103
+        }
+      }
+    },
+    {
+      "compact": "isolated_sm_sweep/profile_sweep_sm136_seed1.sqlite",
+      "compact_bytes": 25600000,
+      "compact_sha256": "b0f0836ad23bcefda75c94470617bbfe02d6681a4037520964a9930335210da3",
+      "elapsed_seconds": 9.937,
+      "family": "isolated_sm_sweep",
+      "source": "isolated_sm_sweep/profile_sweep_sm136_seed1.sqlite",
+      "source_bytes": 486023168,
+      "source_sha256": "481aa3dfa5e68d795b2ccd9fa4c0f34fddc85bc71740ab63d509802eb76852b5",
+      "tables": {
+        "CUPTI_ACTIVITY_KIND_GRAPH_TRACE": {
+          "compact": 14997,
+          "source": 14997
+        },
+        "CUPTI_ACTIVITY_KIND_KERNEL": {
+          "compact": 170683,
+          "source": 170683
+        },
+        "CUPTI_ACTIVITY_KIND_RUNTIME": {
+          "compact": 170683,
+          "source": 4487004
+        },
+        "NVTX_EVENTS": {
+          "compact": 50001,
+          "source": 4495103
+        }
+      }
+    },
+    {
+      "compact": "isolated_sm_sweep/profile_sweep_sm138_seed1.sqlite",
+      "compact_bytes": 25600000,
+      "compact_sha256": "d4f55c60c2ef66bca2d545fa7a4baaa800c81f1e88e3d36488e18914c25a994d",
+      "elapsed_seconds": 9.936,
+      "family": "isolated_sm_sweep",
+      "source": "isolated_sm_sweep/profile_sweep_sm138_seed1.sqlite",
+      "source_bytes": 486010880,
+      "source_sha256": "f28d11f7c652c4d4ea168c7a6958505d5945c8fabb69e77a04d354c7d722c922",
+      "tables": {
+        "CUPTI_ACTIVITY_KIND_GRAPH_TRACE": {
+          "compact": 14997,
+          "source": 14997
+        },
+        "CUPTI_ACTIVITY_KIND_KERNEL": {
+          "compact": 170683,
+          "source": 170683
+        },
+        "CUPTI_ACTIVITY_KIND_RUNTIME": {
+          "compact": 170683,
+          "source": 4487004
+        },
+        "NVTX_EVENTS": {
+          "compact": 50001,
+          "source": 4495103
+        }
+      }
+    },
+    {
+      "compact": "isolated_sm_sweep/profile_sweep_sm140_seed1.sqlite",
+      "compact_bytes": 25600000,
+      "compact_sha256": "b0ceb350d06b6f24b558872cc7fc9fc555e8339b47d5e7cdd8d5d80f16a14ffb",
+      "elapsed_seconds": 9.869,
+      "family": "isolated_sm_sweep",
+      "source": "isolated_sm_sweep/profile_sweep_sm140_seed1.sqlite",
+      "source_bytes": 486010880,
+      "source_sha256": "5d286858af2c9ced58c59e4636acd67d7db51c280768b6b3be9c06392194590f",
+      "tables": {
+        "CUPTI_ACTIVITY_KIND_GRAPH_TRACE": {
+          "compact": 14997,
+          "source": 14997
+        },
+        "CUPTI_ACTIVITY_KIND_KERNEL": {
+          "compact": 170683,
+          "source": 170683
+        },
+        "CUPTI_ACTIVITY_KIND_RUNTIME": {
+          "compact": 170683,
+          "source": 4487004
+        },
+        "NVTX_EVENTS": {
+          "compact": 50001,
+          "source": 4495103
+        }
+      }
+    },
+    {
+      "compact": "isolated_sm_sweep/profile_sweep_sm140_seed2.sqlite",
+      "compact_bytes": 25600000,
+      "compact_sha256": "33c96b41aeb0cfa4db473b9506f24b572f91b156149cd8a62f91724ed3190d34",
+      "elapsed_seconds": 9.974,
+      "family": "isolated_sm_sweep",
+      "source": "isolated_sm_sweep/profile_sweep_sm140_seed2.sqlite",
+      "source_bytes": 486014976,
+      "source_sha256": "937cd25a4f2fbbf1897fd8d6ee2d142631996023462d4d7f5eb1d22d844e5017",
+      "tables": {
+        "CUPTI_ACTIVITY_KIND_GRAPH_TRACE": {
+          "compact": 14997,
+          "source": 14997
+        },
+        "CUPTI_ACTIVITY_KIND_KERNEL": {
+          "compact": 170683,
+          "source": 170683
+        },
+        "CUPTI_ACTIVITY_KIND_RUNTIME": {
+          "compact": 170683,
+          "source": 4487004
+        },
+        "NVTX_EVENTS": {
+          "compact": 50001,
+          "source": 4495103
+        }
+      }
+    },
+    {
+      "compact": "isolated_sm_sweep/profile_sweep_sm140_seed3.sqlite",
+      "compact_bytes": 25600000,
+      "compact_sha256": "cc26e6014d6511f08a150d175b4e8c8ddc7a09b3e3e08596dd873f18f5205f40",
+      "elapsed_seconds": 9.955,
+      "family": "isolated_sm_sweep",
+      "source": "isolated_sm_sweep/profile_sweep_sm140_seed3.sqlite",
+      "source_bytes": 485998592,
+      "source_sha256": "9323bdbf4e72ae662c5b386f9e2d0f5bb4fc827fd5b3809170fbb3bdc76c5cea",
+      "tables": {
+        "CUPTI_ACTIVITY_KIND_GRAPH_TRACE": {
+          "compact": 14997,
+          "source": 14997
+        },
+        "CUPTI_ACTIVITY_KIND_KERNEL": {
+          "compact": 170683,
+          "source": 170683
+        },
+        "CUPTI_ACTIVITY_KIND_RUNTIME": {
+          "compact": 170683,
+          "source": 4487004
+        },
+        "NVTX_EVENTS": {
+          "compact": 50001,
+          "source": 4495103
+        }
+      }
+    },
+    {
+      "compact": "isolated_sm_sweep/profile_sweep_sm140_seed4.sqlite",
+      "compact_bytes": 25600000,
+      "compact_sha256": "68d016af20b29f65e0b6e87a98ac838738d4350891bd116c2d1f70778bf5c96b",
+      "elapsed_seconds": 9.983,
+      "family": "isolated_sm_sweep",
+      "source": "isolated_sm_sweep/profile_sweep_sm140_seed4.sqlite",
+      "source_bytes": 486006784,
+      "source_sha256": "80d278666288d4853a3b21e46d5319e7f71304e00f272e3a5bb337d2f0362ac5",
+      "tables": {
+        "CUPTI_ACTIVITY_KIND_GRAPH_TRACE": {
+          "compact": 14997,
+          "source": 14997
+        },
+        "CUPTI_ACTIVITY_KIND_KERNEL": {
+          "compact": 170683,
+          "source": 170683
+        },
+        "CUPTI_ACTIVITY_KIND_RUNTIME": {
+          "compact": 170683,
+          "source": 4487004
+        },
+        "NVTX_EVENTS": {
+          "compact": 50001,
+          "source": 4495103
+        }
+      }
+    },
+    {
+      "compact": "isolated_sm_sweep/profile_sweep_sm142_seed1.sqlite",
+      "compact_bytes": 25600000,
+      "compact_sha256": "412093345cdca7e290d6d696dbec469775f1ce6b992c4701033c8703c16e6f35",
+      "elapsed_seconds": 9.996,
+      "family": "isolated_sm_sweep",
+      "source": "isolated_sm_sweep/profile_sweep_sm142_seed1.sqlite",
+      "source_bytes": 486010880,
+      "source_sha256": "d799dc17a4ebb52eb0b07c178ae20ab993eb5acc426a139a494c745ed88c8f3f",
+      "tables": {
+        "CUPTI_ACTIVITY_KIND_GRAPH_TRACE": {
+          "compact": 14997,
+          "source": 14997
+        },
+        "CUPTI_ACTIVITY_KIND_KERNEL": {
+          "compact": 170683,
+          "source": 170683
+        },
+        "CUPTI_ACTIVITY_KIND_RUNTIME": {
+          "compact": 170683,
+          "source": 4487000
+        },
+        "NVTX_EVENTS": {
+          "compact": 50001,
+          "source": 4495103
+        }
+      }
+    },
+    {
+      "compact": "isolated_sm_sweep/profile_sweep_sm14_seed1.sqlite",
+      "compact_bytes": 7688192,
+      "compact_sha256": "42f1918dc9c0e26ed5d25ef3c2684d5826b2b6226aabf48070a36f6dd4e0f118",
+      "elapsed_seconds": 5.004,
+      "family": "isolated_sm_sweep",
+      "source": "isolated_sm_sweep/profile_sweep_sm14_seed1.sqlite",
+      "source_bytes": 144502784,
+      "source_sha256": "fc8f5a606a5b2ca8cb74a5ab8c19ca97c13bd7c4e5df533eb003d6899134d751",
+      "tables": {
+        "CUPTI_ACTIVITY_KIND_GRAPH_TRACE": {
+          "compact": 4497,
+          "source": 4497
+        },
+        "CUPTI_ACTIVITY_KIND_KERNEL": {
+          "compact": 51683,
+          "source": 51683
+        },
+        "CUPTI_ACTIVITY_KIND_RUNTIME": {
+          "compact": 51683,
+          "source": 1351004
+        },
+        "NVTX_EVENTS": {
+          "compact": 15001,
+          "source": 1348603
+        }
+      }
+    },
+    {
+      "compact": "isolated_sm_sweep/profile_sweep_sm14_seed2.sqlite",
+      "compact_bytes": 7688192,
+      "compact_sha256": "cc39ab96c9fc673551847cb3dbf71aaee1a2eb055dc6596ae587e7383940cd16",
+      "elapsed_seconds": 5.183,
+      "family": "isolated_sm_sweep",
+      "source": "isolated_sm_sweep/profile_sweep_sm14_seed2.sqlite",
+      "source_bytes": 144502784,
+      "source_sha256": "ecdf4cb643c01289b50498e685119b90ddf177faee78eb540e8eb124e8433e10",
+      "tables": {
+        "CUPTI_ACTIVITY_KIND_GRAPH_TRACE": {
+          "compact": 4497,
+          "source": 4497
+        },
+        "CUPTI_ACTIVITY_KIND_KERNEL": {
+          "compact": 51683,
+          "source": 51683
+        },
+        "CUPTI_ACTIVITY_KIND_RUNTIME": {
+          "compact": 51683,
+          "source": 1351004
+        },
+        "NVTX_EVENTS": {
+          "compact": 15001,
+          "source": 1348603
+        }
+      }
+    },
+    {
+      "compact": "isolated_sm_sweep/profile_sweep_sm14_seed3.sqlite",
+      "compact_bytes": 7688192,
+      "compact_sha256": "f24b5d49817a48c6527cee1fd61846325a7e38ebd9c647f843cd74f2b57c8744",
+      "elapsed_seconds": 5.019,
+      "family": "isolated_sm_sweep",
+      "source": "isolated_sm_sweep/profile_sweep_sm14_seed3.sqlite",
+      "source_bytes": 144502784,
+      "source_sha256": "e874651e8324f90861ceee83770f63d762fb7504cb8069ae8a0969ac835c51e1",
+      "tables": {
+        "CUPTI_ACTIVITY_KIND_GRAPH_TRACE": {
+          "compact": 4497,
+          "source": 4497
+        },
+        "CUPTI_ACTIVITY_KIND_KERNEL": {
+          "compact": 51683,
+          "source": 51683
+        },
+        "CUPTI_ACTIVITY_KIND_RUNTIME": {
+          "compact": 51683,
+          "source": 1351004
+        },
+        "NVTX_EVENTS": {
+          "compact": 15001,
+          "source": 1348603
+        }
+      }
+    },
+    {
+      "compact": "isolated_sm_sweep/profile_sweep_sm14_seed4.sqlite",
+      "compact_bytes": 7688192,
+      "compact_sha256": "fec1b0960170b58e6953aac4db43454808b4cd6b3c0cf23b97897908d6806948",
+      "elapsed_seconds": 5.17,
+      "family": "isolated_sm_sweep",
+      "source": "isolated_sm_sweep/profile_sweep_sm14_seed4.sqlite",
+      "source_bytes": 144502784,
+      "source_sha256": "bd58a91aa3d98a02d4fbb0714109c77903c69c041ae8377bbf1a34414a6240ef",
+      "tables": {
+        "CUPTI_ACTIVITY_KIND_GRAPH_TRACE": {
+          "compact": 4497,
+          "source": 4497
+        },
+        "CUPTI_ACTIVITY_KIND_KERNEL": {
+          "compact": 51683,
+          "source": 51683
+        },
+        "CUPTI_ACTIVITY_KIND_RUNTIME": {
+          "compact": 51683,
+          "source": 1351004
+        },
+        "NVTX_EVENTS": {
+          "compact": 15001,
+          "source": 1348603
+        }
+      }
+    },
+    {
+      "compact": "isolated_sm_sweep/profile_sweep_sm16_seed1.sqlite",
+      "compact_bytes": 7688192,
+      "compact_sha256": "3bec738d5616e159ac2993e179aa02e01908e8cb7b1fa2792b3f63b167ed9788",
+      "elapsed_seconds": 5.18,
+      "family": "isolated_sm_sweep",
+      "source": "isolated_sm_sweep/profile_sweep_sm16_seed1.sqlite",
+      "source_bytes": 144498688,
+      "source_sha256": "405ddba6ea8e500fe0c882aef8b0a2f2677bde4c52efb82107f75bfce5214394",
+      "tables": {
+        "CUPTI_ACTIVITY_KIND_GRAPH_TRACE": {
+          "compact": 4497,
+          "source": 4497
+        },
+        "CUPTI_ACTIVITY_KIND_KERNEL": {
+          "compact": 51683,
+          "source": 51683
+        },
+        "CUPTI_ACTIVITY_KIND_RUNTIME": {
+          "compact": 51683,
+          "source": 1351004
+        },
+        "NVTX_EVENTS": {
+          "compact": 15001,
+          "source": 1348603
+        }
+      }
+    },
+    {
+      "compact": "isolated_sm_sweep/profile_sweep_sm18_seed1.sqlite",
+      "compact_bytes": 7688192,
+      "compact_sha256": "c742eeb3fb484185096a66018f2abc45d4b8ff710107774b170dec0a91254b4a",
+      "elapsed_seconds": 5.248,
+      "family": "isolated_sm_sweep",
+      "source": "isolated_sm_sweep/profile_sweep_sm18_seed1.sqlite",
+      "source_bytes": 144506880,
+      "source_sha256": "9196842feb338ff5c105a85646ca5b388ed032e82ef755c6578ae570e0119051",
+      "tables": {
+        "CUPTI_ACTIVITY_KIND_GRAPH_TRACE": {
+          "compact": 4497,
+          "source": 4497
+        },
+        "CUPTI_ACTIVITY_KIND_KERNEL": {
+          "compact": 51683,
+          "source": 51683
+        },
+        "CUPTI_ACTIVITY_KIND_RUNTIME": {
+          "compact": 51683,
+          "source": 1351004
+        },
+        "NVTX_EVENTS": {
+          "compact": 15001,
+          "source": 1348603
+        }
+      }
+    },
+    {
+      "compact": "isolated_sm_sweep/profile_sweep_sm20_seed1.sqlite",
+      "compact_bytes": 7688192,
+      "compact_sha256": "88020079e56cd91b16c48279fcd3f7e9f9c60dd4d29a85115c2d699375c06610",
+      "elapsed_seconds": 5.151,
+      "family": "isolated_sm_sweep",
+      "source": "isolated_sm_sweep/profile_sweep_sm20_seed1.sqlite",
+      "source_bytes": 144498688,
+      "source_sha256": "e224b4f1da151f94dee7a454569a2dfa200ed3628ecbf1c17de148d73b5ed541",
+      "tables": {
+        "CUPTI_ACTIVITY_KIND_GRAPH_TRACE": {
+          "compact": 4497,
+          "source": 4497
+        },
+        "CUPTI_ACTIVITY_KIND_KERNEL": {
+          "compact": 51683,
+          "source": 51683
+        },
+        "CUPTI_ACTIVITY_KIND_RUNTIME": {
+          "compact": 51683,
+          "source": 1351004
+        },
+        "NVTX_EVENTS": {
+          "compact": 15001,
+          "source": 1348603
+        }
+      }
+    },
+    {
+      "compact": "isolated_sm_sweep/profile_sweep_sm22_seed1.sqlite",
+      "compact_bytes": 7688192,
+      "compact_sha256": "f3e18dbdfcbf2b9b788d7f84ee3de7e5865b5a19782b1782240d0f8dfddb5b1b",
+      "elapsed_seconds": 5.159,
+      "family": "isolated_sm_sweep",
+      "source": "isolated_sm_sweep/profile_sweep_sm22_seed1.sqlite",
+      "source_bytes": 144482304,
+      "source_sha256": "157752b3d37a87eee1e42ab480e51dffee8062c4be7eacd0365d3ba9f3a96902",
+      "tables": {
+        "CUPTI_ACTIVITY_KIND_GRAPH_TRACE": {
+          "compact": 4497,
+          "source": 4497
+        },
+        "CUPTI_ACTIVITY_KIND_KERNEL": {
+          "compact": 51683,
+          "source": 51683
+        },
+        "CUPTI_ACTIVITY_KIND_RUNTIME": {
+          "compact": 51683,
+          "source": 1351004
+        },
+        "NVTX_EVENTS": {
+          "compact": 15001,
+          "source": 1348603
+        }
+      }
+    },
+    {
+      "compact": "isolated_sm_sweep/profile_sweep_sm24_seed1.sqlite",
+      "compact_bytes": 7684096,
+      "compact_sha256": "9d925e60c83d171aae648ebc8b2a9a21f6adc00b1722da2e6c40c0b2bb52cdde",
+      "elapsed_seconds": 5.147,
+      "family": "isolated_sm_sweep",
+      "source": "isolated_sm_sweep/profile_sweep_sm24_seed1.sqlite",
+      "source_bytes": 144474112,
+      "source_sha256": "342188265835f0f147a6e9e0de325c61629fd8fb8153d6fa2e95532d329f981b",
+      "tables": {
+        "CUPTI_ACTIVITY_KIND_GRAPH_TRACE": {
+          "compact": 4497,
+          "source": 4497
+        },
+        "CUPTI_ACTIVITY_KIND_KERNEL": {
+          "compact": 51683,
+          "source": 51683
+        },
+        "CUPTI_ACTIVITY_KIND_RUNTIME": {
+          "compact": 51683,
+          "source": 1351004
+        },
+        "NVTX_EVENTS": {
+          "compact": 15001,
+          "source": 1348603
+        }
+      }
+    },
+    {
+      "compact": "isolated_sm_sweep/profile_sweep_sm26_seed1.sqlite",
+      "compact_bytes": 7680000,
+      "compact_sha256": "c61216369e23e433315385c33ef0c5e1ca60c81803417e82e9b7cd8571c4122a",
+      "elapsed_seconds": 5.148,
+      "family": "isolated_sm_sweep",
+      "source": "isolated_sm_sweep/profile_sweep_sm26_seed1.sqlite",
+      "source_bytes": 144465920,
+      "source_sha256": "06f23b92ec838671882efa4aa4788ed5952540ddc0fec4960ef41459d92559f0",
+      "tables": {
+        "CUPTI_ACTIVITY_KIND_GRAPH_TRACE": {
+          "compact": 4497,
+          "source": 4497
+        },
+        "CUPTI_ACTIVITY_KIND_KERNEL": {
+          "compact": 51683,
+          "source": 51683
+        },
+        "CUPTI_ACTIVITY_KIND_RUNTIME": {
+          "compact": 51683,
+          "source": 1351004
+        },
+        "NVTX_EVENTS": {
+          "compact": 15001,
+          "source": 1348603
+        }
+      }
+    },
+    {
+      "compact": "isolated_sm_sweep/profile_sweep_sm28_seed1.sqlite",
+      "compact_bytes": 7680000,
+      "compact_sha256": "c049063258756b7795bf4e374cf2fdbc1ef332c05906215208f064b295c789e1",
+      "elapsed_seconds": 5.095,
+      "family": "isolated_sm_sweep",
+      "source": "isolated_sm_sweep/profile_sweep_sm28_seed1.sqlite",
+      "source_bytes": 144449536,
+      "source_sha256": "a18163028818e9617c53fb4a6b62cc58026c0206554060815a9bc9c6c9c02303",
+      "tables": {
+        "CUPTI_ACTIVITY_KIND_GRAPH_TRACE": {
+          "compact": 4497,
+          "source": 4497
+        },
+        "CUPTI_ACTIVITY_KIND_KERNEL": {
+          "compact": 51683,
+          "source": 51683
+        },
+        "CUPTI_ACTIVITY_KIND_RUNTIME": {
+          "compact": 51683,
+          "source": 1351004
+        },
+        "NVTX_EVENTS": {
+          "compact": 15001,
+          "source": 1348603
+        }
+      }
+    },
+    {
+      "compact": "isolated_sm_sweep/profile_sweep_sm2_seed1.sqlite",
+      "compact_bytes": 2605056,
+      "compact_sha256": "54f00cd4f9ae81421b7ea5b25186ac206e1d2967a678deb7b685931bf1ee8bd9",
+      "elapsed_seconds": 1.153,
+      "family": "isolated_sm_sweep",
+      "source": "isolated_sm_sweep/profile_sweep_sm2_seed1.sqlite",
+      "source_bytes": 48783360,
+      "source_sha256": "2bd4d0ee0a425b9a3238a42e7f5bf821a5487a554bfcda3d1dbb343df604110b",
+      "tables": {
+        "CUPTI_ACTIVITY_KIND_GRAPH_TRACE": {
+          "compact": 1497,
+          "source": 1497
+        },
+        "CUPTI_ACTIVITY_KIND_KERNEL": {
+          "compact": 17683,
+          "source": 17683
+        },
+        "CUPTI_ACTIVITY_KIND_RUNTIME": {
+          "compact": 17683,
+          "source": 455004
+        },
+        "NVTX_EVENTS": {
+          "compact": 5001,
+          "source": 449603
+        }
+      }
+    },
+    {
+      "compact": "isolated_sm_sweep/profile_sweep_sm30_seed1.sqlite",
+      "compact_bytes": 7680000,
+      "compact_sha256": "dac03daa431acb3cfcf7a841208f9b1e3bb89c4e8d505ef58b29480162733a48",
+      "elapsed_seconds": 5.116,
+      "family": "isolated_sm_sweep",
+      "source": "isolated_sm_sweep/profile_sweep_sm30_seed1.sqlite",
+      "source_bytes": 144449536,
+      "source_sha256": "4f160272055466cc8e87a4b51c10048f64c5f7efc67e8eb8cbbbd504401e91f9",
+      "tables": {
+        "CUPTI_ACTIVITY_KIND_GRAPH_TRACE": {
+          "compact": 4497,
+          "source": 4497
+        },
+        "CUPTI_ACTIVITY_KIND_KERNEL": {
+          "compact": 51683,
+          "source": 51683
+        },
+        "CUPTI_ACTIVITY_KIND_RUNTIME": {
+          "compact": 51683,
+          "source": 1351004
+        },
+        "NVTX_EVENTS": {
+          "compact": 15001,
+          "source": 1348603
+        }
+      }
+    },
+    {
+      "compact": "isolated_sm_sweep/profile_sweep_sm32_seed1.sqlite",
+      "compact_bytes": 7680000,
+      "compact_sha256": "4a24ad27718971832d188c25464440c863717d7cd40a7b5f17a6f0181cd53189",
+      "elapsed_seconds": 5.141,
+      "family": "isolated_sm_sweep",
+      "source": "isolated_sm_sweep/profile_sweep_sm32_seed1.sqlite",
+      "source_bytes": 144433152,
+      "source_sha256": "9171ad3f8a084b7d2503b30f7a4e4de7fa23bee57f3838d05a271c728171d00b",
+      "tables": {
+        "CUPTI_ACTIVITY_KIND_GRAPH_TRACE": {
+          "compact": 4497,
+          "source": 4497
+        },
+        "CUPTI_ACTIVITY_KIND_KERNEL": {
+          "compact": 51683,
+          "source": 51683
+        },
+        "CUPTI_ACTIVITY_KIND_RUNTIME": {
+          "compact": 51683,
+          "source": 1351004
+        },
+        "NVTX_EVENTS": {
+          "compact": 15001,
+          "source": 1348603
+        }
+      }
+    },
+    {
+      "compact": "isolated_sm_sweep/profile_sweep_sm34_seed1.sqlite",
+      "compact_bytes": 15343616,
+      "compact_sha256": "43bff0592969f53c2bc43f5426e50775bbc8d3c9c594fa267c0d88afb3cd355e",
+      "elapsed_seconds": 10.229,
+      "family": "isolated_sm_sweep",
+      "source": "isolated_sm_sweep/profile_sweep_sm34_seed1.sqlite",
+      "source_bytes": 289546240,
+      "source_sha256": "919f59d664d08071f60016563e1beae4d24b618a12ad99d473711efa85542e8d",
+      "tables": {
+        "CUPTI_ACTIVITY_KIND_GRAPH_TRACE": {
+          "compact": 8997,
+          "source": 8997
+        },
+        "CUPTI_ACTIVITY_KIND_KERNEL": {
+          "compact": 102683,
+          "source": 102683
+        },
+        "CUPTI_ACTIVITY_KIND_RUNTIME": {
+          "compact": 102683,
+          "source": 2695004
+        },
+        "NVTX_EVENTS": {
+          "compact": 30001,
+          "source": 2697103
+        }
+      }
+    },
+    {
+      "compact": "isolated_sm_sweep/profile_sweep_sm36_seed1.sqlite",
+      "compact_bytes": 15343616,
+      "compact_sha256": "d1cd147543cb3a985e449d05009b0f263af41b37a3d3b6b9f15dc16998073ab5",
+      "elapsed_seconds": 10.28,
+      "family": "isolated_sm_sweep",
+      "source": "isolated_sm_sweep/profile_sweep_sm36_seed1.sqlite",
+      "source_bytes": 289554432,
+      "source_sha256": "6930d1d04a3b91c04b16a3f2e74625d000d5312b09e112a041e44fd2894a9969",
+      "tables": {
+        "CUPTI_ACTIVITY_KIND_GRAPH_TRACE": {
+          "compact": 8997,
+          "source": 8997
+        },
+        "CUPTI_ACTIVITY_KIND_KERNEL": {
+          "compact": 102683,
+          "source": 102683
+        },
+        "CUPTI_ACTIVITY_KIND_RUNTIME": {
+          "compact": 102683,
+          "source": 2695004
+        },
+        "NVTX_EVENTS": {
+          "compact": 30001,
+          "source": 2697103
+        }
+      }
+    },
+    {
+      "compact": "isolated_sm_sweep/profile_sweep_sm38_seed1.sqlite",
+      "compact_bytes": 15343616,
+      "compact_sha256": "92afddf9a2f18452ab30ddaf2071e34844cd29e288a54a542059d893c5c4278d",
+      "elapsed_seconds": 10.475,
+      "family": "isolated_sm_sweep",
+      "source": "isolated_sm_sweep/profile_sweep_sm38_seed1.sqlite",
+      "source_bytes": 289554432,
+      "source_sha256": "b5f9c727511602b7132933f39d153071f0e34f107ff022dc0ace4c9ddb9f674f",
+      "tables": {
+        "CUPTI_ACTIVITY_KIND_GRAPH_TRACE": {
+          "compact": 8997,
+          "source": 8997
+        },
+        "CUPTI_ACTIVITY_KIND_KERNEL": {
+          "compact": 102683,
+          "source": 102683
+        },
+        "CUPTI_ACTIVITY_KIND_RUNTIME": {
+          "compact": 102683,
+          "source": 2695004
+        },
+        "NVTX_EVENTS": {
+          "compact": 30001,
+          "source": 2697103
+        }
+      }
+    },
+    {
+      "compact": "isolated_sm_sweep/profile_sweep_sm40_seed1.sqlite",
+      "compact_bytes": 15343616,
+      "compact_sha256": "c56219a2263816c842d31d1727e88e9bf1d08ea1179fe7b097dbce51cf14dadf",
+      "elapsed_seconds": 10.34,
+      "family": "isolated_sm_sweep",
+      "source": "isolated_sm_sweep/profile_sweep_sm40_seed1.sqlite",
+      "source_bytes": 289546240,
+      "source_sha256": "d5782f6817f7ef12705344ce315016e7c9ed58976c77638de83bbcebe9e5d22f",
+      "tables": {
+        "CUPTI_ACTIVITY_KIND_GRAPH_TRACE": {
+          "compact": 8997,
+          "source": 8997
+        },
+        "CUPTI_ACTIVITY_KIND_KERNEL": {
+          "compact": 102683,
+          "source": 102683
+        },
+        "CUPTI_ACTIVITY_KIND_RUNTIME": {
+          "compact": 102683,
+          "source": 2695004
+        },
+        "NVTX_EVENTS": {
+          "compact": 30001,
+          "source": 2697103
+        }
+      }
+    },
+    {
+      "compact": "isolated_sm_sweep/profile_sweep_sm42_seed1.sqlite",
+      "compact_bytes": 15343616,
+      "compact_sha256": "1f256cfe19f03c3d872bdace51434a2b8d6b61dc36589c01d4c847e2b804832e",
+      "elapsed_seconds": 10.266,
+      "family": "isolated_sm_sweep",
+      "source": "isolated_sm_sweep/profile_sweep_sm42_seed1.sqlite",
+      "source_bytes": 289546240,
+      "source_sha256": "d7cb27ecc310c1b520d90c93790ef2f365bd4794e7a01f8085242ec546d8eb76",
+      "tables": {
+        "CUPTI_ACTIVITY_KIND_GRAPH_TRACE": {
+          "compact": 8997,
+          "source": 8997
+        },
+        "CUPTI_ACTIVITY_KIND_KERNEL": {
+          "compact": 102683,
+          "source": 102683
+        },
+        "CUPTI_ACTIVITY_KIND_RUNTIME": {
+          "compact": 102683,
+          "source": 2695004
+        },
+        "NVTX_EVENTS": {
+          "compact": 30001,
+          "source": 2697103
+        }
+      }
+    },
+    {
+      "compact": "isolated_sm_sweep/profile_sweep_sm44_seed1.sqlite",
+      "compact_bytes": 15343616,
+      "compact_sha256": "f34fd8389388f8e07d0ced13ebc45f11d3b899f68fbba041dcaf95173bfde91e",
+      "elapsed_seconds": 10.126,
+      "family": "isolated_sm_sweep",
+      "source": "isolated_sm_sweep/profile_sweep_sm44_seed1.sqlite",
+      "source_bytes": 289546240,
+      "source_sha256": "379c62988e2da7cdaf259513cd350f56365958d292b67ab67b61739a0d533450",
+      "tables": {
+        "CUPTI_ACTIVITY_KIND_GRAPH_TRACE": {
+          "compact": 8997,
+          "source": 8997
+        },
+        "CUPTI_ACTIVITY_KIND_KERNEL": {
+          "compact": 102683,
+          "source": 102683
+        },
+        "CUPTI_ACTIVITY_KIND_RUNTIME": {
+          "compact": 102683,
+          "source": 2695004
+        },
+        "NVTX_EVENTS": {
+          "compact": 30001,
+          "source": 2697103
+        }
+      }
+    },
+    {
+      "compact": "isolated_sm_sweep/profile_sweep_sm46_seed1.sqlite",
+      "compact_bytes": 15343616,
+      "compact_sha256": "037800df004c693ee69283ba8c15961a404b41cb280a817c71bb663a394e1e13",
+      "elapsed_seconds": 10.237,
+      "family": "isolated_sm_sweep",
+      "source": "isolated_sm_sweep/profile_sweep_sm46_seed1.sqlite",
+      "source_bytes": 289538048,
+      "source_sha256": "f5d147bd7b57a191e2e89196ea9f325ec1d27df3102d91d409807ab8d86f9f5f",
+      "tables": {
+        "CUPTI_ACTIVITY_KIND_GRAPH_TRACE": {
+          "compact": 8997,
+          "source": 8997
+        },
+        "CUPTI_ACTIVITY_KIND_KERNEL": {
+          "compact": 102683,
+          "source": 102683
+        },
+        "CUPTI_ACTIVITY_KIND_RUNTIME": {
+          "compact": 102683,
+          "source": 2695004
+        },
+        "NVTX_EVENTS": {
+          "compact": 30001,
+          "source": 2697103
+        }
+      }
+    },
+    {
+      "compact": "isolated_sm_sweep/profile_sweep_sm48_seed1.sqlite",
+      "compact_bytes": 15343616,
+      "compact_sha256": "5a2f97889a11ad8e1846ea1c50b7ab304254d0ed22a6886c3be0acf15dd80cd8",
+      "elapsed_seconds": 10.327,
+      "family": "isolated_sm_sweep",
+      "source": "isolated_sm_sweep/profile_sweep_sm48_seed1.sqlite",
+      "source_bytes": 289558528,
+      "source_sha256": "833a350620a59036647821f0fd33294ee4c541d87584b3a3b5bdd9d9860d3a34",
+      "tables": {
+        "CUPTI_ACTIVITY_KIND_GRAPH_TRACE": {
+          "compact": 8997,
+          "source": 8997
+        },
+        "CUPTI_ACTIVITY_KIND_KERNEL": {
+          "compact": 102683,
+          "source": 102683
+        },
+        "CUPTI_ACTIVITY_KIND_RUNTIME": {
+          "compact": 102683,
+          "source": 2695004
+        },
+        "NVTX_EVENTS": {
+          "compact": 30001,
+          "source": 2697103
+        }
+      }
+    },
+    {
+      "compact": "isolated_sm_sweep/profile_sweep_sm4_seed1.sqlite",
+      "compact_bytes": 2605056,
+      "compact_sha256": "cd8ffacb70880288fac6733a616c760a95dba3b2e0ba260020fdbf1510782b68",
+      "elapsed_seconds": 1.077,
+      "family": "isolated_sm_sweep",
+      "source": "isolated_sm_sweep/profile_sweep_sm4_seed1.sqlite",
+      "source_bytes": 48766976,
+      "source_sha256": "c3bebf7da119d86eb65806068a5ffc4bcff3966ea70f2fc945602f24c8d50eba",
+      "tables": {
+        "CUPTI_ACTIVITY_KIND_GRAPH_TRACE": {
+          "compact": 1497,
+          "source": 1497
+        },
+        "CUPTI_ACTIVITY_KIND_KERNEL": {
+          "compact": 17683,
+          "source": 17683
+        },
+        "CUPTI_ACTIVITY_KIND_RUNTIME": {
+          "compact": 17683,
+          "source": 455004
+        },
+        "NVTX_EVENTS": {
+          "compact": 5001,
+          "source": 449603
+        }
+      }
+    },
+    {
+      "compact": "isolated_sm_sweep/profile_sweep_sm50_seed1.sqlite",
+      "compact_bytes": 15343616,
+      "compact_sha256": "7d76711cceadda39a3114fee342ba08110eefe8e25f6f97827cce4d668e252dd",
+      "elapsed_seconds": 10.134,
+      "family": "isolated_sm_sweep",
+      "source": "isolated_sm_sweep/profile_sweep_sm50_seed1.sqlite",
+      "source_bytes": 289525760,
+      "source_sha256": "50e15655c309fd49211b4f29224cb937461fe30a425d2e3239c7df25b990efe5",
+      "tables": {
+        "CUPTI_ACTIVITY_KIND_GRAPH_TRACE": {
+          "compact": 8997,
+          "source": 8997
+        },
+        "CUPTI_ACTIVITY_KIND_KERNEL": {
+          "compact": 102683,
+          "source": 102683
+        },
+        "CUPTI_ACTIVITY_KIND_RUNTIME": {
+          "compact": 102683,
+          "source": 2695004
+        },
+        "NVTX_EVENTS": {
+          "compact": 30001,
+          "source": 2697103
+        }
+      }
+    },
+    {
+      "compact": "isolated_sm_sweep/profile_sweep_sm52_seed1.sqlite",
+      "compact_bytes": 15343616,
+      "compact_sha256": "1da744b64289a81d4aa3366a044633097fe507bec76b9606923964cf5351d453",
+      "elapsed_seconds": 10.212,
+      "family": "isolated_sm_sweep",
+      "source": "isolated_sm_sweep/profile_sweep_sm52_seed1.sqlite",
+      "source_bytes": 289513472,
+      "source_sha256": "fae99be5bb2d539245d7b4f801d2cbe0af7e94d5383380558ea346951e5458cc",
+      "tables": {
+        "CUPTI_ACTIVITY_KIND_GRAPH_TRACE": {
+          "compact": 8997,
+          "source": 8997
+        },
+        "CUPTI_ACTIVITY_KIND_KERNEL": {
+          "compact": 102683,
+          "source": 102683
+        },
+        "CUPTI_ACTIVITY_KIND_RUNTIME": {
+          "compact": 102683,
+          "source": 2695004
+        },
+        "NVTX_EVENTS": {
+          "compact": 30001,
+          "source": 2697103
+        }
+      }
+    },
+    {
+      "compact": "isolated_sm_sweep/profile_sweep_sm54_seed1.sqlite",
+      "compact_bytes": 15343616,
+      "compact_sha256": "5e00477e6c9132d22fa1d51dfe62a83ab249fa1b61b38d956eca728eb84952a5",
+      "elapsed_seconds": 10.413,
+      "family": "isolated_sm_sweep",
+      "source": "isolated_sm_sweep/profile_sweep_sm54_seed1.sqlite",
+      "source_bytes": 289517568,
+      "source_sha256": "658bf46596ccdadccd29253968e4d19624d485129c19e35797da86088e31e1f5",
+      "tables": {
+        "CUPTI_ACTIVITY_KIND_GRAPH_TRACE": {
+          "compact": 8997,
+          "source": 8997
+        },
+        "CUPTI_ACTIVITY_KIND_KERNEL": {
+          "compact": 102683,
+          "source": 102683
+        },
+        "CUPTI_ACTIVITY_KIND_RUNTIME": {
+          "compact": 102683,
+          "source": 2695004
+        },
+        "NVTX_EVENTS": {
+          "compact": 30001,
+          "source": 2697103
+        }
+      }
+    },
+    {
+      "compact": "isolated_sm_sweep/profile_sweep_sm56_seed1.sqlite",
+      "compact_bytes": 15343616,
+      "compact_sha256": "ad51bf79a074d25e01f259b181a28bc087cb3a0c72ca17633504878ac5bf389c",
+      "elapsed_seconds": 10.418,
+      "family": "isolated_sm_sweep",
+      "source": "isolated_sm_sweep/profile_sweep_sm56_seed1.sqlite",
+      "source_bytes": 289509376,
+      "source_sha256": "7657cc0d5061d9eed084a1e7e795bdb4a382076c050b1f1d794a81f75ffbfc5b",
+      "tables": {
+        "CUPTI_ACTIVITY_KIND_GRAPH_TRACE": {
+          "compact": 8997,
+          "source": 8997
+        },
+        "CUPTI_ACTIVITY_KIND_KERNEL": {
+          "compact": 102683,
+          "source": 102683
+        },
+        "CUPTI_ACTIVITY_KIND_RUNTIME": {
+          "compact": 102683,
+          "source": 2695004
+        },
+        "NVTX_EVENTS": {
+          "compact": 30001,
+          "source": 2697103
+        }
+      }
+    },
+    {
+      "compact": "isolated_sm_sweep/profile_sweep_sm58_seed1.sqlite",
+      "compact_bytes": 15343616,
+      "compact_sha256": "dbb5abbb15d3905c08b0f4097d6b75fbb7c533463cfc1d56e78215b3e0772d05",
+      "elapsed_seconds": 10.54,
+      "family": "isolated_sm_sweep",
+      "source": "isolated_sm_sweep/profile_sweep_sm58_seed1.sqlite",
+      "source_bytes": 289517568,
+      "source_sha256": "3173f872a97aa1fc77e35c4b4640a9a10ab359db44b954a24b2e38b3cbff7139",
+      "tables": {
+        "CUPTI_ACTIVITY_KIND_GRAPH_TRACE": {
+          "compact": 8997,
+          "source": 8997
+        },
+        "CUPTI_ACTIVITY_KIND_KERNEL": {
+          "compact": 102683,
+          "source": 102683
+        },
+        "CUPTI_ACTIVITY_KIND_RUNTIME": {
+          "compact": 102683,
+          "source": 2695004
+        },
+        "NVTX_EVENTS": {
+          "compact": 30001,
+          "source": 2697103
+        }
+      }
+    },
+    {
+      "compact": "isolated_sm_sweep/profile_sweep_sm60_seed1.sqlite",
+      "compact_bytes": 15343616,
+      "compact_sha256": "03851c54807b7d0f22d5d8582d31a9e7306450a1d7c0a5339a962cfc8abfb0e7",
+      "elapsed_seconds": 10.616,
+      "family": "isolated_sm_sweep",
+      "source": "isolated_sm_sweep/profile_sweep_sm60_seed1.sqlite",
+      "source_bytes": 289517568,
+      "source_sha256": "12315c78feb49da2bf554ec1e11244cb2f292537505b03fdb42bf98434f7b25d",
+      "tables": {
+        "CUPTI_ACTIVITY_KIND_GRAPH_TRACE": {
+          "compact": 8997,
+          "source": 8997
+        },
+        "CUPTI_ACTIVITY_KIND_KERNEL": {
+          "compact": 102683,
+          "source": 102683
+        },
+        "CUPTI_ACTIVITY_KIND_RUNTIME": {
+          "compact": 102683,
+          "source": 2695004
+        },
+        "NVTX_EVENTS": {
+          "compact": 30001,
+          "source": 2697103
+        }
+      }
+    },
+    {
+      "compact": "isolated_sm_sweep/profile_sweep_sm60_seed2.sqlite",
+      "compact_bytes": 15343616,
+      "compact_sha256": "f69ec6aeab6adc6d4b1cce08726ee0757a159c7c1e46f1d4be4c5da63794912c",
+      "elapsed_seconds": 10.598,
+      "family": "isolated_sm_sweep",
+      "source": "isolated_sm_sweep/profile_sweep_sm60_seed2.sqlite",
+      "source_bytes": 289472512,
+      "source_sha256": "155a3eef723216a173e7b7d6b75a97f941dce9382fb5ba321ef69422961c8754",
+      "tables": {
+        "CUPTI_ACTIVITY_KIND_GRAPH_TRACE": {
+          "compact": 8997,
+          "source": 8997
+        },
+        "CUPTI_ACTIVITY_KIND_KERNEL": {
+          "compact": 102683,
+          "source": 102683
+        },
+        "CUPTI_ACTIVITY_KIND_RUNTIME": {
+          "compact": 102683,
+          "source": 2695004
+        },
+        "NVTX_EVENTS": {
+          "compact": 30001,
+          "source": 2697103
+        }
+      }
+    },
+    {
+      "compact": "isolated_sm_sweep/profile_sweep_sm60_seed3.sqlite",
+      "compact_bytes": 15343616,
+      "compact_sha256": "b50afada765818dcb344774700ef3a053e10fd98b644ad1b50b96c9da26f3305",
+      "elapsed_seconds": 10.586,
+      "family": "isolated_sm_sweep",
+      "source": "isolated_sm_sweep/profile_sweep_sm60_seed3.sqlite",
+      "source_bytes": 289472512,
+      "source_sha256": "99a214a95955ca74a24aeb6b1e19f50fc30043480782b0a26abaf626adbf4ef4",
+      "tables": {
+        "CUPTI_ACTIVITY_KIND_GRAPH_TRACE": {
+          "compact": 8997,
+          "source": 8997
+        },
+        "CUPTI_ACTIVITY_KIND_KERNEL": {
+          "compact": 102683,
+          "source": 102683
+        },
+        "CUPTI_ACTIVITY_KIND_RUNTIME": {
+          "compact": 102683,
+          "source": 2695004
+        },
+        "NVTX_EVENTS": {
+          "compact": 30001,
+          "source": 2697103
+        }
+      }
+    },
+    {
+      "compact": "isolated_sm_sweep/profile_sweep_sm60_seed4.sqlite",
+      "compact_bytes": 15343616,
+      "compact_sha256": "5bc6d047541d443ff72b9c4e6690fa96aa3c24866f979bb88c61170905fd1979",
+      "elapsed_seconds": 10.358,
+      "family": "isolated_sm_sweep",
+      "source": "isolated_sm_sweep/profile_sweep_sm60_seed4.sqlite",
+      "source_bytes": 289480704,
+      "source_sha256": "68fd414da0fd8200b3c8a14b59f8b787cc1a5b2e00d59f89ac3e5b596bf7a5ca",
+      "tables": {
+        "CUPTI_ACTIVITY_KIND_GRAPH_TRACE": {
+          "compact": 8997,
+          "source": 8997
+        },
+        "CUPTI_ACTIVITY_KIND_KERNEL": {
+          "compact": 102683,
+          "source": 102683
+        },
+        "CUPTI_ACTIVITY_KIND_RUNTIME": {
+          "compact": 102683,
+          "source": 2695004
+        },
+        "NVTX_EVENTS": {
+          "compact": 30001,
+          "source": 2697103
+        }
+      }
+    },
+    {
+      "compact": "isolated_sm_sweep/profile_sweep_sm62_seed1.sqlite",
+      "compact_bytes": 15343616,
+      "compact_sha256": "dc57dae58979476c79602ab0f36836924802c60162faedf6155664f327ccb94c",
+      "elapsed_seconds": 10.286,
+      "family": "isolated_sm_sweep",
+      "source": "isolated_sm_sweep/profile_sweep_sm62_seed1.sqlite",
+      "source_bytes": 289509376,
+      "source_sha256": "06c27022f1d753f04f17dcfe1d10a26b62f722c8285ebcf5b2b1b84ec38c92dc",
+      "tables": {
+        "CUPTI_ACTIVITY_KIND_GRAPH_TRACE": {
+          "compact": 8997,
+          "source": 8997
+        },
+        "CUPTI_ACTIVITY_KIND_KERNEL": {
+          "compact": 102683,
+          "source": 102683
+        },
+        "CUPTI_ACTIVITY_KIND_RUNTIME": {
+          "compact": 102683,
+          "source": 2695004
+        },
+        "NVTX_EVENTS": {
+          "compact": 30001,
+          "source": 2697103
+        }
+      }
+    },
+    {
+      "compact": "isolated_sm_sweep/profile_sweep_sm64_seed1.sqlite",
+      "compact_bytes": 15343616,
+      "compact_sha256": "51d848eb1a2d396cd5bc136147060d2785f2dfa954b28cffd96e4f395788a172",
+      "elapsed_seconds": 10.296,
+      "family": "isolated_sm_sweep",
+      "source": "isolated_sm_sweep/profile_sweep_sm64_seed1.sqlite",
+      "source_bytes": 289497088,
+      "source_sha256": "b21d478255a363fadefbbf2365f2121138edf5de8e84d5c7d626c356916c66a8",
+      "tables": {
+        "CUPTI_ACTIVITY_KIND_GRAPH_TRACE": {
+          "compact": 8997,
+          "source": 8997
+        },
+        "CUPTI_ACTIVITY_KIND_KERNEL": {
+          "compact": 102683,
+          "source": 102683
+        },
+        "CUPTI_ACTIVITY_KIND_RUNTIME": {
+          "compact": 102683,
+          "source": 2695004
+        },
+        "NVTX_EVENTS": {
+          "compact": 30001,
+          "source": 2697103
+        }
+      }
+    },
+    {
+      "compact": "isolated_sm_sweep/profile_sweep_sm66_seed1.sqlite",
+      "compact_bytes": 15343616,
+      "compact_sha256": "d31ea9ce10268d8973ba4e7000ef919edab24c261469542959ed232e09c2a1e3",
+      "elapsed_seconds": 10.301,
+      "family": "isolated_sm_sweep",
+      "source": "isolated_sm_sweep/profile_sweep_sm66_seed1.sqlite",
+      "source_bytes": 289484800,
+      "source_sha256": "749f08f6d7e986e29f05f333d8555580b239b35564b0c2abb0556c727b4a5592",
+      "tables": {
+        "CUPTI_ACTIVITY_KIND_GRAPH_TRACE": {
+          "compact": 8997,
+          "source": 8997
+        },
+        "CUPTI_ACTIVITY_KIND_KERNEL": {
+          "compact": 102683,
+          "source": 102683
+        },
+        "CUPTI_ACTIVITY_KIND_RUNTIME": {
+          "compact": 102683,
+          "source": 2695004
+        },
+        "NVTX_EVENTS": {
+          "compact": 30001,
+          "source": 2697103
+        }
+      }
+    },
+    {
+      "compact": "isolated_sm_sweep/profile_sweep_sm68_seed1.sqlite",
+      "compact_bytes": 15343616,
+      "compact_sha256": "4f3ec7db29308e244e892dcd9a83ba003d6a8eb90edf8aba07c218e2b2bbfe0c",
+      "elapsed_seconds": 10.091,
+      "family": "isolated_sm_sweep",
+      "source": "isolated_sm_sweep/profile_sweep_sm68_seed1.sqlite",
+      "source_bytes": 289501184,
+      "source_sha256": "2e84212ed52d42c83591e41f1d511950700db053284a5d7402e344f69c82a071",
+      "tables": {
+        "CUPTI_ACTIVITY_KIND_GRAPH_TRACE": {
+          "compact": 8997,
+          "source": 8997
+        },
+        "CUPTI_ACTIVITY_KIND_KERNEL": {
+          "compact": 102683,
+          "source": 102683
+        },
+        "CUPTI_ACTIVITY_KIND_RUNTIME": {
+          "compact": 102683,
+          "source": 2695004
+        },
+        "NVTX_EVENTS": {
+          "compact": 30001,
+          "source": 2697103
+        }
+      }
+    },
+    {
+      "compact": "isolated_sm_sweep/profile_sweep_sm6_seed1.sqlite",
+      "compact_bytes": 2605056,
+      "compact_sha256": "5db0b9b73df75ccbd0317f39262596f27173fcb76d058a4e96a10ad947be66f9",
+      "elapsed_seconds": 1.667,
+      "family": "isolated_sm_sweep",
+      "source": "isolated_sm_sweep/profile_sweep_sm6_seed1.sqlite",
+      "source_bytes": 48750592,
+      "source_sha256": "e663da5d6a69815eb1065b9c08f41f945a9be2df25fa48b6a772b48b981544ae",
+      "tables": {
+        "CUPTI_ACTIVITY_KIND_GRAPH_TRACE": {
+          "compact": 1497,
+          "source": 1497
+        },
+        "CUPTI_ACTIVITY_KIND_KERNEL": {
+          "compact": 17683,
+          "source": 17683
+        },
+        "CUPTI_ACTIVITY_KIND_RUNTIME": {
+          "compact": 17683,
+          "source": 455004
+        },
+        "NVTX_EVENTS": {
+          "compact": 5001,
+          "source": 449603
+        }
+      }
+    },
+    {
+      "compact": "isolated_sm_sweep/profile_sweep_sm70_seed1.sqlite",
+      "compact_bytes": 15343616,
+      "compact_sha256": "90de93dfe149defc5446a5e00413f935b27ccb607a20b54d3e901c9a4a4a30fc",
+      "elapsed_seconds": 10.034,
+      "family": "isolated_sm_sweep",
+      "source": "isolated_sm_sweep/profile_sweep_sm70_seed1.sqlite",
+      "source_bytes": 289488896,
+      "source_sha256": "58d9edc4676add550eaa85cd551fde18a411d71fc7d04873a124938ef528620e",
+      "tables": {
+        "CUPTI_ACTIVITY_KIND_GRAPH_TRACE": {
+          "compact": 8997,
+          "source": 8997
+        },
+        "CUPTI_ACTIVITY_KIND_KERNEL": {
+          "compact": 102683,
+          "source": 102683
+        },
+        "CUPTI_ACTIVITY_KIND_RUNTIME": {
+          "compact": 102683,
+          "source": 2695004
+        },
+        "NVTX_EVENTS": {
+          "compact": 30001,
+          "source": 2697103
+        }
+      }
+    },
+    {
+      "compact": "isolated_sm_sweep/profile_sweep_sm72_seed1.sqlite",
+      "compact_bytes": 15343616,
+      "compact_sha256": "4a65ead0634abc181b652d2b90807c6934077314cffa6f8848288ddec369169f",
+      "elapsed_seconds": 10.121,
+      "family": "isolated_sm_sweep",
+      "source": "isolated_sm_sweep/profile_sweep_sm72_seed1.sqlite",
+      "source_bytes": 289476608,
+      "source_sha256": "3672a2657e84b1fbe00244c590f05d6318810333586b9ee0dc322529239cde90",
+      "tables": {
+        "CUPTI_ACTIVITY_KIND_GRAPH_TRACE": {
+          "compact": 8997,
+          "source": 8997
+        },
+        "CUPTI_ACTIVITY_KIND_KERNEL": {
+          "compact": 102683,
+          "source": 102683
+        },
+        "CUPTI_ACTIVITY_KIND_RUNTIME": {
+          "compact": 102683,
+          "source": 2695004
+        },
+        "NVTX_EVENTS": {
+          "compact": 30001,
+          "source": 2697103
+        }
+      }
+    },
+    {
+      "compact": "isolated_sm_sweep/profile_sweep_sm74_seed1.sqlite",
+      "compact_bytes": 25604096,
+      "compact_sha256": "03df8a947414e3c84824f1af710df45bde9f601a7ae3046b275f7ae206437c9d",
+      "elapsed_seconds": 17.188,
+      "family": "isolated_sm_sweep",
+      "source": "isolated_sm_sweep/profile_sweep_sm74_seed1.sqlite",
+      "source_bytes": 486051840,
+      "source_sha256": "2ab5a56c9aea5109620ab752b11d71ec5eee5ed2b326e6d7fa47010b754bb359",
+      "tables": {
+        "CUPTI_ACTIVITY_KIND_GRAPH_TRACE": {
+          "compact": 14997,
+          "source": 14997
+        },
+        "CUPTI_ACTIVITY_KIND_KERNEL": {
+          "compact": 170683,
+          "source": 170683
+        },
+        "CUPTI_ACTIVITY_KIND_RUNTIME": {
+          "compact": 170683,
+          "source": 4487004
+        },
+        "NVTX_EVENTS": {
+          "compact": 50001,
+          "source": 4495103
+        }
+      }
+    },
+    {
+      "compact": "isolated_sm_sweep/profile_sweep_sm76_seed1.sqlite",
+      "compact_bytes": 25600000,
+      "compact_sha256": "675174e7d26891aaf09b294ced8a3be1f2a6722c72dfce3a48bf5bb1f6e20a00",
+      "elapsed_seconds": 17.188,
+      "family": "isolated_sm_sweep",
+      "source": "isolated_sm_sweep/profile_sweep_sm76_seed1.sqlite",
+      "source_bytes": 486043648,
+      "source_sha256": "c5996d2964ea3c0de53ef46c4d6b1656c62db97110adc795c2b5e1cb5d2060bb",
+      "tables": {
+        "CUPTI_ACTIVITY_KIND_GRAPH_TRACE": {
+          "compact": 14997,
+          "source": 14997
+        },
+        "CUPTI_ACTIVITY_KIND_KERNEL": {
+          "compact": 170683,
+          "source": 170683
+        },
+        "CUPTI_ACTIVITY_KIND_RUNTIME": {
+          "compact": 170683,
+          "source": 4487004
+        },
+        "NVTX_EVENTS": {
+          "compact": 50001,
+          "source": 4495103
+        }
+      }
+    },
+    {
+      "compact": "isolated_sm_sweep/profile_sweep_sm78_seed1.sqlite",
+      "compact_bytes": 25600000,
+      "compact_sha256": "c10d331fd92dc21fa0e39cc951c7e057030a8a2294890e30b8fb68fd9a70c873",
+      "elapsed_seconds": 17.24,
+      "family": "isolated_sm_sweep",
+      "source": "isolated_sm_sweep/profile_sweep_sm78_seed1.sqlite",
+      "source_bytes": 486043648,
+      "source_sha256": "a1f529da66eda1e087340a0ef98f98a3db27a06fd5b84d24e1c2d09db0d0f1cb",
+      "tables": {
+        "CUPTI_ACTIVITY_KIND_GRAPH_TRACE": {
+          "compact": 14997,
+          "source": 14997
+        },
+        "CUPTI_ACTIVITY_KIND_KERNEL": {
+          "compact": 170683,
+          "source": 170683
+        },
+        "CUPTI_ACTIVITY_KIND_RUNTIME": {
+          "compact": 170683,
+          "source": 4487004
+        },
+        "NVTX_EVENTS": {
+          "compact": 50001,
+          "source": 4495103
+        }
+      }
+    },
+    {
+      "compact": "isolated_sm_sweep/profile_sweep_sm80_seed1.sqlite",
+      "compact_bytes": 25600000,
+      "compact_sha256": "d51333b3d2cd8e4a32ac9548670d06b0e9613dd2099c90c37f15c17ec4a8c365",
+      "elapsed_seconds": 17.426,
+      "family": "isolated_sm_sweep",
+      "source": "isolated_sm_sweep/profile_sweep_sm80_seed1.sqlite",
+      "source_bytes": 486035456,
+      "source_sha256": "14bae4004610cdd47586331511c0457ec8151d2f100ae4fcac36038170e5a85f",
+      "tables": {
+        "CUPTI_ACTIVITY_KIND_GRAPH_TRACE": {
+          "compact": 14997,
+          "source": 14997
+        },
+        "CUPTI_ACTIVITY_KIND_KERNEL": {
+          "compact": 170683,
+          "source": 170683
+        },
+        "CUPTI_ACTIVITY_KIND_RUNTIME": {
+          "compact": 170683,
+          "source": 4487004
+        },
+        "NVTX_EVENTS": {
+          "compact": 50001,
+          "source": 4495103
+        }
+      }
+    },
+    {
+      "compact": "isolated_sm_sweep/profile_sweep_sm80_seed2.sqlite",
+      "compact_bytes": 25600000,
+      "compact_sha256": "0b08ee2e730e47c2fe1b41a25b4247aed69b86591b0f00f41ada4fbc96c8f3b3",
+      "elapsed_seconds": 17.68,
+      "family": "isolated_sm_sweep",
+      "source": "isolated_sm_sweep/profile_sweep_sm80_seed2.sqlite",
+      "source_bytes": 486031360,
+      "source_sha256": "7de5ce23e14cceff9a6e47df232aaa9ea2667f081b44c46e59d00c9bef4df548",
+      "tables": {
+        "CUPTI_ACTIVITY_KIND_GRAPH_TRACE": {
+          "compact": 14997,
+          "source": 14997
+        },
+        "CUPTI_ACTIVITY_KIND_KERNEL": {
+          "compact": 170683,
+          "source": 170683
+        },
+        "CUPTI_ACTIVITY_KIND_RUNTIME": {
+          "compact": 170683,
+          "source": 4487004
+        },
+        "NVTX_EVENTS": {
+          "compact": 50001,
+          "source": 4495103
+        }
+      }
+    },
+    {
+      "compact": "isolated_sm_sweep/profile_sweep_sm80_seed3.sqlite",
+      "compact_bytes": 25604096,
+      "compact_sha256": "bc43e99e3829911e626266d582e5717e0b9f3e1ff35e83bf5ab6a58a4ed440c0",
+      "elapsed_seconds": 17.779,
+      "family": "isolated_sm_sweep",
+      "source": "isolated_sm_sweep/profile_sweep_sm80_seed3.sqlite",
+      "source_bytes": 486039552,
+      "source_sha256": "59291fb7c7df96f7f9362daa17198d99bcf3d2d55c26d3b053b1175ea6ce29f8",
+      "tables": {
+        "CUPTI_ACTIVITY_KIND_GRAPH_TRACE": {
+          "compact": 14997,
+          "source": 14997
+        },
+        "CUPTI_ACTIVITY_KIND_KERNEL": {
+          "compact": 170683,
+          "source": 170683
+        },
+        "CUPTI_ACTIVITY_KIND_RUNTIME": {
+          "compact": 170683,
+          "source": 4487004
+        },
+        "NVTX_EVENTS": {
+          "compact": 50001,
+          "source": 4495103
+        }
+      }
+    },
+    {
+      "compact": "isolated_sm_sweep/profile_sweep_sm80_seed4.sqlite",
+      "compact_bytes": 25600000,
+      "compact_sha256": "02069af990628e67310358d3a8cd1e3c5f9bddcde02dd99334416a8d921ddb91",
+      "elapsed_seconds": 17.669,
+      "family": "isolated_sm_sweep",
+      "source": "isolated_sm_sweep/profile_sweep_sm80_seed4.sqlite",
+      "source_bytes": 486027264,
+      "source_sha256": "a57adcf43a4cd40acda0ca36b345fb40e2cf20e0f5ef34b0eb87488ac1cc4fcb",
+      "tables": {
+        "CUPTI_ACTIVITY_KIND_GRAPH_TRACE": {
+          "compact": 14997,
+          "source": 14997
+        },
+        "CUPTI_ACTIVITY_KIND_KERNEL": {
+          "compact": 170683,
+          "source": 170683
+        },
+        "CUPTI_ACTIVITY_KIND_RUNTIME": {
+          "compact": 170683,
+          "source": 4487004
+        },
+        "NVTX_EVENTS": {
+          "compact": 50001,
+          "source": 4495103
+        }
+      }
+    },
+    {
+      "compact": "isolated_sm_sweep/profile_sweep_sm82_seed1.sqlite",
+      "compact_bytes": 25600000,
+      "compact_sha256": "68587035f684f97e01bd54a66530caceacc9a04cb7b8d42990a420cf884b3da0",
+      "elapsed_seconds": 17.469,
+      "family": "isolated_sm_sweep",
+      "source": "isolated_sm_sweep/profile_sweep_sm82_seed1.sqlite",
+      "source_bytes": 486047744,
+      "source_sha256": "07276755ad3cc529d04fafc372ef17198be566e86083ab6c06eebd3d6dd7ac9b",
+      "tables": {
+        "CUPTI_ACTIVITY_KIND_GRAPH_TRACE": {
+          "compact": 14997,
+          "source": 14997
+        },
+        "CUPTI_ACTIVITY_KIND_KERNEL": {
+          "compact": 170683,
+          "source": 170683
+        },
+        "CUPTI_ACTIVITY_KIND_RUNTIME": {
+          "compact": 170683,
+          "source": 4487004
+        },
+        "NVTX_EVENTS": {
+          "compact": 50001,
+          "source": 4495103
+        }
+      }
+    },
+    {
+      "compact": "isolated_sm_sweep/profile_sweep_sm84_seed1.sqlite",
+      "compact_bytes": 25600000,
+      "compact_sha256": "95855805b7f0ee2d72c0437db0d3d58c8489a4d086e1970664ff2413bb94df44",
+      "elapsed_seconds": 17.712,
+      "family": "isolated_sm_sweep",
+      "source": "isolated_sm_sweep/profile_sweep_sm84_seed1.sqlite",
+      "source_bytes": 486035456,
+      "source_sha256": "e3f378558faf10d51f64cd4bdfa454758ccfa17f36f9dedc8064bc40225df527",
+      "tables": {
+        "CUPTI_ACTIVITY_KIND_GRAPH_TRACE": {
+          "compact": 14997,
+          "source": 14997
+        },
+        "CUPTI_ACTIVITY_KIND_KERNEL": {
+          "compact": 170683,
+          "source": 170683
+        },
+        "CUPTI_ACTIVITY_KIND_RUNTIME": {
+          "compact": 170683,
+          "source": 4487004
+        },
+        "NVTX_EVENTS": {
+          "compact": 50001,
+          "source": 4495103
+        }
+      }
+    },
+    {
+      "compact": "isolated_sm_sweep/profile_sweep_sm86_seed1.sqlite",
+      "compact_bytes": 25604096,
+      "compact_sha256": "f2ed1ccb7894f201ba93401afe7461213f469e1b1a65b8f05628f733ecf30155",
+      "elapsed_seconds": 17.43,
+      "family": "isolated_sm_sweep",
+      "source": "isolated_sm_sweep/profile_sweep_sm86_seed1.sqlite",
+      "source_bytes": 486084608,
+      "source_sha256": "9768088fd6cba5b3897cb00adc1ad9155025ddbcc3a1a3a4178ad94cde5e43c1",
+      "tables": {
+        "CUPTI_ACTIVITY_KIND_GRAPH_TRACE": {
+          "compact": 14997,
+          "source": 14997
+        },
+        "CUPTI_ACTIVITY_KIND_KERNEL": {
+          "compact": 170683,
+          "source": 170683
+        },
+        "CUPTI_ACTIVITY_KIND_RUNTIME": {
+          "compact": 170683,
+          "source": 4487004
+        },
+        "NVTX_EVENTS": {
+          "compact": 50001,
+          "source": 4495103
+        }
+      }
+    },
+    {
+      "compact": "isolated_sm_sweep/profile_sweep_sm88_seed1.sqlite",
+      "compact_bytes": 25600000,
+      "compact_sha256": "05a93b9d5078e909f52cfc171a9b213da2be307a0d4d7e2de15c331352d70fa7",
+      "elapsed_seconds": 17.652,
+      "family": "isolated_sm_sweep",
+      "source": "isolated_sm_sweep/profile_sweep_sm88_seed1.sqlite",
+      "source_bytes": 486035456,
+      "source_sha256": "5fdd514551d75a0286b53af59ea04d4a59332e35451e3e1992cad54fa7331a93",
+      "tables": {
+        "CUPTI_ACTIVITY_KIND_GRAPH_TRACE": {
+          "compact": 14997,
+          "source": 14997
+        },
+        "CUPTI_ACTIVITY_KIND_KERNEL": {
+          "compact": 170683,
+          "source": 170683
+        },
+        "CUPTI_ACTIVITY_KIND_RUNTIME": {
+          "compact": 170683,
+          "source": 4487004
+        },
+        "NVTX_EVENTS": {
+          "compact": 50001,
+          "source": 4495103
+        }
+      }
+    },
+    {
+      "compact": "isolated_sm_sweep/profile_sweep_sm8_seed1.sqlite",
+      "compact_bytes": 2600960,
+      "compact_sha256": "a062c732b45e1d48cc8a803d53883fc83f20584ac57238a7c7c9673130b5d951",
+      "elapsed_seconds": 1.738,
+      "family": "isolated_sm_sweep",
+      "source": "isolated_sm_sweep/profile_sweep_sm8_seed1.sqlite",
+      "source_bytes": 48734208,
+      "source_sha256": "2af87d75d2923e60d1de85c5335c79db36ed827dac91b3e1b91303cdc5406a51",
+      "tables": {
+        "CUPTI_ACTIVITY_KIND_GRAPH_TRACE": {
+          "compact": 1497,
+          "source": 1497
+        },
+        "CUPTI_ACTIVITY_KIND_KERNEL": {
+          "compact": 17683,
+          "source": 17683
+        },
+        "CUPTI_ACTIVITY_KIND_RUNTIME": {
+          "compact": 17683,
+          "source": 455004
+        },
+        "NVTX_EVENTS": {
+          "compact": 5001,
+          "source": 449603
+        }
+      }
+    },
+    {
+      "compact": "isolated_sm_sweep/profile_sweep_sm90_seed1.sqlite",
+      "compact_bytes": 25600000,
+      "compact_sha256": "b2fef746cb3d6d9a00dc5346e85ee0be10893fb6d3aeabbd7f4f7a92cfc61f60",
+      "elapsed_seconds": 17.873,
+      "family": "isolated_sm_sweep",
+      "source": "isolated_sm_sweep/profile_sweep_sm90_seed1.sqlite",
+      "source_bytes": 486043648,
+      "source_sha256": "a8312cf65e8dabe68d1fe687f81d33cf2cb0400949ebce22f00c31a1b704a516",
+      "tables": {
+        "CUPTI_ACTIVITY_KIND_GRAPH_TRACE": {
+          "compact": 14997,
+          "source": 14997
+        },
+        "CUPTI_ACTIVITY_KIND_KERNEL": {
+          "compact": 170683,
+          "source": 170683
+        },
+        "CUPTI_ACTIVITY_KIND_RUNTIME": {
+          "compact": 170683,
+          "source": 4487004
+        },
+        "NVTX_EVENTS": {
+          "compact": 50001,
+          "source": 4495103
+        }
+      }
+    },
+    {
+      "compact": "isolated_sm_sweep/profile_sweep_sm92_seed1.sqlite",
+      "compact_bytes": 25600000,
+      "compact_sha256": "9d9ec94daebc52017889354f53d4b0652abd138f2005d5bd1018b2b6e46e9908",
+      "elapsed_seconds": 17.306,
+      "family": "isolated_sm_sweep",
+      "source": "isolated_sm_sweep/profile_sweep_sm92_seed1.sqlite",
+      "source_bytes": 486023168,
+      "source_sha256": "9afd12d809a1f21f31d5cbe130203c76f394fac22884743258bb158d6d1c9981",
+      "tables": {
+        "CUPTI_ACTIVITY_KIND_GRAPH_TRACE": {
+          "compact": 14997,
+          "source": 14997
+        },
+        "CUPTI_ACTIVITY_KIND_KERNEL": {
+          "compact": 170683,
+          "source": 170683
+        },
+        "CUPTI_ACTIVITY_KIND_RUNTIME": {
+          "compact": 170683,
+          "source": 4487004
+        },
+        "NVTX_EVENTS": {
+          "compact": 50001,
+          "source": 4495103
+        }
+      }
+    },
+    {
+      "compact": "isolated_sm_sweep/profile_sweep_sm94_seed1.sqlite",
+      "compact_bytes": 25600000,
+      "compact_sha256": "00061350ab6a137e9816e04a41a24c07e09adeef0590bc82d08c2e71b547f5a2",
+      "elapsed_seconds": 16.921,
+      "family": "isolated_sm_sweep",
+      "source": "isolated_sm_sweep/profile_sweep_sm94_seed1.sqlite",
+      "source_bytes": 486019072,
+      "source_sha256": "5e4a1df9e5db6dd69c7cb6ed43d67adb331ea3289fc8e4bb59318683959cbc79",
+      "tables": {
+        "CUPTI_ACTIVITY_KIND_GRAPH_TRACE": {
+          "compact": 14997,
+          "source": 14997
+        },
+        "CUPTI_ACTIVITY_KIND_KERNEL": {
+          "compact": 170683,
+          "source": 170683
+        },
+        "CUPTI_ACTIVITY_KIND_RUNTIME": {
+          "compact": 170683,
+          "source": 4487004
+        },
+        "NVTX_EVENTS": {
+          "compact": 50001,
+          "source": 4495103
+        }
+      }
+    },
+    {
+      "compact": "isolated_sm_sweep/profile_sweep_sm96_seed1.sqlite",
+      "compact_bytes": 25600000,
+      "compact_sha256": "ed5e6d8e2bfaf64298df63d257a37b93acb1b57a6cbf7a50a5d0b8b4fc4f52ef",
+      "elapsed_seconds": 15.12,
+      "family": "isolated_sm_sweep",
+      "source": "isolated_sm_sweep/profile_sweep_sm96_seed1.sqlite",
+      "source_bytes": 486023168,
+      "source_sha256": "1c3f23f80daa3c0a49a5c5ff69bbb2e3fe79edd09242ea260c9a53e4680f0fff",
+      "tables": {
+        "CUPTI_ACTIVITY_KIND_GRAPH_TRACE": {
+          "compact": 14997,
+          "source": 14997
+        },
+        "CUPTI_ACTIVITY_KIND_KERNEL": {
+          "compact": 170683,
+          "source": 170683
+        },
+        "CUPTI_ACTIVITY_KIND_RUNTIME": {
+          "compact": 170683,
+          "source": 4487004
+        },
+        "NVTX_EVENTS": {
+          "compact": 50001,
+          "source": 4495103
+        }
+      }
+    },
+    {
+      "compact": "isolated_sm_sweep/profile_sweep_sm98_seed1.sqlite",
+      "compact_bytes": 25600000,
+      "compact_sha256": "446a6ae36f97856fd61133a22e907babbf734bb3e6df492976afeed25dff7a9a",
+      "elapsed_seconds": 17.889,
+      "family": "isolated_sm_sweep",
+      "source": "isolated_sm_sweep/profile_sweep_sm98_seed1.sqlite",
+      "source_bytes": 486035456,
+      "source_sha256": "2570b170fd4294227e058f4f5c8bbdcb28b09b0621b0d672e09a36c9528beefa",
+      "tables": {
+        "CUPTI_ACTIVITY_KIND_GRAPH_TRACE": {
+          "compact": 14997,
+          "source": 14997
+        },
+        "CUPTI_ACTIVITY_KIND_KERNEL": {
+          "compact": 170683,
+          "source": 170683
+        },
+        "CUPTI_ACTIVITY_KIND_RUNTIME": {
+          "compact": 170683,
+          "source": 4487004
+        },
+        "NVTX_EVENTS": {
+          "compact": 50001,
+          "source": 4495103
+        }
+      }
+    },
+    {
+      "compact": "memory_contention_sm_sweep/profile_memory_sweep_sm100_seed1.sqlite",
+      "compact_bytes": 32235520,
+      "compact_sha256": "3a01d37e102f8be54bf0273342501308e182f1e4960c027427a4a23f0b891a31",
+      "elapsed_seconds": 7.711,
+      "family": "memory_contention_sm_sweep",
+      "source": "memory_contention_sm_sweep/profile_memory_sweep_sm100_seed1.sqlite",
+      "source_bytes": 477003776,
+      "source_sha256": "3dc9c2a9da437c798c028ebb991f629344c8f9a4caba30bbb07149cf3e84d6e0",
+      "tables": {
+        "CUPTI_ACTIVITY_KIND_GRAPH_TRACE": {
+          "compact": 14997,
+          "source": 14997
+        },
+        "CUPTI_ACTIVITY_KIND_KERNEL": {
+          "compact": 170813,
+          "source": 170813
+        },
+        "CUPTI_ACTIVITY_KIND_MEMCPY": {
+          "compact": 30007,
+          "source": 30007
+        },
+        "CUPTI_ACTIVITY_KIND_RUNTIME": {
+          "compact": 215817,
+          "source": 4609866
+        },
+        "NVTX_EVENTS": {
+          "compact": 90004,
+          "source": 4535075
+        },
+        "StringIds": {
+          "compact": 876,
+          "source": 876
+        }
+      }
+    },
+    {
+      "compact": "memory_contention_sm_sweep/profile_memory_sweep_sm102_seed1.sqlite",
+      "compact_bytes": 32235520,
+      "compact_sha256": "d2e01ca79d6139bec86c492656b09c4217dcace0decba29296375cd1de42b5c2",
+      "elapsed_seconds": 7.679,
+      "family": "memory_contention_sm_sweep",
+      "source": "memory_contention_sm_sweep/profile_memory_sweep_sm102_seed1.sqlite",
+      "source_bytes": 477163520,
+      "source_sha256": "fc91ce0cc4e06ecea63eaf759000805d9b08a6317488b5d4ce3d9e6f30249d01",
+      "tables": {
+        "CUPTI_ACTIVITY_KIND_GRAPH_TRACE": {
+          "compact": 14997,
+          "source": 14997
+        },
+        "CUPTI_ACTIVITY_KIND_KERNEL": {
+          "compact": 170813,
+          "source": 170813
+        },
+        "CUPTI_ACTIVITY_KIND_MEMCPY": {
+          "compact": 30007,
+          "source": 30007
+        },
+        "CUPTI_ACTIVITY_KIND_RUNTIME": {
+          "compact": 215817,
+          "source": 4609866
+        },
+        "NVTX_EVENTS": {
+          "compact": 90004,
+          "source": 4535075
+        },
+        "StringIds": {
+          "compact": 875,
+          "source": 875
+        }
+      }
+    },
+    {
+      "compact": "memory_contention_sm_sweep/profile_memory_sweep_sm104_seed1.sqlite",
+      "compact_bytes": 32235520,
+      "compact_sha256": "91575699cd68e6d4b653e6a3043f2a96989a399a91393a20a29a71b7ba22b77f",
+      "elapsed_seconds": 7.657,
+      "family": "memory_contention_sm_sweep",
+      "source": "memory_contention_sm_sweep/profile_memory_sweep_sm104_seed1.sqlite",
+      "source_bytes": 477171712,
+      "source_sha256": "8db06f3aa8a88a5f151309325a0408ed8db07008206b6fd05a0a5aba4d78f2bc",
+      "tables": {
+        "CUPTI_ACTIVITY_KIND_GRAPH_TRACE": {
+          "compact": 14997,
+          "source": 14997
+        },
+        "CUPTI_ACTIVITY_KIND_KERNEL": {
+          "compact": 170813,
+          "source": 170813
+        },
+        "CUPTI_ACTIVITY_KIND_MEMCPY": {
+          "compact": 30007,
+          "source": 30007
+        },
+        "CUPTI_ACTIVITY_KIND_RUNTIME": {
+          "compact": 215817,
+          "source": 4609866
+        },
+        "NVTX_EVENTS": {
+          "compact": 90004,
+          "source": 4535075
+        },
+        "StringIds": {
+          "compact": 875,
+          "source": 875
+        }
+      }
+    },
+    {
+      "compact": "memory_contention_sm_sweep/profile_memory_sweep_sm106_seed1.sqlite",
+      "compact_bytes": 32235520,
+      "compact_sha256": "9e4f7e230695cd4d9c6f0f5ce24bac5eb2d252c019c35313a9742360f2063cad",
+      "elapsed_seconds": 7.642,
+      "family": "memory_contention_sm_sweep",
+      "source": "memory_contention_sm_sweep/profile_memory_sweep_sm106_seed1.sqlite",
+      "source_bytes": 477171712,
+      "source_sha256": "530c0b9fc1348a5b1862be8b9f3f009c5d73a8c84e3a745fd54a22e1e7b134fb",
+      "tables": {
+        "CUPTI_ACTIVITY_KIND_GRAPH_TRACE": {
+          "compact": 14997,
+          "source": 14997
+        },
+        "CUPTI_ACTIVITY_KIND_KERNEL": {
+          "compact": 170813,
+          "source": 170813
+        },
+        "CUPTI_ACTIVITY_KIND_MEMCPY": {
+          "compact": 30007,
+          "source": 30007
+        },
+        "CUPTI_ACTIVITY_KIND_RUNTIME": {
+          "compact": 215817,
+          "source": 4609866
+        },
+        "NVTX_EVENTS": {
+          "compact": 90004,
+          "source": 4535075
+        },
+        "StringIds": {
+          "compact": 875,
+          "source": 875
+        }
+      }
+    },
+    {
+      "compact": "memory_contention_sm_sweep/profile_memory_sweep_sm108_seed1.sqlite",
+      "compact_bytes": 32235520,
+      "compact_sha256": "22fd2a6d9b2c40dd676fb3450d1a04c5d34e947a885ef87239b00f15ac1f7bfe",
+      "elapsed_seconds": 7.628,
+      "family": "memory_contention_sm_sweep",
+      "source": "memory_contention_sm_sweep/profile_memory_sweep_sm108_seed1.sqlite",
+      "source_bytes": 477171712,
+      "source_sha256": "22923a266f3a3274f324577acd544a36d6990fd9307c3a6f6ec856733b9f9bc7",
+      "tables": {
+        "CUPTI_ACTIVITY_KIND_GRAPH_TRACE": {
+          "compact": 14997,
+          "source": 14997
+        },
+        "CUPTI_ACTIVITY_KIND_KERNEL": {
+          "compact": 170813,
+          "source": 170813
+        },
+        "CUPTI_ACTIVITY_KIND_MEMCPY": {
+          "compact": 30007,
+          "source": 30007
+        },
+        "CUPTI_ACTIVITY_KIND_RUNTIME": {
+          "compact": 215817,
+          "source": 4609866
+        },
+        "NVTX_EVENTS": {
+          "compact": 90004,
+          "source": 4535075
+        },
+        "StringIds": {
+          "compact": 875,
+          "source": 875
+        }
+      }
+    },
+    {
+      "compact": "memory_contention_sm_sweep/profile_memory_sweep_sm10_seed1.sqlite",
+      "compact_bytes": 9842688,
+      "compact_sha256": "6c08c0455c56e1342798c921ecd6f49358d854dd43864737f450445bd7117734",
+      "elapsed_seconds": 2.337,
+      "family": "memory_contention_sm_sweep",
+      "source": "memory_contention_sm_sweep/profile_memory_sweep_sm10_seed1.sqlite",
+      "source_bytes": 147341312,
+      "source_sha256": "32326c498470606acac793762e01c6fa8fcae89cff606527bfa391fb1be226c6",
+      "tables": {
+        "CUPTI_ACTIVITY_KIND_GRAPH_TRACE": {
+          "compact": 4497,
+          "source": 4497
+        },
+        "CUPTI_ACTIVITY_KIND_KERNEL": {
+          "compact": 51813,
+          "source": 51813
+        },
+        "CUPTI_ACTIVITY_KIND_MEMCPY": {
+          "compact": 9007,
+          "source": 9007
+        },
+        "CUPTI_ACTIVITY_KIND_RUNTIME": {
+          "compact": 65317,
+          "source": 1386366
+        },
+        "NVTX_EVENTS": {
+          "compact": 27004,
+          "source": 1360575
+        },
+        "StringIds": {
+          "compact": 876,
+          "source": 876
+        }
+      }
+    },
+    {
+      "compact": "memory_contention_sm_sweep/profile_memory_sweep_sm110_seed1.sqlite",
+      "compact_bytes": 32235520,
+      "compact_sha256": "aa45e42176a8731a351672e97a671a1142ac3ba58055da83e5bbac5b59ae7ba4",
+      "elapsed_seconds": 7.674,
+      "family": "memory_contention_sm_sweep",
+      "source": "memory_contention_sm_sweep/profile_memory_sweep_sm110_seed1.sqlite",
+      "source_bytes": 477163520,
+      "source_sha256": "413efb2d4c6c0fe2c31e58c42c6f2610c21b42580a382a05db39890517f13ed9",
+      "tables": {
+        "CUPTI_ACTIVITY_KIND_GRAPH_TRACE": {
+          "compact": 14997,
+          "source": 14997
+        },
+        "CUPTI_ACTIVITY_KIND_KERNEL": {
+          "compact": 170813,
+          "source": 170813
+        },
+        "CUPTI_ACTIVITY_KIND_MEMCPY": {
+          "compact": 30007,
+          "source": 30007
+        },
+        "CUPTI_ACTIVITY_KIND_RUNTIME": {
+          "compact": 215817,
+          "source": 4609866
+        },
+        "NVTX_EVENTS": {
+          "compact": 90004,
+          "source": 4535075
+        },
+        "StringIds": {
+          "compact": 875,
+          "source": 875
+        }
+      }
+    },
+    {
+      "compact": "memory_contention_sm_sweep/profile_memory_sweep_sm112_seed1.sqlite",
+      "compact_bytes": 32235520,
+      "compact_sha256": "f304b5a0794ec263f77c4a03d46bcf974fb09daf117e0f9da553ff5463f56703",
+      "elapsed_seconds": 7.795,
+      "family": "memory_contention_sm_sweep",
+      "source": "memory_contention_sm_sweep/profile_memory_sweep_sm112_seed1.sqlite",
+      "source_bytes": 477163520,
+      "source_sha256": "b7b9d1a8f780304864acf9e39a05486ac4a7929f0719e9a9db4d4f853ee6e487",
+      "tables": {
+        "CUPTI_ACTIVITY_KIND_GRAPH_TRACE": {
+          "compact": 14997,
+          "source": 14997
+        },
+        "CUPTI_ACTIVITY_KIND_KERNEL": {
+          "compact": 170813,
+          "source": 170813
+        },
+        "CUPTI_ACTIVITY_KIND_MEMCPY": {
+          "compact": 30007,
+          "source": 30007
+        },
+        "CUPTI_ACTIVITY_KIND_RUNTIME": {
+          "compact": 215817,
+          "source": 4609866
+        },
+        "NVTX_EVENTS": {
+          "compact": 90004,
+          "source": 4535075
+        },
+        "StringIds": {
+          "compact": 875,
+          "source": 875
+        }
+      }
+    },
+    {
+      "compact": "memory_contention_sm_sweep/profile_memory_sweep_sm114_seed1.sqlite",
+      "compact_bytes": 32235520,
+      "compact_sha256": "2fb61293b00f7c3778e4e82b50be6970130b3c92c4b67cf8ac7356f05231bb1f",
+      "elapsed_seconds": 8.441,
+      "family": "memory_contention_sm_sweep",
+      "source": "memory_contention_sm_sweep/profile_memory_sweep_sm114_seed1.sqlite",
+      "source_bytes": 477151232,
+      "source_sha256": "39f0acd02e093911ee67e39bfa1343076952a338697957898d995615c196353c",
+      "tables": {
+        "CUPTI_ACTIVITY_KIND_GRAPH_TRACE": {
+          "compact": 14997,
+          "source": 14997
+        },
+        "CUPTI_ACTIVITY_KIND_KERNEL": {
+          "compact": 170813,
+          "source": 170813
+        },
+        "CUPTI_ACTIVITY_KIND_MEMCPY": {
+          "compact": 30007,
+          "source": 30007
+        },
+        "CUPTI_ACTIVITY_KIND_RUNTIME": {
+          "compact": 215817,
+          "source": 4609866
+        },
+        "NVTX_EVENTS": {
+          "compact": 90004,
+          "source": 4535075
+        },
+        "StringIds": {
+          "compact": 875,
+          "source": 875
+        }
+      }
+    },
+    {
+      "compact": "memory_contention_sm_sweep/profile_memory_sweep_sm116_seed1.sqlite",
+      "compact_bytes": 32235520,
+      "compact_sha256": "1873863dbb9e25b1e652bec1b02c00a201064b9d5757f6774f0e65f2ac2e565d",
+      "elapsed_seconds": 8.228,
+      "family": "memory_contention_sm_sweep",
+      "source": "memory_contention_sm_sweep/profile_memory_sweep_sm116_seed1.sqlite",
+      "source_bytes": 477138944,
+      "source_sha256": "eb01851e15e6ba309943b54ca49c5abb2912db9cbff3f746484cdb628fca2cb4",
+      "tables": {
+        "CUPTI_ACTIVITY_KIND_GRAPH_TRACE": {
+          "compact": 14997,
+          "source": 14997
+        },
+        "CUPTI_ACTIVITY_KIND_KERNEL": {
+          "compact": 170813,
+          "source": 170813
+        },
+        "CUPTI_ACTIVITY_KIND_MEMCPY": {
+          "compact": 30007,
+          "source": 30007
+        },
+        "CUPTI_ACTIVITY_KIND_RUNTIME": {
+          "compact": 215817,
+          "source": 4609866
+        },
+        "NVTX_EVENTS": {
+          "compact": 90004,
+          "source": 4535075
+        },
+        "StringIds": {
+          "compact": 875,
+          "source": 875
+        }
+      }
+    },
+    {
+      "compact": "memory_contention_sm_sweep/profile_memory_sweep_sm118_seed1.sqlite",
+      "compact_bytes": 32235520,
+      "compact_sha256": "9b938b089199ecd4f954ba4ef2f3c0162c29d9e46b85ca6dc128422657029ec7",
+      "elapsed_seconds": 7.766,
+      "family": "memory_contention_sm_sweep",
+      "source": "memory_contention_sm_sweep/profile_memory_sweep_sm118_seed1.sqlite",
+      "source_bytes": 477138944,
+      "source_sha256": "1f2e88b06d0a031f8ff8deb922e5a88245c4eec7fcfedf9346e38dbdea754fee",
+      "tables": {
+        "CUPTI_ACTIVITY_KIND_GRAPH_TRACE": {
+          "compact": 14997,
+          "source": 14997
+        },
+        "CUPTI_ACTIVITY_KIND_KERNEL": {
+          "compact": 170813,
+          "source": 170813
+        },
+        "CUPTI_ACTIVITY_KIND_MEMCPY": {
+          "compact": 30007,
+          "source": 30007
+        },
+        "CUPTI_ACTIVITY_KIND_RUNTIME": {
+          "compact": 215817,
+          "source": 4609866
+        },
+        "NVTX_EVENTS": {
+          "compact": 90004,
+          "source": 4535075
+        },
+        "StringIds": {
+          "compact": 875,
+          "source": 875
+        }
+      }
+    },
+    {
+      "compact": "memory_contention_sm_sweep/profile_memory_sweep_sm120_seed1.sqlite",
+      "compact_bytes": 32235520,
+      "compact_sha256": "621e9fd5bb70e4960eaab5732525d1065f652a47395ed0f4dea8875c95d2e708",
+      "elapsed_seconds": 7.796,
+      "family": "memory_contention_sm_sweep",
+      "source": "memory_contention_sm_sweep/profile_memory_sweep_sm120_seed1.sqlite",
+      "source_bytes": 477138944,
+      "source_sha256": "d091ee001570c1139542f019e24b292e14e7b8d40ae1013f8212e451445427c0",
+      "tables": {
+        "CUPTI_ACTIVITY_KIND_GRAPH_TRACE": {
+          "compact": 14997,
+          "source": 14997
+        },
+        "CUPTI_ACTIVITY_KIND_KERNEL": {
+          "compact": 170813,
+          "source": 170813
+        },
+        "CUPTI_ACTIVITY_KIND_MEMCPY": {
+          "compact": 30007,
+          "source": 30007
+        },
+        "CUPTI_ACTIVITY_KIND_RUNTIME": {
+          "compact": 215817,
+          "source": 4609866
+        },
+        "NVTX_EVENTS": {
+          "compact": 90004,
+          "source": 4535075
+        },
+        "StringIds": {
+          "compact": 875,
+          "source": 875
+        }
+      }
+    },
+    {
+      "compact": "memory_contention_sm_sweep/profile_memory_sweep_sm122_seed1.sqlite",
+      "compact_bytes": 32235520,
+      "compact_sha256": "8267478f9b848d77729e54e3978c36c265909dcf349d7710c6fa4e4eb34cb1de",
+      "elapsed_seconds": 7.89,
+      "family": "memory_contention_sm_sweep",
+      "source": "memory_contention_sm_sweep/profile_memory_sweep_sm122_seed1.sqlite",
+      "source_bytes": 477138944,
+      "source_sha256": "f1b40cdb3aaef24868a38423cc5ff5a1684bcbc794def9cffa79ace3061b882a",
+      "tables": {
+        "CUPTI_ACTIVITY_KIND_GRAPH_TRACE": {
+          "compact": 14997,
+          "source": 14997
+        },
+        "CUPTI_ACTIVITY_KIND_KERNEL": {
+          "compact": 170813,
+          "source": 170813
+        },
+        "CUPTI_ACTIVITY_KIND_MEMCPY": {
+          "compact": 30007,
+          "source": 30007
+        },
+        "CUPTI_ACTIVITY_KIND_RUNTIME": {
+          "compact": 215817,
+          "source": 4609866
+        },
+        "NVTX_EVENTS": {
+          "compact": 90004,
+          "source": 4535075
+        },
+        "StringIds": {
+          "compact": 875,
+          "source": 875
+        }
+      }
+    },
+    {
+      "compact": "memory_contention_sm_sweep/profile_memory_sweep_sm124_seed1.sqlite",
+      "compact_bytes": 32235520,
+      "compact_sha256": "4545fe2c4e18b8fcffbd1c490b06de15694ddc559f48a248a6e20c266bfec2c8",
+      "elapsed_seconds": 7.938,
+      "family": "memory_contention_sm_sweep",
+      "source": "memory_contention_sm_sweep/profile_memory_sweep_sm124_seed1.sqlite",
+      "source_bytes": 477138944,
+      "source_sha256": "0a1eab41ca9817d0255b4ccbe5a2a657b5362261e06a418b25ae0efe630382c5",
+      "tables": {
+        "CUPTI_ACTIVITY_KIND_GRAPH_TRACE": {
+          "compact": 14997,
+          "source": 14997
+        },
+        "CUPTI_ACTIVITY_KIND_KERNEL": {
+          "compact": 170813,
+          "source": 170813
+        },
+        "CUPTI_ACTIVITY_KIND_MEMCPY": {
+          "compact": 30007,
+          "source": 30007
+        },
+        "CUPTI_ACTIVITY_KIND_RUNTIME": {
+          "compact": 215817,
+          "source": 4609866
+        },
+        "NVTX_EVENTS": {
+          "compact": 90004,
+          "source": 4535075
+        },
+        "StringIds": {
+          "compact": 875,
+          "source": 875
+        }
+      }
+    },
+    {
+      "compact": "memory_contention_sm_sweep/profile_memory_sweep_sm126_seed1.sqlite",
+      "compact_bytes": 32235520,
+      "compact_sha256": "39010823f23e710a0203dc5d49be489c0c062c79cc0fb189e36b206b8fb2a9a1",
+      "elapsed_seconds": 7.837,
+      "family": "memory_contention_sm_sweep",
+      "source": "memory_contention_sm_sweep/profile_memory_sweep_sm126_seed1.sqlite",
+      "source_bytes": 477138944,
+      "source_sha256": "e0e299b86d9555601d650ddfe1c7a5701cda2aca496518fab2b295ca08ef55c7",
+      "tables": {
+        "CUPTI_ACTIVITY_KIND_GRAPH_TRACE": {
+          "compact": 14997,
+          "source": 14997
+        },
+        "CUPTI_ACTIVITY_KIND_KERNEL": {
+          "compact": 170813,
+          "source": 170813
+        },
+        "CUPTI_ACTIVITY_KIND_MEMCPY": {
+          "compact": 30007,
+          "source": 30007
+        },
+        "CUPTI_ACTIVITY_KIND_RUNTIME": {
+          "compact": 215817,
+          "source": 4609866
+        },
+        "NVTX_EVENTS": {
+          "compact": 90004,
+          "source": 4535075
+        },
+        "StringIds": {
+          "compact": 875,
+          "source": 875
+        }
+      }
+    },
+    {
+      "compact": "memory_contention_sm_sweep/profile_memory_sweep_sm128_seed1.sqlite",
+      "compact_bytes": 32235520,
+      "compact_sha256": "00b3df106803916aeac6821b7c5c9a662d35f494e575eed1de99594294bf5b9a",
+      "elapsed_seconds": 8.076,
+      "family": "memory_contention_sm_sweep",
+      "source": "memory_contention_sm_sweep/profile_memory_sweep_sm128_seed1.sqlite",
+      "source_bytes": 477138944,
+      "source_sha256": "06eeda9b2de20bcfb3105bbf04458a2a9248ebb166750aac3cf183c180dc2660",
+      "tables": {
+        "CUPTI_ACTIVITY_KIND_GRAPH_TRACE": {
+          "compact": 14997,
+          "source": 14997
+        },
+        "CUPTI_ACTIVITY_KIND_KERNEL": {
+          "compact": 170813,
+          "source": 170813
+        },
+        "CUPTI_ACTIVITY_KIND_MEMCPY": {
+          "compact": 30007,
+          "source": 30007
+        },
+        "CUPTI_ACTIVITY_KIND_RUNTIME": {
+          "compact": 215817,
+          "source": 4609866
+        },
+        "NVTX_EVENTS": {
+          "compact": 90004,
+          "source": 4535075
+        },
+        "StringIds": {
+          "compact": 875,
+          "source": 875
+        }
+      }
+    },
+    {
+      "compact": "memory_contention_sm_sweep/profile_memory_sweep_sm12_seed1.sqlite",
+      "compact_bytes": 9842688,
+      "compact_sha256": "e12febee8fe8ab4964663bb6712ff9d2e9ce893e6e14c71af41c7e7c1fc0bf9c",
+      "elapsed_seconds": 3.181,
+      "family": "memory_contention_sm_sweep",
+      "source": "memory_contention_sm_sweep/profile_memory_sweep_sm12_seed1.sqlite",
+      "source_bytes": 147341312,
+      "source_sha256": "633a45b33b4f95dbf1e5fc6ae707b209d25f31025e63434658004bbd1d28ffa3",
+      "tables": {
+        "CUPTI_ACTIVITY_KIND_GRAPH_TRACE": {
+          "compact": 4497,
+          "source": 4497
+        },
+        "CUPTI_ACTIVITY_KIND_KERNEL": {
+          "compact": 51813,
+          "source": 51813
+        },
+        "CUPTI_ACTIVITY_KIND_MEMCPY": {
+          "compact": 9007,
+          "source": 9007
+        },
+        "CUPTI_ACTIVITY_KIND_RUNTIME": {
+          "compact": 65317,
+          "source": 1386366
+        },
+        "NVTX_EVENTS": {
+          "compact": 27004,
+          "source": 1360575
+        },
+        "StringIds": {
+          "compact": 876,
+          "source": 876
+        }
+      }
+    },
+    {
+      "compact": "memory_contention_sm_sweep/profile_memory_sweep_sm130_seed1.sqlite",
+      "compact_bytes": 32235520,
+      "compact_sha256": "32261b1332e2e8f3e1b39cb4ae192bbb2b1d0ca29405c43b1f78f832af6fa708",
+      "elapsed_seconds": 7.96,
+      "family": "memory_contention_sm_sweep",
+      "source": "memory_contention_sm_sweep/profile_memory_sweep_sm130_seed1.sqlite",
+      "source_bytes": 477130752,
+      "source_sha256": "d78442782406915f04eb7d9f9d173c59a33d6f1dd72d1149948d99b78de5b47f",
+      "tables": {
+        "CUPTI_ACTIVITY_KIND_GRAPH_TRACE": {
+          "compact": 14997,
+          "source": 14997
+        },
+        "CUPTI_ACTIVITY_KIND_KERNEL": {
+          "compact": 170813,
+          "source": 170813
+        },
+        "CUPTI_ACTIVITY_KIND_MEMCPY": {
+          "compact": 30007,
+          "source": 30007
+        },
+        "CUPTI_ACTIVITY_KIND_RUNTIME": {
+          "compact": 215817,
+          "source": 4609866
+        },
+        "NVTX_EVENTS": {
+          "compact": 90004,
+          "source": 4535075
+        },
+        "StringIds": {
+          "compact": 875,
+          "source": 875
+        }
+      }
+    },
+    {
+      "compact": "memory_contention_sm_sweep/profile_memory_sweep_sm132_seed1.sqlite",
+      "compact_bytes": 32235520,
+      "compact_sha256": "f50a62935cb11ec54600f3a7887bf435ac90c9699ea6b16881a2a2d10be8d8ea",
+      "elapsed_seconds": 7.876,
+      "family": "memory_contention_sm_sweep",
+      "source": "memory_contention_sm_sweep/profile_memory_sweep_sm132_seed1.sqlite",
+      "source_bytes": 477114368,
+      "source_sha256": "e49a4f59dc4894e9356b7430a2c9b8277acb79d6ae957e4a6f049a95dedb07ff",
+      "tables": {
+        "CUPTI_ACTIVITY_KIND_GRAPH_TRACE": {
+          "compact": 14997,
+          "source": 14997
+        },
+        "CUPTI_ACTIVITY_KIND_KERNEL": {
+          "compact": 170813,
+          "source": 170813
+        },
+        "CUPTI_ACTIVITY_KIND_MEMCPY": {
+          "compact": 30007,
+          "source": 30007
+        },
+        "CUPTI_ACTIVITY_KIND_RUNTIME": {
+          "compact": 215817,
+          "source": 4609866
+        },
+        "NVTX_EVENTS": {
+          "compact": 90004,
+          "source": 4535075
+        },
+        "StringIds": {
+          "compact": 875,
+          "source": 875
+        }
+      }
+    },
+    {
+      "compact": "memory_contention_sm_sweep/profile_memory_sweep_sm134_seed1.sqlite",
+      "compact_bytes": 32235520,
+      "compact_sha256": "0000479b5f6b82db463035cbceaa6f9fe3d4b207d391a8cb30240f709ea0dca6",
+      "elapsed_seconds": 7.908,
+      "family": "memory_contention_sm_sweep",
+      "source": "memory_contention_sm_sweep/profile_memory_sweep_sm134_seed1.sqlite",
+      "source_bytes": 477093888,
+      "source_sha256": "a10f9390daf1825500bf36030ee697fb03c12fa9c6012541c6b8f2b615b50b12",
+      "tables": {
+        "CUPTI_ACTIVITY_KIND_GRAPH_TRACE": {
+          "compact": 14997,
+          "source": 14997
+        },
+        "CUPTI_ACTIVITY_KIND_KERNEL": {
+          "compact": 170813,
+          "source": 170813
+        },
+        "CUPTI_ACTIVITY_KIND_MEMCPY": {
+          "compact": 30007,
+          "source": 30007
+        },
+        "CUPTI_ACTIVITY_KIND_RUNTIME": {
+          "compact": 215817,
+          "source": 4609866
+        },
+        "NVTX_EVENTS": {
+          "compact": 90004,
+          "source": 4535075
+        },
+        "StringIds": {
+          "compact": 875,
+          "source": 875
+        }
+      }
+    },
+    {
+      "compact": "memory_contention_sm_sweep/profile_memory_sweep_sm136_seed1.sqlite",
+      "compact_bytes": 32231424,
+      "compact_sha256": "76081acad5bb607f6757c0878c3ab820733718d1ff41b074a83a6e77f470b578",
+      "elapsed_seconds": 7.998,
+      "family": "memory_contention_sm_sweep",
+      "source": "memory_contention_sm_sweep/profile_memory_sweep_sm136_seed1.sqlite",
+      "source_bytes": 477040640,
+      "source_sha256": "c76fe092679994721c683ba555399dec6092dbe626af7fce39b5e71d5bfc5104",
+      "tables": {
+        "CUPTI_ACTIVITY_KIND_GRAPH_TRACE": {
+          "compact": 14997,
+          "source": 14997
+        },
+        "CUPTI_ACTIVITY_KIND_KERNEL": {
+          "compact": 170813,
+          "source": 170813
+        },
+        "CUPTI_ACTIVITY_KIND_MEMCPY": {
+          "compact": 30007,
+          "source": 30007
+        },
+        "CUPTI_ACTIVITY_KIND_RUNTIME": {
+          "compact": 215817,
+          "source": 4609866
+        },
+        "NVTX_EVENTS": {
+          "compact": 90004,
+          "source": 4535075
+        },
+        "StringIds": {
+          "compact": 875,
+          "source": 875
+        }
+      }
+    },
+    {
+      "compact": "memory_contention_sm_sweep/profile_memory_sweep_sm138_seed1.sqlite",
+      "compact_bytes": 32231424,
+      "compact_sha256": "fdbd84b89816d4d3ab486d29ba07f0d901089b905f35b9c48361abfdc67ccd03",
+      "elapsed_seconds": 7.854,
+      "family": "memory_contention_sm_sweep",
+      "source": "memory_contention_sm_sweep/profile_memory_sweep_sm138_seed1.sqlite",
+      "source_bytes": 477069312,
+      "source_sha256": "c98cd47437a5211fbcf4bdfad3854f81ae919df1eccb2bd930e035f780b38640",
+      "tables": {
+        "CUPTI_ACTIVITY_KIND_GRAPH_TRACE": {
+          "compact": 14997,
+          "source": 14997
+        },
+        "CUPTI_ACTIVITY_KIND_KERNEL": {
+          "compact": 170813,
+          "source": 170813
+        },
+        "CUPTI_ACTIVITY_KIND_MEMCPY": {
+          "compact": 30007,
+          "source": 30007
+        },
+        "CUPTI_ACTIVITY_KIND_RUNTIME": {
+          "compact": 215817,
+          "source": 4609866
+        },
+        "NVTX_EVENTS": {
+          "compact": 90004,
+          "source": 4535075
+        },
+        "StringIds": {
+          "compact": 875,
+          "source": 875
+        }
+      }
+    },
+    {
+      "compact": "memory_contention_sm_sweep/profile_memory_sweep_sm14_seed1.sqlite",
+      "compact_bytes": 9838592,
+      "compact_sha256": "6ea02d7bb01372b4c12a959f25613e27432c010bf300382d75443aefa86b293c",
+      "elapsed_seconds": 3.535,
+      "family": "memory_contention_sm_sweep",
+      "source": "memory_contention_sm_sweep/profile_memory_sweep_sm14_seed1.sqlite",
+      "source_bytes": 147337216,
+      "source_sha256": "07d82e837744cb5511c237afa6f9a06e62fab54585988e11146514a03cadb604",
+      "tables": {
+        "CUPTI_ACTIVITY_KIND_GRAPH_TRACE": {
+          "compact": 4497,
+          "source": 4497
+        },
+        "CUPTI_ACTIVITY_KIND_KERNEL": {
+          "compact": 51813,
+          "source": 51813
+        },
+        "CUPTI_ACTIVITY_KIND_MEMCPY": {
+          "compact": 9007,
+          "source": 9007
+        },
+        "CUPTI_ACTIVITY_KIND_RUNTIME": {
+          "compact": 65317,
+          "source": 1386366
+        },
+        "NVTX_EVENTS": {
+          "compact": 27004,
+          "source": 1360575
+        },
+        "StringIds": {
+          "compact": 876,
+          "source": 876
+        }
+      }
+    },
+    {
+      "compact": "memory_contention_sm_sweep/profile_memory_sweep_sm16_seed1.sqlite",
+      "compact_bytes": 9834496,
+      "compact_sha256": "b6a1157008e7e1a3cf6f82b643e12371b9c87e55d021ca92924dbb2a845c78fa",
+      "elapsed_seconds": 3.565,
+      "family": "memory_contention_sm_sweep",
+      "source": "memory_contention_sm_sweep/profile_memory_sweep_sm16_seed1.sqlite",
+      "source_bytes": 147337216,
+      "source_sha256": "da644984bba328cd45f9fd3eeceb96cb4c7c4431bb3793b07c3c913cae48aa8e",
+      "tables": {
+        "CUPTI_ACTIVITY_KIND_GRAPH_TRACE": {
+          "compact": 4497,
+          "source": 4497
+        },
+        "CUPTI_ACTIVITY_KIND_KERNEL": {
+          "compact": 51813,
+          "source": 51813
+        },
+        "CUPTI_ACTIVITY_KIND_MEMCPY": {
+          "compact": 9007,
+          "source": 9007
+        },
+        "CUPTI_ACTIVITY_KIND_RUNTIME": {
+          "compact": 65317,
+          "source": 1386366
+        },
+        "NVTX_EVENTS": {
+          "compact": 27004,
+          "source": 1360575
+        },
+        "StringIds": {
+          "compact": 876,
+          "source": 876
+        }
+      }
+    },
+    {
+      "compact": "memory_contention_sm_sweep/profile_memory_sweep_sm18_seed1.sqlite",
+      "compact_bytes": 9834496,
+      "compact_sha256": "12544948beb1a8f1c0a738bb625a6c916775a55ca1a02823a0a6b075dcea6274",
+      "elapsed_seconds": 3.603,
+      "family": "memory_contention_sm_sweep",
+      "source": "memory_contention_sm_sweep/profile_memory_sweep_sm18_seed1.sqlite",
+      "source_bytes": 147345408,
+      "source_sha256": "4bff2d274ec1cee24cdbfffe8336940c3fac760d3ad52e7be8ea74989b37bca7",
+      "tables": {
+        "CUPTI_ACTIVITY_KIND_GRAPH_TRACE": {
+          "compact": 4497,
+          "source": 4497
+        },
+        "CUPTI_ACTIVITY_KIND_KERNEL": {
+          "compact": 51813,
+          "source": 51813
+        },
+        "CUPTI_ACTIVITY_KIND_MEMCPY": {
+          "compact": 9007,
+          "source": 9007
+        },
+        "CUPTI_ACTIVITY_KIND_RUNTIME": {
+          "compact": 65317,
+          "source": 1386366
+        },
+        "NVTX_EVENTS": {
+          "compact": 27004,
+          "source": 1360575
+        },
+        "StringIds": {
+          "compact": 876,
+          "source": 876
+        }
+      }
+    },
+    {
+      "compact": "memory_contention_sm_sweep/profile_memory_sweep_sm20_seed1.sqlite",
+      "compact_bytes": 9834496,
+      "compact_sha256": "8858eaa2307be27fa87088fea1e4555dc356c487c4ce16fd488c6853a1854b98",
+      "elapsed_seconds": 3.625,
+      "family": "memory_contention_sm_sweep",
+      "source": "memory_contention_sm_sweep/profile_memory_sweep_sm20_seed1.sqlite",
+      "source_bytes": 147333120,
+      "source_sha256": "e487c7eccf89a2dfa74faed83e985dfa92a2e7cab13dc8bc1376fb1d79a65627",
+      "tables": {
+        "CUPTI_ACTIVITY_KIND_GRAPH_TRACE": {
+          "compact": 4497,
+          "source": 4497
+        },
+        "CUPTI_ACTIVITY_KIND_KERNEL": {
+          "compact": 51813,
+          "source": 51813
+        },
+        "CUPTI_ACTIVITY_KIND_MEMCPY": {
+          "compact": 9007,
+          "source": 9007
+        },
+        "CUPTI_ACTIVITY_KIND_RUNTIME": {
+          "compact": 65317,
+          "source": 1386366
+        },
+        "NVTX_EVENTS": {
+          "compact": 27004,
+          "source": 1360575
+        },
+        "StringIds": {
+          "compact": 876,
+          "source": 876
+        }
+      }
+    },
+    {
+      "compact": "memory_contention_sm_sweep/profile_memory_sweep_sm22_seed1.sqlite",
+      "compact_bytes": 9838592,
+      "compact_sha256": "97a7d409acf8b83131ef75e1339bed3191c2a7802bbfa01362de996d68ad50cc",
+      "elapsed_seconds": 3.55,
+      "family": "memory_contention_sm_sweep",
+      "source": "memory_contention_sm_sweep/profile_memory_sweep_sm22_seed1.sqlite",
+      "source_bytes": 147337216,
+      "source_sha256": "f29d9e2c58ae98ec1c8f5316c28fcb6b46b3f37b15a2f135b855519d56c09636",
+      "tables": {
+        "CUPTI_ACTIVITY_KIND_GRAPH_TRACE": {
+          "compact": 4497,
+          "source": 4497
+        },
+        "CUPTI_ACTIVITY_KIND_KERNEL": {
+          "compact": 51813,
+          "source": 51813
+        },
+        "CUPTI_ACTIVITY_KIND_MEMCPY": {
+          "compact": 9007,
+          "source": 9007
+        },
+        "CUPTI_ACTIVITY_KIND_RUNTIME": {
+          "compact": 65317,
+          "source": 1386366
+        },
+        "NVTX_EVENTS": {
+          "compact": 27004,
+          "source": 1360575
+        },
+        "StringIds": {
+          "compact": 876,
+          "source": 876
+        }
+      }
+    },
+    {
+      "compact": "memory_contention_sm_sweep/profile_memory_sweep_sm24_seed1.sqlite",
+      "compact_bytes": 9834496,
+      "compact_sha256": "b8b7f6ca11424fa467d53555729d2384e92895207a5a835ef64b04442b4cc852",
+      "elapsed_seconds": 3.53,
+      "family": "memory_contention_sm_sweep",
+      "source": "memory_contention_sm_sweep/profile_memory_sweep_sm24_seed1.sqlite",
+      "source_bytes": 147333120,
+      "source_sha256": "c3d4f76bdb6a95d449316f50b5b0ce671d39d038d437a39c26c90df4ebd0b3db",
+      "tables": {
+        "CUPTI_ACTIVITY_KIND_GRAPH_TRACE": {
+          "compact": 4497,
+          "source": 4497
+        },
+        "CUPTI_ACTIVITY_KIND_KERNEL": {
+          "compact": 51813,
+          "source": 51813
+        },
+        "CUPTI_ACTIVITY_KIND_MEMCPY": {
+          "compact": 9007,
+          "source": 9007
+        },
+        "CUPTI_ACTIVITY_KIND_RUNTIME": {
+          "compact": 65317,
+          "source": 1386366
+        },
+        "NVTX_EVENTS": {
+          "compact": 27004,
+          "source": 1360575
+        },
+        "StringIds": {
+          "compact": 876,
+          "source": 876
+        }
+      }
+    },
+    {
+      "compact": "memory_contention_sm_sweep/profile_memory_sweep_sm26_seed1.sqlite",
+      "compact_bytes": 9834496,
+      "compact_sha256": "140a385626e4bc1a8d1737952b8f8a65ad37244f5fccb1d2e2951000b8903e00",
+      "elapsed_seconds": 3.658,
+      "family": "memory_contention_sm_sweep",
+      "source": "memory_contention_sm_sweep/profile_memory_sweep_sm26_seed1.sqlite",
+      "source_bytes": 147333120,
+      "source_sha256": "9f82e2ab55da25e1f0b2dbd94e20c4bb5f200bafaf40f1308ebe729cb2d07f26",
+      "tables": {
+        "CUPTI_ACTIVITY_KIND_GRAPH_TRACE": {
+          "compact": 4497,
+          "source": 4497
+        },
+        "CUPTI_ACTIVITY_KIND_KERNEL": {
+          "compact": 51813,
+          "source": 51813
+        },
+        "CUPTI_ACTIVITY_KIND_MEMCPY": {
+          "compact": 9007,
+          "source": 9007
+        },
+        "CUPTI_ACTIVITY_KIND_RUNTIME": {
+          "compact": 65317,
+          "source": 1386366
+        },
+        "NVTX_EVENTS": {
+          "compact": 27004,
+          "source": 1360575
+        },
+        "StringIds": {
+          "compact": 876,
+          "source": 876
+        }
+      }
+    },
+    {
+      "compact": "memory_contention_sm_sweep/profile_memory_sweep_sm28_seed1.sqlite",
+      "compact_bytes": 9834496,
+      "compact_sha256": "cd63ed496a54835f8a999594b4c42ecdd0dd3f46cb398e5863c49977d804ceed",
+      "elapsed_seconds": 3.675,
+      "family": "memory_contention_sm_sweep",
+      "source": "memory_contention_sm_sweep/profile_memory_sweep_sm28_seed1.sqlite",
+      "source_bytes": 147333120,
+      "source_sha256": "5b4b63b3f1c3d96ab5bf49ebafb2638d2065bc0caf7fbf25b3941c5deef75ff5",
+      "tables": {
+        "CUPTI_ACTIVITY_KIND_GRAPH_TRACE": {
+          "compact": 4497,
+          "source": 4497
+        },
+        "CUPTI_ACTIVITY_KIND_KERNEL": {
+          "compact": 51813,
+          "source": 51813
+        },
+        "CUPTI_ACTIVITY_KIND_MEMCPY": {
+          "compact": 9007,
+          "source": 9007
+        },
+        "CUPTI_ACTIVITY_KIND_RUNTIME": {
+          "compact": 65317,
+          "source": 1386366
+        },
+        "NVTX_EVENTS": {
+          "compact": 27004,
+          "source": 1360575
+        },
+        "StringIds": {
+          "compact": 876,
+          "source": 876
+        }
+      }
+    },
+    {
+      "compact": "memory_contention_sm_sweep/profile_memory_sweep_sm2_seed1.sqlite",
+      "compact_bytes": 3465216,
+      "compact_sha256": "08ec0e077e2f310bb4fe454002d6dd71b9f4998ac05a38cb60f53c4116d5da94",
+      "elapsed_seconds": 1.185,
+      "family": "memory_contention_sm_sweep",
+      "source": "memory_contention_sm_sweep/profile_memory_sweep_sm2_seed1.sqlite",
+      "source_bytes": 49627136,
+      "source_sha256": "b0bcc4c324b026ca6c0949f024995b3fe1ce69d35053fa2f2587a35ef6a152f5",
+      "tables": {
+        "CUPTI_ACTIVITY_KIND_GRAPH_TRACE": {
+          "compact": 1497,
+          "source": 1497
+        },
+        "CUPTI_ACTIVITY_KIND_KERNEL": {
+          "compact": 17813,
+          "source": 17813
+        },
+        "CUPTI_ACTIVITY_KIND_MEMCPY": {
+          "compact": 3007,
+          "source": 3007
+        },
+        "CUPTI_ACTIVITY_KIND_RUNTIME": {
+          "compact": 22317,
+          "source": 465366
+        },
+        "NVTX_EVENTS": {
+          "compact": 9004,
+          "source": 453575
+        },
+        "StringIds": {
+          "compact": 876,
+          "source": 876
+        }
+      }
+    },
+    {
+      "compact": "memory_contention_sm_sweep/profile_memory_sweep_sm30_seed1.sqlite",
+      "compact_bytes": 9834496,
+      "compact_sha256": "a4109303cd038142e37479798ea6b31439b0e8b9d7a59e03240704d3bf1da457",
+      "elapsed_seconds": 3.646,
+      "family": "memory_contention_sm_sweep",
+      "source": "memory_contention_sm_sweep/profile_memory_sweep_sm30_seed1.sqlite",
+      "source_bytes": 147333120,
+      "source_sha256": "035663917d52f85a02a6138494820db0ed538698b9db38dcdfb8b2c92e7e9e78",
+      "tables": {
+        "CUPTI_ACTIVITY_KIND_GRAPH_TRACE": {
+          "compact": 4497,
+          "source": 4497
+        },
+        "CUPTI_ACTIVITY_KIND_KERNEL": {
+          "compact": 51813,
+          "source": 51813
+        },
+        "CUPTI_ACTIVITY_KIND_MEMCPY": {
+          "compact": 9007,
+          "source": 9007
+        },
+        "CUPTI_ACTIVITY_KIND_RUNTIME": {
+          "compact": 65317,
+          "source": 1386366
+        },
+        "NVTX_EVENTS": {
+          "compact": 27004,
+          "source": 1360575
+        },
+        "StringIds": {
+          "compact": 876,
+          "source": 876
+        }
+      }
+    },
+    {
+      "compact": "memory_contention_sm_sweep/profile_memory_sweep_sm32_seed1.sqlite",
+      "compact_bytes": 9834496,
+      "compact_sha256": "fe9c155628f80b80a00d20b05ca67963d4427716dc09a13cb66f27f13636bfcc",
+      "elapsed_seconds": 3.648,
+      "family": "memory_contention_sm_sweep",
+      "source": "memory_contention_sm_sweep/profile_memory_sweep_sm32_seed1.sqlite",
+      "source_bytes": 147333120,
+      "source_sha256": "2cd1e9e503656be154cf841195fa67829f18169c5125a89567b2edbbd732262f",
+      "tables": {
+        "CUPTI_ACTIVITY_KIND_GRAPH_TRACE": {
+          "compact": 4497,
+          "source": 4497
+        },
+        "CUPTI_ACTIVITY_KIND_KERNEL": {
+          "compact": 51813,
+          "source": 51813
+        },
+        "CUPTI_ACTIVITY_KIND_MEMCPY": {
+          "compact": 9007,
+          "source": 9007
+        },
+        "CUPTI_ACTIVITY_KIND_RUNTIME": {
+          "compact": 65317,
+          "source": 1386366
+        },
+        "NVTX_EVENTS": {
+          "compact": 27004,
+          "source": 1360575
+        },
+        "StringIds": {
+          "compact": 876,
+          "source": 876
+        }
+      }
+    },
+    {
+      "compact": "memory_contention_sm_sweep/profile_memory_sweep_sm34_seed1.sqlite",
+      "compact_bytes": 19402752,
+      "compact_sha256": "0679dac965f5ec432c42f67bebe11f3fee2359c4d7bc07eaf2d90b753712ef2a",
+      "elapsed_seconds": 8.07,
+      "family": "memory_contention_sm_sweep",
+      "source": "memory_contention_sm_sweep/profile_memory_sweep_sm34_seed1.sqlite",
+      "source_bytes": 295354368,
+      "source_sha256": "7dc8018139a735cc9b93e75fe94a2cd2c715e8b6e58abd1c6e83523ab796e89d",
+      "tables": {
+        "CUPTI_ACTIVITY_KIND_GRAPH_TRACE": {
+          "compact": 8997,
+          "source": 8997
+        },
+        "CUPTI_ACTIVITY_KIND_KERNEL": {
+          "compact": 102813,
+          "source": 102813
+        },
+        "CUPTI_ACTIVITY_KIND_MEMCPY": {
+          "compact": 18007,
+          "source": 18007
+        },
+        "CUPTI_ACTIVITY_KIND_RUNTIME": {
+          "compact": 129817,
+          "source": 2767866
+        },
+        "NVTX_EVENTS": {
+          "compact": 54004,
+          "source": 2721075
+        },
+        "StringIds": {
+          "compact": 876,
+          "source": 876
+        }
+      }
+    },
+    {
+      "compact": "memory_contention_sm_sweep/profile_memory_sweep_sm36_seed1.sqlite",
+      "compact_bytes": 19402752,
+      "compact_sha256": "e38cbc97e4c389fea9f5232bec9a108b8fe53fc7839e0b25da33c980986820aa",
+      "elapsed_seconds": 8.118,
+      "family": "memory_contention_sm_sweep",
+      "source": "memory_contention_sm_sweep/profile_memory_sweep_sm36_seed1.sqlite",
+      "source_bytes": 295354368,
+      "source_sha256": "9c45fae7b2f7e675657864dd720257d1c35d335963155f5e664469199da1576c",
+      "tables": {
+        "CUPTI_ACTIVITY_KIND_GRAPH_TRACE": {
+          "compact": 8997,
+          "source": 8997
+        },
+        "CUPTI_ACTIVITY_KIND_KERNEL": {
+          "compact": 102813,
+          "source": 102813
+        },
+        "CUPTI_ACTIVITY_KIND_MEMCPY": {
+          "compact": 18007,
+          "source": 18007
+        },
+        "CUPTI_ACTIVITY_KIND_RUNTIME": {
+          "compact": 129817,
+          "source": 2767866
+        },
+        "NVTX_EVENTS": {
+          "compact": 54004,
+          "source": 2721075
+        },
+        "StringIds": {
+          "compact": 876,
+          "source": 876
+        }
+      }
+    },
+    {
+      "compact": "memory_contention_sm_sweep/profile_memory_sweep_sm38_seed1.sqlite",
+      "compact_bytes": 19402752,
+      "compact_sha256": "8908d7498a7f5e8227851be1eb880356dc26b838c09d5dceba94810cb97bb64d",
+      "elapsed_seconds": 8.171,
+      "family": "memory_contention_sm_sweep",
+      "source": "memory_contention_sm_sweep/profile_memory_sweep_sm38_seed1.sqlite",
+      "source_bytes": 295354368,
+      "source_sha256": "a1f38a51f1205bade73d0658fb406788dcade64db4b26af66fb83f12908e12cb",
+      "tables": {
+        "CUPTI_ACTIVITY_KIND_GRAPH_TRACE": {
+          "compact": 8997,
+          "source": 8997
+        },
+        "CUPTI_ACTIVITY_KIND_KERNEL": {
+          "compact": 102813,
+          "source": 102813
+        },
+        "CUPTI_ACTIVITY_KIND_MEMCPY": {
+          "compact": 18007,
+          "source": 18007
+        },
+        "CUPTI_ACTIVITY_KIND_RUNTIME": {
+          "compact": 129817,
+          "source": 2767866
+        },
+        "NVTX_EVENTS": {
+          "compact": 54004,
+          "source": 2721075
+        },
+        "StringIds": {
+          "compact": 876,
+          "source": 876
+        }
+      }
+    },
+    {
+      "compact": "memory_contention_sm_sweep/profile_memory_sweep_sm40_seed1.sqlite",
+      "compact_bytes": 19402752,
+      "compact_sha256": "e8f3770ae896434ed2d56fc5e96f3c84199082b1c8b745cd198535413ee7f3d7",
+      "elapsed_seconds": 8.034,
+      "family": "memory_contention_sm_sweep",
+      "source": "memory_contention_sm_sweep/profile_memory_sweep_sm40_seed1.sqlite",
+      "source_bytes": 295436288,
+      "source_sha256": "f575c6a57e2b1c49963c5c07c6c3983467e9517a126e4c8a81c776e52021ed57",
+      "tables": {
+        "CUPTI_ACTIVITY_KIND_GRAPH_TRACE": {
+          "compact": 8997,
+          "source": 8997
+        },
+        "CUPTI_ACTIVITY_KIND_KERNEL": {
+          "compact": 102813,
+          "source": 102813
+        },
+        "CUPTI_ACTIVITY_KIND_MEMCPY": {
+          "compact": 18007,
+          "source": 18007
+        },
+        "CUPTI_ACTIVITY_KIND_RUNTIME": {
+          "compact": 129817,
+          "source": 2767866
+        },
+        "NVTX_EVENTS": {
+          "compact": 54004,
+          "source": 2721075
+        },
+        "StringIds": {
+          "compact": 876,
+          "source": 876
+        }
+      }
+    },
+    {
+      "compact": "memory_contention_sm_sweep/profile_memory_sweep_sm42_seed1.sqlite",
+      "compact_bytes": 19402752,
+      "compact_sha256": "1e77f70dc78a28154cd1ffebed1af0a3713c5a3d64a7838edbf813311dd1d22a",
+      "elapsed_seconds": 8.755,
+      "family": "memory_contention_sm_sweep",
+      "source": "memory_contention_sm_sweep/profile_memory_sweep_sm42_seed1.sqlite",
+      "source_bytes": 295354368,
+      "source_sha256": "86caeba76c1ab0e9401bff146d3443572885bb48af532caa85e7fffd3dcf0eda",
+      "tables": {
+        "CUPTI_ACTIVITY_KIND_GRAPH_TRACE": {
+          "compact": 8997,
+          "source": 8997
+        },
+        "CUPTI_ACTIVITY_KIND_KERNEL": {
+          "compact": 102813,
+          "source": 102813
+        },
+        "CUPTI_ACTIVITY_KIND_MEMCPY": {
+          "compact": 18007,
+          "source": 18007
+        },
+        "CUPTI_ACTIVITY_KIND_RUNTIME": {
+          "compact": 129817,
+          "source": 2767866
+        },
+        "NVTX_EVENTS": {
+          "compact": 54004,
+          "source": 2721075
+        },
+        "StringIds": {
+          "compact": 876,
+          "source": 876
+        }
+      }
+    },
+    {
+      "compact": "memory_contention_sm_sweep/profile_memory_sweep_sm44_seed1.sqlite",
+      "compact_bytes": 19402752,
+      "compact_sha256": "693cce648e01cb262849b44a9fb59a736a0339a2efb501022e036baeb8adf723",
+      "elapsed_seconds": 8.848,
+      "family": "memory_contention_sm_sweep",
+      "source": "memory_contention_sm_sweep/profile_memory_sweep_sm44_seed1.sqlite",
+      "source_bytes": 295354368,
+      "source_sha256": "2b45cf183cceb40f056298052fe9373553336a6ab5f3227047ff7e52de7f3f91",
+      "tables": {
+        "CUPTI_ACTIVITY_KIND_GRAPH_TRACE": {
+          "compact": 8997,
+          "source": 8997
+        },
+        "CUPTI_ACTIVITY_KIND_KERNEL": {
+          "compact": 102813,
+          "source": 102813
+        },
+        "CUPTI_ACTIVITY_KIND_MEMCPY": {
+          "compact": 18007,
+          "source": 18007
+        },
+        "CUPTI_ACTIVITY_KIND_RUNTIME": {
+          "compact": 129817,
+          "source": 2767866
+        },
+        "NVTX_EVENTS": {
+          "compact": 54004,
+          "source": 2721075
+        },
+        "StringIds": {
+          "compact": 876,
+          "source": 876
+        }
+      }
+    },
+    {
+      "compact": "memory_contention_sm_sweep/profile_memory_sweep_sm46_seed1.sqlite",
+      "compact_bytes": 19402752,
+      "compact_sha256": "c9dfc0344beecc512426de0d31eb60f8e4bc131279570875225b85a17070bcdb",
+      "elapsed_seconds": 10.523,
+      "family": "memory_contention_sm_sweep",
+      "source": "memory_contention_sm_sweep/profile_memory_sweep_sm46_seed1.sqlite",
+      "source_bytes": 295354368,
+      "source_sha256": "00ebb5ba37faffeb867af52694c6c0c4f95b85169f3af150d08c819d99d8f7e3",
+      "tables": {
+        "CUPTI_ACTIVITY_KIND_GRAPH_TRACE": {
+          "compact": 8997,
+          "source": 8997
+        },
+        "CUPTI_ACTIVITY_KIND_KERNEL": {
+          "compact": 102813,
+          "source": 102813
+        },
+        "CUPTI_ACTIVITY_KIND_MEMCPY": {
+          "compact": 18007,
+          "source": 18007
+        },
+        "CUPTI_ACTIVITY_KIND_RUNTIME": {
+          "compact": 129817,
+          "source": 2767866
+        },
+        "NVTX_EVENTS": {
+          "compact": 54004,
+          "source": 2721075
+        },
+        "StringIds": {
+          "compact": 876,
+          "source": 876
+        }
+      }
+    },
+    {
+      "compact": "memory_contention_sm_sweep/profile_memory_sweep_sm48_seed1.sqlite",
+      "compact_bytes": 19402752,
+      "compact_sha256": "8bba76d39e214330e3438d043f310882bf3d02febf72c38f0fab01454fbea387",
+      "elapsed_seconds": 8.844,
+      "family": "memory_contention_sm_sweep",
+      "source": "memory_contention_sm_sweep/profile_memory_sweep_sm48_seed1.sqlite",
+      "source_bytes": 295354368,
+      "source_sha256": "d1a71859c7b63aec308773aff64fc0d12ba22ebe4bcd5f8c3a744890270bb976",
+      "tables": {
+        "CUPTI_ACTIVITY_KIND_GRAPH_TRACE": {
+          "compact": 8997,
+          "source": 8997
+        },
+        "CUPTI_ACTIVITY_KIND_KERNEL": {
+          "compact": 102813,
+          "source": 102813
+        },
+        "CUPTI_ACTIVITY_KIND_MEMCPY": {
+          "compact": 18007,
+          "source": 18007
+        },
+        "CUPTI_ACTIVITY_KIND_RUNTIME": {
+          "compact": 129817,
+          "source": 2767866
+        },
+        "NVTX_EVENTS": {
+          "compact": 54004,
+          "source": 2721075
+        },
+        "StringIds": {
+          "compact": 876,
+          "source": 876
+        }
+      }
+    },
+    {
+      "compact": "memory_contention_sm_sweep/profile_memory_sweep_sm4_seed1.sqlite",
+      "compact_bytes": 3461120,
+      "compact_sha256": "e7b1f2b9d28e611dc6860d09381f9bdc0f5570d37cbcbb55bfc7e4f762e19b00",
+      "elapsed_seconds": 1.174,
+      "family": "memory_contention_sm_sweep",
+      "source": "memory_contention_sm_sweep/profile_memory_sweep_sm4_seed1.sqlite",
+      "source_bytes": 49631232,
+      "source_sha256": "306eaf7e5a99b5aa90016edb36e37b91d06c06ab469a4503314d3c932cc90b43",
+      "tables": {
+        "CUPTI_ACTIVITY_KIND_GRAPH_TRACE": {
+          "compact": 1497,
+          "source": 1497
+        },
+        "CUPTI_ACTIVITY_KIND_KERNEL": {
+          "compact": 17813,
+          "source": 17813
+        },
+        "CUPTI_ACTIVITY_KIND_MEMCPY": {
+          "compact": 3007,
+          "source": 3007
+        },
+        "CUPTI_ACTIVITY_KIND_RUNTIME": {
+          "compact": 22317,
+          "source": 465366
+        },
+        "NVTX_EVENTS": {
+          "compact": 9004,
+          "source": 453575
+        },
+        "StringIds": {
+          "compact": 876,
+          "source": 876
+        }
+      }
+    },
+    {
+      "compact": "memory_contention_sm_sweep/profile_memory_sweep_sm50_seed1.sqlite",
+      "compact_bytes": 19402752,
+      "compact_sha256": "17ffc94c214bc8c79bf50ebf50b39cd8ddb2e8bfc7f93dea3c2bf34d30a3e78c",
+      "elapsed_seconds": 7.647,
+      "family": "memory_contention_sm_sweep",
+      "source": "memory_contention_sm_sweep/profile_memory_sweep_sm50_seed1.sqlite",
+      "source_bytes": 295354368,
+      "source_sha256": "32e75cd5afbf9d40fa14a50a549d2bf5aad9604d428ebf0402856887681864fb",
+      "tables": {
+        "CUPTI_ACTIVITY_KIND_GRAPH_TRACE": {
+          "compact": 8997,
+          "source": 8997
+        },
+        "CUPTI_ACTIVITY_KIND_KERNEL": {
+          "compact": 102813,
+          "source": 102813
+        },
+        "CUPTI_ACTIVITY_KIND_MEMCPY": {
+          "compact": 18007,
+          "source": 18007
+        },
+        "CUPTI_ACTIVITY_KIND_RUNTIME": {
+          "compact": 129817,
+          "source": 2767866
+        },
+        "NVTX_EVENTS": {
+          "compact": 54004,
+          "source": 2721075
+        },
+        "StringIds": {
+          "compact": 876,
+          "source": 876
+        }
+      }
+    },
+    {
+      "compact": "memory_contention_sm_sweep/profile_memory_sweep_sm52_seed1.sqlite",
+      "compact_bytes": 19402752,
+      "compact_sha256": "9ee8eebb7b63d8f5c58ba16f48d26010f407dc21dc06e132dc90a1f0f32cdc38",
+      "elapsed_seconds": 7.81,
+      "family": "memory_contention_sm_sweep",
+      "source": "memory_contention_sm_sweep/profile_memory_sweep_sm52_seed1.sqlite",
+      "source_bytes": 295354368,
+      "source_sha256": "26c6a89d34d4d07d12985cd41f213778637066b286719b38442ecaee0f855548",
+      "tables": {
+        "CUPTI_ACTIVITY_KIND_GRAPH_TRACE": {
+          "compact": 8997,
+          "source": 8997
+        },
+        "CUPTI_ACTIVITY_KIND_KERNEL": {
+          "compact": 102813,
+          "source": 102813
+        },
+        "CUPTI_ACTIVITY_KIND_MEMCPY": {
+          "compact": 18007,
+          "source": 18007
+        },
+        "CUPTI_ACTIVITY_KIND_RUNTIME": {
+          "compact": 129817,
+          "source": 2767866
+        },
+        "NVTX_EVENTS": {
+          "compact": 54004,
+          "source": 2721075
+        },
+        "StringIds": {
+          "compact": 876,
+          "source": 876
+        }
+      }
+    },
+    {
+      "compact": "memory_contention_sm_sweep/profile_memory_sweep_sm54_seed1.sqlite",
+      "compact_bytes": 19406848,
+      "compact_sha256": "a4e6002e157cc659ed10b672a75f3f458378a0d365884677140d4d9e7a4f4ecc",
+      "elapsed_seconds": 7.8,
+      "family": "memory_contention_sm_sweep",
+      "source": "memory_contention_sm_sweep/profile_memory_sweep_sm54_seed1.sqlite",
+      "source_bytes": 295358464,
+      "source_sha256": "b0d2e9d50995620f40437b152f2471fdb3be69a6bc8ecaae9eda2f6fe4c9e64c",
+      "tables": {
+        "CUPTI_ACTIVITY_KIND_GRAPH_TRACE": {
+          "compact": 8997,
+          "source": 8997
+        },
+        "CUPTI_ACTIVITY_KIND_KERNEL": {
+          "compact": 102813,
+          "source": 102813
+        },
+        "CUPTI_ACTIVITY_KIND_MEMCPY": {
+          "compact": 18007,
+          "source": 18007
+        },
+        "CUPTI_ACTIVITY_KIND_RUNTIME": {
+          "compact": 129817,
+          "source": 2767866
+        },
+        "NVTX_EVENTS": {
+          "compact": 54004,
+          "source": 2721075
+        },
+        "StringIds": {
+          "compact": 876,
+          "source": 876
+        }
+      }
+    },
+    {
+      "compact": "memory_contention_sm_sweep/profile_memory_sweep_sm56_seed1.sqlite",
+      "compact_bytes": 19402752,
+      "compact_sha256": "6066308e7c313c4a1ce013b457ff73b89ef2b0dcbe87d53762e62e4de1a02abb",
+      "elapsed_seconds": 7.852,
+      "family": "memory_contention_sm_sweep",
+      "source": "memory_contention_sm_sweep/profile_memory_sweep_sm56_seed1.sqlite",
+      "source_bytes": 295354368,
+      "source_sha256": "646b87c3202f7dfe1ef10b384bbcfd7316082bbf6f73fc5ed50e3062caeb1c68",
+      "tables": {
+        "CUPTI_ACTIVITY_KIND_GRAPH_TRACE": {
+          "compact": 8997,
+          "source": 8997
+        },
+        "CUPTI_ACTIVITY_KIND_KERNEL": {
+          "compact": 102813,
+          "source": 102813
+        },
+        "CUPTI_ACTIVITY_KIND_MEMCPY": {
+          "compact": 18007,
+          "source": 18007
+        },
+        "CUPTI_ACTIVITY_KIND_RUNTIME": {
+          "compact": 129817,
+          "source": 2767866
+        },
+        "NVTX_EVENTS": {
+          "compact": 54004,
+          "source": 2721075
+        },
+        "StringIds": {
+          "compact": 876,
+          "source": 876
+        }
+      }
+    },
+    {
+      "compact": "memory_contention_sm_sweep/profile_memory_sweep_sm58_seed1.sqlite",
+      "compact_bytes": 19402752,
+      "compact_sha256": "9e3228f7c614bb71db01c27a0421b7c8f01691ba609560ce689e1b4f1480fe4f",
+      "elapsed_seconds": 9.082,
+      "family": "memory_contention_sm_sweep",
+      "source": "memory_contention_sm_sweep/profile_memory_sweep_sm58_seed1.sqlite",
+      "source_bytes": 295354368,
+      "source_sha256": "319ed60be111fb55de5b10e4caca50f8cdf8c4a2c936b39aaca094166c612be0",
+      "tables": {
+        "CUPTI_ACTIVITY_KIND_GRAPH_TRACE": {
+          "compact": 8997,
+          "source": 8997
+        },
+        "CUPTI_ACTIVITY_KIND_KERNEL": {
+          "compact": 102813,
+          "source": 102813
+        },
+        "CUPTI_ACTIVITY_KIND_MEMCPY": {
+          "compact": 18007,
+          "source": 18007
+        },
+        "CUPTI_ACTIVITY_KIND_RUNTIME": {
+          "compact": 129817,
+          "source": 2767866
+        },
+        "NVTX_EVENTS": {
+          "compact": 54004,
+          "source": 2721075
+        },
+        "StringIds": {
+          "compact": 876,
+          "source": 876
+        }
+      }
+    },
+    {
+      "compact": "memory_contention_sm_sweep/profile_memory_sweep_sm60_seed1.sqlite",
+      "compact_bytes": 19402752,
+      "compact_sha256": "b2ce17065f5f817b397af145945adda73b43b06743d88fa108e682e4bf164a24",
+      "elapsed_seconds": 9.186,
+      "family": "memory_contention_sm_sweep",
+      "source": "memory_contention_sm_sweep/profile_memory_sweep_sm60_seed1.sqlite",
+      "source_bytes": 295354368,
+      "source_sha256": "0a7a27a44566a9d24f3fd1b6dcc17c93ee29405349653746c71341343eef4490",
+      "tables": {
+        "CUPTI_ACTIVITY_KIND_GRAPH_TRACE": {
+          "compact": 8997,
+          "source": 8997
+        },
+        "CUPTI_ACTIVITY_KIND_KERNEL": {
+          "compact": 102813,
+          "source": 102813
+        },
+        "CUPTI_ACTIVITY_KIND_MEMCPY": {
+          "compact": 18007,
+          "source": 18007
+        },
+        "CUPTI_ACTIVITY_KIND_RUNTIME": {
+          "compact": 129817,
+          "source": 2767866
+        },
+        "NVTX_EVENTS": {
+          "compact": 54004,
+          "source": 2721075
+        },
+        "StringIds": {
+          "compact": 876,
+          "source": 876
+        }
+      }
+    },
+    {
+      "compact": "memory_contention_sm_sweep/profile_memory_sweep_sm62_seed1.sqlite",
+      "compact_bytes": 19402752,
+      "compact_sha256": "7eda29a90fb77495fe03eccc15172df2c5a6990f56b1954b68294fe07306a926",
+      "elapsed_seconds": 8.613,
+      "family": "memory_contention_sm_sweep",
+      "source": "memory_contention_sm_sweep/profile_memory_sweep_sm62_seed1.sqlite",
+      "source_bytes": 295346176,
+      "source_sha256": "e19df0b44d54e0ea7b798920126bee8faf6a180f73d8c76e10c4e0f05f4583ef",
+      "tables": {
+        "CUPTI_ACTIVITY_KIND_GRAPH_TRACE": {
+          "compact": 8997,
+          "source": 8997
+        },
+        "CUPTI_ACTIVITY_KIND_KERNEL": {
+          "compact": 102813,
+          "source": 102813
+        },
+        "CUPTI_ACTIVITY_KIND_MEMCPY": {
+          "compact": 18007,
+          "source": 18007
+        },
+        "CUPTI_ACTIVITY_KIND_RUNTIME": {
+          "compact": 129817,
+          "source": 2767866
+        },
+        "NVTX_EVENTS": {
+          "compact": 54004,
+          "source": 2721075
+        },
+        "StringIds": {
+          "compact": 876,
+          "source": 876
+        }
+      }
+    },
+    {
+      "compact": "memory_contention_sm_sweep/profile_memory_sweep_sm64_seed1.sqlite",
+      "compact_bytes": 19402752,
+      "compact_sha256": "356ce6ffec5b6ab82989f446a6d6c4402dcb7e3da2f9e2c626638526c2beacae",
+      "elapsed_seconds": 9.866,
+      "family": "memory_contention_sm_sweep",
+      "source": "memory_contention_sm_sweep/profile_memory_sweep_sm64_seed1.sqlite",
+      "source_bytes": 295346176,
+      "source_sha256": "e5ed04c94c36417b04bacd2d7d1d889a5d567590dada62c636dcbfa25c7a82f4",
+      "tables": {
+        "CUPTI_ACTIVITY_KIND_GRAPH_TRACE": {
+          "compact": 8997,
+          "source": 8997
+        },
+        "CUPTI_ACTIVITY_KIND_KERNEL": {
+          "compact": 102813,
+          "source": 102813
+        },
+        "CUPTI_ACTIVITY_KIND_MEMCPY": {
+          "compact": 18007,
+          "source": 18007
+        },
+        "CUPTI_ACTIVITY_KIND_RUNTIME": {
+          "compact": 129817,
+          "source": 2767866
+        },
+        "NVTX_EVENTS": {
+          "compact": 54004,
+          "source": 2721075
+        },
+        "StringIds": {
+          "compact": 876,
+          "source": 876
+        }
+      }
+    },
+    {
+      "compact": "memory_contention_sm_sweep/profile_memory_sweep_sm66_seed1.sqlite",
+      "compact_bytes": 19406848,
+      "compact_sha256": "fd049582744c178b2beaab08ecad4bd677323c4776c7dae52232db30dfa622e9",
+      "elapsed_seconds": 8.209,
+      "family": "memory_contention_sm_sweep",
+      "source": "memory_contention_sm_sweep/profile_memory_sweep_sm66_seed1.sqlite",
+      "source_bytes": 295350272,
+      "source_sha256": "145e5d6115542bca971c7081ffbab326237f9d744776742ff6acd015d3498ba3",
+      "tables": {
+        "CUPTI_ACTIVITY_KIND_GRAPH_TRACE": {
+          "compact": 8997,
+          "source": 8997
+        },
+        "CUPTI_ACTIVITY_KIND_KERNEL": {
+          "compact": 102813,
+          "source": 102813
+        },
+        "CUPTI_ACTIVITY_KIND_MEMCPY": {
+          "compact": 18007,
+          "source": 18007
+        },
+        "CUPTI_ACTIVITY_KIND_RUNTIME": {
+          "compact": 129817,
+          "source": 2767866
+        },
+        "NVTX_EVENTS": {
+          "compact": 54004,
+          "source": 2721075
+        },
+        "StringIds": {
+          "compact": 876,
+          "source": 876
+        }
+      }
+    },
+    {
+      "compact": "memory_contention_sm_sweep/profile_memory_sweep_sm68_seed1.sqlite",
+      "compact_bytes": 19402752,
+      "compact_sha256": "818ab5dc74d396f574f69989ffddb23143e4f8d32902348e397b685300373a2e",
+      "elapsed_seconds": 7.978,
+      "family": "memory_contention_sm_sweep",
+      "source": "memory_contention_sm_sweep/profile_memory_sweep_sm68_seed1.sqlite",
+      "source_bytes": 295337984,
+      "source_sha256": "08d963f1ca09f9b441eaaae85afb4159fa1c320e44485e4189173d3d9c6d9b39",
+      "tables": {
+        "CUPTI_ACTIVITY_KIND_GRAPH_TRACE": {
+          "compact": 8997,
+          "source": 8997
+        },
+        "CUPTI_ACTIVITY_KIND_KERNEL": {
+          "compact": 102813,
+          "source": 102813
+        },
+        "CUPTI_ACTIVITY_KIND_MEMCPY": {
+          "compact": 18007,
+          "source": 18007
+        },
+        "CUPTI_ACTIVITY_KIND_RUNTIME": {
+          "compact": 129817,
+          "source": 2767866
+        },
+        "NVTX_EVENTS": {
+          "compact": 54004,
+          "source": 2721075
+        },
+        "StringIds": {
+          "compact": 876,
+          "source": 876
+        }
+      }
+    },
+    {
+      "compact": "memory_contention_sm_sweep/profile_memory_sweep_sm6_seed1.sqlite",
+      "compact_bytes": 3465216,
+      "compact_sha256": "20e99bd6b193a9746471d6d109b25bb0fce96cc534c33e6ec2e65988d8695d62",
+      "elapsed_seconds": 1.181,
+      "family": "memory_contention_sm_sweep",
+      "source": "memory_contention_sm_sweep/profile_memory_sweep_sm6_seed1.sqlite",
+      "source_bytes": 49639424,
+      "source_sha256": "195da152905d93fdf0a6222841e1b0463baee37041309feb25a6448c67743d88",
+      "tables": {
+        "CUPTI_ACTIVITY_KIND_GRAPH_TRACE": {
+          "compact": 1497,
+          "source": 1497
+        },
+        "CUPTI_ACTIVITY_KIND_KERNEL": {
+          "compact": 17813,
+          "source": 17813
+        },
+        "CUPTI_ACTIVITY_KIND_MEMCPY": {
+          "compact": 3007,
+          "source": 3007
+        },
+        "CUPTI_ACTIVITY_KIND_RUNTIME": {
+          "compact": 22317,
+          "source": 465366
+        },
+        "NVTX_EVENTS": {
+          "compact": 9004,
+          "source": 453575
+        },
+        "StringIds": {
+          "compact": 876,
+          "source": 876
+        }
+      }
+    },
+    {
+      "compact": "memory_contention_sm_sweep/profile_memory_sweep_sm70_seed1.sqlite",
+      "compact_bytes": 19402752,
+      "compact_sha256": "bbeb3088ee79755b8dd0e9270e4768ebeddb0987ebcd9a698ab943cf1ea5db00",
+      "elapsed_seconds": 7.763,
+      "family": "memory_contention_sm_sweep",
+      "source": "memory_contention_sm_sweep/profile_memory_sweep_sm70_seed1.sqlite",
+      "source_bytes": 295337984,
+      "source_sha256": "818d0ea98352db9aa93aed502e1b01704e5832b9c798b9c0991366b13fcba611",
+      "tables": {
+        "CUPTI_ACTIVITY_KIND_GRAPH_TRACE": {
+          "compact": 8997,
+          "source": 8997
+        },
+        "CUPTI_ACTIVITY_KIND_KERNEL": {
+          "compact": 102813,
+          "source": 102813
+        },
+        "CUPTI_ACTIVITY_KIND_MEMCPY": {
+          "compact": 18007,
+          "source": 18007
+        },
+        "CUPTI_ACTIVITY_KIND_RUNTIME": {
+          "compact": 129817,
+          "source": 2767866
+        },
+        "NVTX_EVENTS": {
+          "compact": 54004,
+          "source": 2721075
+        },
+        "StringIds": {
+          "compact": 876,
+          "source": 876
+        }
+      }
+    },
+    {
+      "compact": "memory_contention_sm_sweep/profile_memory_sweep_sm72_seed1.sqlite",
+      "compact_bytes": 19402752,
+      "compact_sha256": "7b0f4f4fc9fa0e9677a12c14314c9e280e2621519d79c26685fc60e9561c94c5",
+      "elapsed_seconds": 7.649,
+      "family": "memory_contention_sm_sweep",
+      "source": "memory_contention_sm_sweep/profile_memory_sweep_sm72_seed1.sqlite",
+      "source_bytes": 295337984,
+      "source_sha256": "48f961af084969de97888ec0a218aa84b4dbe89f77e0458dc7038db35e8690b2",
+      "tables": {
+        "CUPTI_ACTIVITY_KIND_GRAPH_TRACE": {
+          "compact": 8997,
+          "source": 8997
+        },
+        "CUPTI_ACTIVITY_KIND_KERNEL": {
+          "compact": 102813,
+          "source": 102813
+        },
+        "CUPTI_ACTIVITY_KIND_MEMCPY": {
+          "compact": 18007,
+          "source": 18007
+        },
+        "CUPTI_ACTIVITY_KIND_RUNTIME": {
+          "compact": 129817,
+          "source": 2767866
+        },
+        "NVTX_EVENTS": {
+          "compact": 54004,
+          "source": 2721075
+        },
+        "StringIds": {
+          "compact": 876,
+          "source": 876
+        }
+      }
+    },
+    {
+      "compact": "memory_contention_sm_sweep/profile_memory_sweep_sm74_seed1.sqlite",
+      "compact_bytes": 32235520,
+      "compact_sha256": "9dc149aa91fb1ff298c2a6fa61a63bd74e9d9217c607fe2293e7c8fec5541236",
+      "elapsed_seconds": 15.953,
+      "family": "memory_contention_sm_sweep",
+      "source": "memory_contention_sm_sweep/profile_memory_sweep_sm74_seed1.sqlite",
+      "source_bytes": 477016064,
+      "source_sha256": "a8a81f037ced4e6dae266ca185c16ab363038b0c068206b8861a432c9eee5c45",
+      "tables": {
+        "CUPTI_ACTIVITY_KIND_GRAPH_TRACE": {
+          "compact": 14997,
+          "source": 14997
+        },
+        "CUPTI_ACTIVITY_KIND_KERNEL": {
+          "compact": 170813,
+          "source": 170813
+        },
+        "CUPTI_ACTIVITY_KIND_MEMCPY": {
+          "compact": 30007,
+          "source": 30007
+        },
+        "CUPTI_ACTIVITY_KIND_RUNTIME": {
+          "compact": 215817,
+          "source": 4609866
+        },
+        "NVTX_EVENTS": {
+          "compact": 90004,
+          "source": 4535075
+        },
+        "StringIds": {
+          "compact": 876,
+          "source": 876
+        }
+      }
+    },
+    {
+      "compact": "memory_contention_sm_sweep/profile_memory_sweep_sm76_seed1.sqlite",
+      "compact_bytes": 32235520,
+      "compact_sha256": "f4ad2692daaebeeb618853b1f8306be3be6a16e0580481748b3c767cf195d0d9",
+      "elapsed_seconds": 16.359,
+      "family": "memory_contention_sm_sweep",
+      "source": "memory_contention_sm_sweep/profile_memory_sweep_sm76_seed1.sqlite",
+      "source_bytes": 477011968,
+      "source_sha256": "627377f00889a212165ed75263b0583704759e4801b6a03ff4997bbdf5abfcc2",
+      "tables": {
+        "CUPTI_ACTIVITY_KIND_GRAPH_TRACE": {
+          "compact": 14997,
+          "source": 14997
+        },
+        "CUPTI_ACTIVITY_KIND_KERNEL": {
+          "compact": 170813,
+          "source": 170813
+        },
+        "CUPTI_ACTIVITY_KIND_MEMCPY": {
+          "compact": 30007,
+          "source": 30007
+        },
+        "CUPTI_ACTIVITY_KIND_RUNTIME": {
+          "compact": 215817,
+          "source": 4609866
+        },
+        "NVTX_EVENTS": {
+          "compact": 90004,
+          "source": 4535075
+        },
+        "StringIds": {
+          "compact": 876,
+          "source": 876
+        }
+      }
+    },
+    {
+      "compact": "memory_contention_sm_sweep/profile_memory_sweep_sm78_seed1.sqlite",
+      "compact_bytes": 32235520,
+      "compact_sha256": "67e26d79d84ffba57566d7abcb0b4d057769a3db523db683cb10bde3fdaf06ca",
+      "elapsed_seconds": 16.2,
+      "family": "memory_contention_sm_sweep",
+      "source": "memory_contention_sm_sweep/profile_memory_sweep_sm78_seed1.sqlite",
+      "source_bytes": 477011968,
+      "source_sha256": "538ab7bc827750677d6490d4d385d2a804f11d5348feec00edfff836d7c8b764",
+      "tables": {
+        "CUPTI_ACTIVITY_KIND_GRAPH_TRACE": {
+          "compact": 14997,
+          "source": 14997
+        },
+        "CUPTI_ACTIVITY_KIND_KERNEL": {
+          "compact": 170813,
+          "source": 170813
+        },
+        "CUPTI_ACTIVITY_KIND_MEMCPY": {
+          "compact": 30007,
+          "source": 30007
+        },
+        "CUPTI_ACTIVITY_KIND_RUNTIME": {
+          "compact": 215817,
+          "source": 4609866
+        },
+        "NVTX_EVENTS": {
+          "compact": 90004,
+          "source": 4535075
+        },
+        "StringIds": {
+          "compact": 876,
+          "source": 876
+        }
+      }
+    },
+    {
+      "compact": "memory_contention_sm_sweep/profile_memory_sweep_sm80_seed1.sqlite",
+      "compact_bytes": 32235520,
+      "compact_sha256": "ba625a999ccf65f5a625edd80318e79399f4c8b4a1c075e6c9b32f85148209be",
+      "elapsed_seconds": 16.945,
+      "family": "memory_contention_sm_sweep",
+      "source": "memory_contention_sm_sweep/profile_memory_sweep_sm80_seed1.sqlite",
+      "source_bytes": 477011968,
+      "source_sha256": "be98e7c06b3fe4da3c0672f5f16bd6f304d46cee7536e5b1da8377236ff8e38d",
+      "tables": {
+        "CUPTI_ACTIVITY_KIND_GRAPH_TRACE": {
+          "compact": 14997,
+          "source": 14997
+        },
+        "CUPTI_ACTIVITY_KIND_KERNEL": {
+          "compact": 170813,
+          "source": 170813
+        },
+        "CUPTI_ACTIVITY_KIND_MEMCPY": {
+          "compact": 30007,
+          "source": 30007
+        },
+        "CUPTI_ACTIVITY_KIND_RUNTIME": {
+          "compact": 215817,
+          "source": 4609866
+        },
+        "NVTX_EVENTS": {
+          "compact": 90004,
+          "source": 4535075
+        },
+        "StringIds": {
+          "compact": 876,
+          "source": 876
+        }
+      }
+    },
+    {
+      "compact": "memory_contention_sm_sweep/profile_memory_sweep_sm82_seed1.sqlite",
+      "compact_bytes": 32235520,
+      "compact_sha256": "969eeab86577fe74e043e7f225291b80d1cc55bfc8b2df4299d75d231ce32c06",
+      "elapsed_seconds": 7.722,
+      "family": "memory_contention_sm_sweep",
+      "source": "memory_contention_sm_sweep/profile_memory_sweep_sm82_seed1.sqlite",
+      "source_bytes": 477011968,
+      "source_sha256": "10f4c2e41f22c74528ca6ba8df3642280b0fa684efdecb782e2ca0e66b6aa1e1",
+      "tables": {
+        "CUPTI_ACTIVITY_KIND_GRAPH_TRACE": {
+          "compact": 14997,
+          "source": 14997
+        },
+        "CUPTI_ACTIVITY_KIND_KERNEL": {
+          "compact": 170813,
+          "source": 170813
+        },
+        "CUPTI_ACTIVITY_KIND_MEMCPY": {
+          "compact": 30007,
+          "source": 30007
+        },
+        "CUPTI_ACTIVITY_KIND_RUNTIME": {
+          "compact": 215817,
+          "source": 4609866
+        },
+        "NVTX_EVENTS": {
+          "compact": 90004,
+          "source": 4535075
+        },
+        "StringIds": {
+          "compact": 876,
+          "source": 876
+        }
+      }
+    },
+    {
+      "compact": "memory_contention_sm_sweep/profile_memory_sweep_sm84_seed1.sqlite",
+      "compact_bytes": 32235520,
+      "compact_sha256": "3c59dba03064a27638522caf07fbdacacd69eb24850ff95363c643b91505dd55",
+      "elapsed_seconds": 7.657,
+      "family": "memory_contention_sm_sweep",
+      "source": "memory_contention_sm_sweep/profile_memory_sweep_sm84_seed1.sqlite",
+      "source_bytes": 477011968,
+      "source_sha256": "2e3cb95cfc39046c41f4f38758dcef554ecf93e20c7c6816215142549f726b51",
+      "tables": {
+        "CUPTI_ACTIVITY_KIND_GRAPH_TRACE": {
+          "compact": 14997,
+          "source": 14997
+        },
+        "CUPTI_ACTIVITY_KIND_KERNEL": {
+          "compact": 170813,
+          "source": 170813
+        },
+        "CUPTI_ACTIVITY_KIND_MEMCPY": {
+          "compact": 30007,
+          "source": 30007
+        },
+        "CUPTI_ACTIVITY_KIND_RUNTIME": {
+          "compact": 215817,
+          "source": 4609866
+        },
+        "NVTX_EVENTS": {
+          "compact": 90004,
+          "source": 4535075
+        },
+        "StringIds": {
+          "compact": 876,
+          "source": 876
+        }
+      }
+    },
+    {
+      "compact": "memory_contention_sm_sweep/profile_memory_sweep_sm86_seed1.sqlite",
+      "compact_bytes": 32235520,
+      "compact_sha256": "ece8696416dbffc4784b8a306952db6305026b45833b281377c6bf7e8ed5b105",
+      "elapsed_seconds": 15.212,
+      "family": "memory_contention_sm_sweep",
+      "source": "memory_contention_sm_sweep/profile_memory_sweep_sm86_seed1.sqlite",
+      "source_bytes": 477011968,
+      "source_sha256": "5b111777be3d225a464fbee07a24f632199fe73854062593747d86c049c9eec1",
+      "tables": {
+        "CUPTI_ACTIVITY_KIND_GRAPH_TRACE": {
+          "compact": 14997,
+          "source": 14997
+        },
+        "CUPTI_ACTIVITY_KIND_KERNEL": {
+          "compact": 170813,
+          "source": 170813
+        },
+        "CUPTI_ACTIVITY_KIND_MEMCPY": {
+          "compact": 30007,
+          "source": 30007
+        },
+        "CUPTI_ACTIVITY_KIND_RUNTIME": {
+          "compact": 215817,
+          "source": 4609866
+        },
+        "NVTX_EVENTS": {
+          "compact": 90004,
+          "source": 4535075
+        },
+        "StringIds": {
+          "compact": 876,
+          "source": 876
+        }
+      }
+    },
+    {
+      "compact": "memory_contention_sm_sweep/profile_memory_sweep_sm88_seed1.sqlite",
+      "compact_bytes": 32235520,
+      "compact_sha256": "6501217f59d9482cf71ae6530c5aec723aebd0e8e8f1bfb5c3362176d5f9e044",
+      "elapsed_seconds": 17.645,
+      "family": "memory_contention_sm_sweep",
+      "source": "memory_contention_sm_sweep/profile_memory_sweep_sm88_seed1.sqlite",
+      "source_bytes": 477007872,
+      "source_sha256": "ce922b593e04fb98bf5e5f447ddb85b3e398b5bc210f64c0b2509839461941bd",
+      "tables": {
+        "CUPTI_ACTIVITY_KIND_GRAPH_TRACE": {
+          "compact": 14997,
+          "source": 14997
+        },
+        "CUPTI_ACTIVITY_KIND_KERNEL": {
+          "compact": 170813,
+          "source": 170813
+        },
+        "CUPTI_ACTIVITY_KIND_MEMCPY": {
+          "compact": 30007,
+          "source": 30007
+        },
+        "CUPTI_ACTIVITY_KIND_RUNTIME": {
+          "compact": 215817,
+          "source": 4609866
+        },
+        "NVTX_EVENTS": {
+          "compact": 90004,
+          "source": 4535075
+        },
+        "StringIds": {
+          "compact": 876,
+          "source": 876
+        }
+      }
+    },
+    {
+      "compact": "memory_contention_sm_sweep/profile_memory_sweep_sm8_seed1.sqlite",
+      "compact_bytes": 3469312,
+      "compact_sha256": "39e2b5625b5889ed8577bbc8ce119bcfdfdab36bfe115045226553c4f2d8afec",
+      "elapsed_seconds": 1.556,
+      "family": "memory_contention_sm_sweep",
+      "source": "memory_contention_sm_sweep/profile_memory_sweep_sm8_seed1.sqlite",
+      "source_bytes": 49639424,
+      "source_sha256": "a8cd9851bcc676010f7550b83aa872c6f9099fa72306514efabb02f7cf93c224",
+      "tables": {
+        "CUPTI_ACTIVITY_KIND_GRAPH_TRACE": {
+          "compact": 1497,
+          "source": 1497
+        },
+        "CUPTI_ACTIVITY_KIND_KERNEL": {
+          "compact": 17813,
+          "source": 17813
+        },
+        "CUPTI_ACTIVITY_KIND_MEMCPY": {
+          "compact": 3007,
+          "source": 3007
+        },
+        "CUPTI_ACTIVITY_KIND_RUNTIME": {
+          "compact": 22317,
+          "source": 465366
+        },
+        "NVTX_EVENTS": {
+          "compact": 9004,
+          "source": 453575
+        },
+        "StringIds": {
+          "compact": 876,
+          "source": 876
+        }
+      }
+    },
+    {
+      "compact": "memory_contention_sm_sweep/profile_memory_sweep_sm90_seed1.sqlite",
+      "compact_bytes": 32235520,
+      "compact_sha256": "5ba2541062004baf028d5d66831f8ea3ea477ba3c960c03babbea7c1e2fd7828",
+      "elapsed_seconds": 17.566,
+      "family": "memory_contention_sm_sweep",
+      "source": "memory_contention_sm_sweep/profile_memory_sweep_sm90_seed1.sqlite",
+      "source_bytes": 476999680,
+      "source_sha256": "f7df4de58e123521bb63f5b79046956a64800c1ecacbf219e4f34651b85107d3",
+      "tables": {
+        "CUPTI_ACTIVITY_KIND_GRAPH_TRACE": {
+          "compact": 14997,
+          "source": 14997
+        },
+        "CUPTI_ACTIVITY_KIND_KERNEL": {
+          "compact": 170813,
+          "source": 170813
+        },
+        "CUPTI_ACTIVITY_KIND_MEMCPY": {
+          "compact": 30007,
+          "source": 30007
+        },
+        "CUPTI_ACTIVITY_KIND_RUNTIME": {
+          "compact": 215817,
+          "source": 4609866
+        },
+        "NVTX_EVENTS": {
+          "compact": 90004,
+          "source": 4535075
+        },
+        "StringIds": {
+          "compact": 876,
+          "source": 876
+        }
+      }
+    },
+    {
+      "compact": "memory_contention_sm_sweep/profile_memory_sweep_sm92_seed1.sqlite",
+      "compact_bytes": 32235520,
+      "compact_sha256": "33a60383feaa001478171bbe606060ebc1f605e5252ce2f0eb7e2552e755b2db",
+      "elapsed_seconds": 17.313,
+      "family": "memory_contention_sm_sweep",
+      "source": "memory_contention_sm_sweep/profile_memory_sweep_sm92_seed1.sqlite",
+      "source_bytes": 476999680,
+      "source_sha256": "b833b13b8c1c919d66333e2dcb1e340f2902ba77306be8b6abd5a862ad9dca44",
+      "tables": {
+        "CUPTI_ACTIVITY_KIND_GRAPH_TRACE": {
+          "compact": 14997,
+          "source": 14997
+        },
+        "CUPTI_ACTIVITY_KIND_KERNEL": {
+          "compact": 170813,
+          "source": 170813
+        },
+        "CUPTI_ACTIVITY_KIND_MEMCPY": {
+          "compact": 30007,
+          "source": 30007
+        },
+        "CUPTI_ACTIVITY_KIND_RUNTIME": {
+          "compact": 215817,
+          "source": 4609866
+        },
+        "NVTX_EVENTS": {
+          "compact": 90004,
+          "source": 4535075
+        },
+        "StringIds": {
+          "compact": 876,
+          "source": 876
+        }
+      }
+    },
+    {
+      "compact": "memory_contention_sm_sweep/profile_memory_sweep_sm94_seed1.sqlite",
+      "compact_bytes": 32235520,
+      "compact_sha256": "523db3f4eb89cb8d335620da619beb155e5eca96a7b98f84a209acb94b289ad0",
+      "elapsed_seconds": 17.295,
+      "family": "memory_contention_sm_sweep",
+      "source": "memory_contention_sm_sweep/profile_memory_sweep_sm94_seed1.sqlite",
+      "source_bytes": 476999680,
+      "source_sha256": "6e1343d71ba5daa3f49cfc37341c55a46bef1705fd4f28dbf7bd890848252791",
+      "tables": {
+        "CUPTI_ACTIVITY_KIND_GRAPH_TRACE": {
+          "compact": 14997,
+          "source": 14997
+        },
+        "CUPTI_ACTIVITY_KIND_KERNEL": {
+          "compact": 170813,
+          "source": 170813
+        },
+        "CUPTI_ACTIVITY_KIND_MEMCPY": {
+          "compact": 30007,
+          "source": 30007
+        },
+        "CUPTI_ACTIVITY_KIND_RUNTIME": {
+          "compact": 215817,
+          "source": 4609866
+        },
+        "NVTX_EVENTS": {
+          "compact": 90004,
+          "source": 4535075
+        },
+        "StringIds": {
+          "compact": 876,
+          "source": 876
+        }
+      }
+    },
+    {
+      "compact": "memory_contention_sm_sweep/profile_memory_sweep_sm96_seed1.sqlite",
+      "compact_bytes": 32235520,
+      "compact_sha256": "6c3e11f481de52fb58d5538a586f4a64856e4b6c1bdc29cacd66e41d1a92b0c7",
+      "elapsed_seconds": 17.014,
+      "family": "memory_contention_sm_sweep",
+      "source": "memory_contention_sm_sweep/profile_memory_sweep_sm96_seed1.sqlite",
+      "source_bytes": 476999680,
+      "source_sha256": "f9eb3b20569bae9c38a2a0636169be2c99874e42242b443305af4424d0397355",
+      "tables": {
+        "CUPTI_ACTIVITY_KIND_GRAPH_TRACE": {
+          "compact": 14997,
+          "source": 14997
+        },
+        "CUPTI_ACTIVITY_KIND_KERNEL": {
+          "compact": 170813,
+          "source": 170813
+        },
+        "CUPTI_ACTIVITY_KIND_MEMCPY": {
+          "compact": 30007,
+          "source": 30007
+        },
+        "CUPTI_ACTIVITY_KIND_RUNTIME": {
+          "compact": 215817,
+          "source": 4609866
+        },
+        "NVTX_EVENTS": {
+          "compact": 90004,
+          "source": 4535075
+        },
+        "StringIds": {
+          "compact": 876,
+          "source": 876
+        }
+      }
+    },
+    {
+      "compact": "memory_contention_sm_sweep/profile_memory_sweep_sm98_seed1.sqlite",
+      "compact_bytes": 32235520,
+      "compact_sha256": "8da1f3e0a04fcaae2b97b37715800d030c65f7b3f9f81268c9808d056169589d",
+      "elapsed_seconds": 17.623,
+      "family": "memory_contention_sm_sweep",
+      "source": "memory_contention_sm_sweep/profile_memory_sweep_sm98_seed1.sqlite",
+      "source_bytes": 476999680,
+      "source_sha256": "a0e6791e978745151b8d031d35f8d57b4edb8350fde0ac6fb9d37622e06f0342",
+      "tables": {
+        "CUPTI_ACTIVITY_KIND_GRAPH_TRACE": {
+          "compact": 14997,
+          "source": 14997
+        },
+        "CUPTI_ACTIVITY_KIND_KERNEL": {
+          "compact": 170813,
+          "source": 170813
+        },
+        "CUPTI_ACTIVITY_KIND_MEMCPY": {
+          "compact": 30007,
+          "source": 30007
+        },
+        "CUPTI_ACTIVITY_KIND_RUNTIME": {
+          "compact": 215817,
+          "source": 4609866
+        },
+        "NVTX_EVENTS": {
+          "compact": 90004,
+          "source": 4535075
+        },
+        "StringIds": {
+          "compact": 876,
+          "source": 876
+        }
+      }
+    },
+    {
+      "compact": "random_offset_cpu/profile_random_offset_event_nGC_seed0.sqlite",
+      "compact_bytes": 620781568,
+      "compact_sha256": "ee9ff38ee2f406347a184c3ff4ea62680c62a54a717c0fe46a87418342d248d2",
+      "elapsed_seconds": 25.558,
+      "family": "random_offset_cpu",
+      "source": "random_offset_cpu/profile_random_offset_event_nGC_seed0.sqlite",
+      "source_bytes": 1464692736,
+      "source_sha256": "9da6d96151a980fe161b48d78b3ef2c95063dd1391d07aa4f053c5e0c2955450",
+      "tables": {
+        "CUPTI_ACTIVITY_KIND_GRAPH_TRACE": {
+          "compact": 44997,
+          "source": 44997
+        },
+        "CUPTI_ACTIVITY_KIND_RUNTIME": {
+          "compact": 12430072,
+          "source": 12486979
+        },
+        "NVTX_EVENTS": {
+          "compact": 792131,
+          "source": 14127234
+        },
+        "StringIds": {
+          "compact": 914,
+          "source": 914
+        }
+      }
+    },
+    {
+      "compact": "random_offset_cpu/profile_reference_greedy_nGC_seed0.sqlite",
+      "compact_bytes": 23269376,
+      "compact_sha256": "cfac1f441b9c98fec5b8b51ec22960c970e6f4540a53e2eb2afcb11fc2b29b8f",
+      "elapsed_seconds": 11.232,
+      "family": "random_offset_cpu",
+      "source": "random_offset_cpu/profile_reference_greedy_nGC_seed0.sqlite",
+      "source_bytes": 1204416512,
+      "source_sha256": "befcf30955f55cff2a4da78fa47d200c1793d4fefdd321225f4c9ff5ec15b3a4",
+      "tables": {
+        "CUPTI_ACTIVITY_KIND_GRAPH_TRACE": {
+          "compact": 38979,
+          "source": 38979
+        },
+        "CUPTI_ACTIVITY_KIND_RUNTIME": {
+          "compact": 0,
+          "source": 10822977
+        },
+        "NVTX_EVENTS": {
+          "compact": 234001,
+          "source": 11791103
+        },
+        "StringIds": {
+          "compact": 903,
+          "source": 903
+        }
+      }
+    },
+    {
+      "compact": "revised_final_partition/profile_paper_event_pGC_memory_contention_seed1.sqlite",
+      "compact_bytes": 794624,
+      "compact_sha256": "be8c8d200b86d4ba334e82b2333cd7ee2ebae78a50d482edbf77983b17586c93",
+      "elapsed_seconds": 12.311,
+      "family": "revised_final_partition",
+      "source": "revised_final_partition/profile_paper_event_pGC_memory_contention_seed1.sqlite",
+      "source_bytes": 465145856,
+      "source_sha256": "30ed3db5d8a92f36349ca82a53bd5159dc2169c28a8b17d868fd690604a6f153",
+      "tables": {
+        "NVTX_EVENTS": {
+          "compact": 10001,
+          "source": 4495104
+        }
+      }
+    },
+    {
+      "compact": "revised_final_partition/profile_paper_event_pGC_memory_contention_seed2.sqlite",
+      "compact_bytes": 794624,
+      "compact_sha256": "0756401ce55835fddf40d5461c95b54e38538c683a9c088e2e39d0b7d50e3efb",
+      "elapsed_seconds": 12.357,
+      "family": "revised_final_partition",
+      "source": "revised_final_partition/profile_paper_event_pGC_memory_contention_seed2.sqlite",
+      "source_bytes": 465203200,
+      "source_sha256": "f271d1761392c73a4219c75b000565120b011b6b43422f0cada40a983f1f0333",
+      "tables": {
+        "NVTX_EVENTS": {
+          "compact": 10001,
+          "source": 4495104
+        }
+      }
+    },
+    {
+      "compact": "revised_final_partition/profile_paper_event_pGC_memory_contention_seed3.sqlite",
+      "compact_bytes": 794624,
+      "compact_sha256": "47b465e607cdd71b875548a1a1bd931366573e89859aa7ece0c23af74757c186",
+      "elapsed_seconds": 11.886,
+      "family": "revised_final_partition",
+      "source": "revised_final_partition/profile_paper_event_pGC_memory_contention_seed3.sqlite",
+      "source_bytes": 465137664,
+      "source_sha256": "8a390c69afcb1df52635de80b58ed7f34aa49db96570f741507846748c9501af",
+      "tables": {
+        "NVTX_EVENTS": {
+          "compact": 10001,
+          "source": 4495104
+        }
+      }
+    },
+    {
+      "compact": "submitted_final_partition/profile_paper_event_nGC_seed1.sqlite",
+      "compact_bytes": 794624,
+      "compact_sha256": "c826325e93d02a033e83d598d767640f8f8c554bab0716eed18acfa589f7c4c9",
+      "elapsed_seconds": 11.609,
+      "family": "submitted_final_partition",
+      "source": "submitted_final_partition/profile_paper_event_nGC_seed1.sqlite",
+      "source_bytes": 464691200,
+      "source_sha256": "af488b1e7f77129131c5b9985dcbb4f613f2df93109f72ebbc3a641d038461c3",
+      "tables": {
+        "NVTX_EVENTS": {
+          "compact": 10001,
+          "source": 4495104
+        }
+      }
+    },
+    {
+      "compact": "submitted_final_partition/profile_paper_event_nGC_seed2.sqlite",
+      "compact_bytes": 794624,
+      "compact_sha256": "92ee8be7731a80bbf9c95265d37424b7c475babf580206d86fc61f4a78205634",
+      "elapsed_seconds": 12.159,
+      "family": "submitted_final_partition",
+      "source": "submitted_final_partition/profile_paper_event_nGC_seed2.sqlite",
+      "source_bytes": 464756736,
+      "source_sha256": "f01da8a23e4f9e2f5b66a9936f828b830cc72057ff50543d6218e62f5dc99738",
+      "tables": {
+        "NVTX_EVENTS": {
+          "compact": 10001,
+          "source": 4495104
+        }
+      }
+    },
+    {
+      "compact": "submitted_final_partition/profile_paper_event_nGC_seed3.sqlite",
+      "compact_bytes": 794624,
+      "compact_sha256": "19d9a8cc15e39e785bc39919043e8d3b337d0b411ec0951b9acd16f93198fac3",
+      "elapsed_seconds": 12.169,
+      "family": "submitted_final_partition",
+      "source": "submitted_final_partition/profile_paper_event_nGC_seed3.sqlite",
+      "source_bytes": 464838656,
+      "source_sha256": "8609a5aacb558568566ea666a1c4e10c8dc5c0513305a773e654d6295520f8d5",
+      "tables": {
+        "NVTX_EVENTS": {
+          "compact": 10001,
+          "source": 4495104
+        }
+      }
+    },
+    {
+      "compact": "submitted_final_partition/profile_paper_event_pGC_alg_v2_seed1.sqlite",
+      "compact_bytes": 794624,
+      "compact_sha256": "5d7a87a764867c5dbe315c02bfae7518f30c952057b96fccbcc7f188dabe83c9",
+      "elapsed_seconds": 12.247,
+      "family": "submitted_final_partition",
+      "source": "submitted_final_partition/profile_paper_event_pGC_alg_v2_seed1.sqlite",
+      "source_bytes": 465240064,
+      "source_sha256": "c23821b99a746274f00dd824106aa0c4f4c7a4d52754280ac96c53b1d68cef69",
+      "tables": {
+        "NVTX_EVENTS": {
+          "compact": 10001,
+          "source": 4495104
+        }
+      }
+    },
+    {
+      "compact": "submitted_final_partition/profile_paper_event_pGC_alg_v2_seed2.sqlite",
+      "compact_bytes": 794624,
+      "compact_sha256": "9a58c641f3d32781ff2713b353b920b32837af5000db69995b8a521095e38061",
+      "elapsed_seconds": 12.364,
+      "family": "submitted_final_partition",
+      "source": "submitted_final_partition/profile_paper_event_pGC_alg_v2_seed2.sqlite",
+      "source_bytes": 465145856,
+      "source_sha256": "54db41aaca7fbdddecce729c93b57f15a830045d28bd92635c65152888902e6d",
+      "tables": {
+        "NVTX_EVENTS": {
+          "compact": 10001,
+          "source": 4495104
+        }
+      }
+    },
+    {
+      "compact": "submitted_final_partition/profile_paper_event_pGC_alg_v2_seed3.sqlite",
+      "compact_bytes": 794624,
+      "compact_sha256": "24080cc557e2bc64eb0cac6f8aaa6e4afac2963b151f0e9de67f7c61a2f6a61c",
+      "elapsed_seconds": 12.633,
+      "family": "submitted_final_partition",
+      "source": "submitted_final_partition/profile_paper_event_pGC_alg_v2_seed3.sqlite",
+      "source_bytes": 465137664,
+      "source_sha256": "7213ddeb2b6aa2e8f1cb03cc07127fe2b374789c775f3fbd82a7dc85d818046c",
+      "tables": {
+        "NVTX_EVENTS": {
+          "compact": 10001,
+          "source": 4495104
+        }
+      }
+    },
+    {
+      "compact": "submitted_final_partition/profile_paper_event_pGC_handpicked_seed1.sqlite",
+      "compact_bytes": 794624,
+      "compact_sha256": "7e661ae9c4073fb961c3f5b907b40e35edee79e0dd6b1e6c3e4877658713396f",
+      "elapsed_seconds": 12.619,
+      "family": "submitted_final_partition",
+      "source": "submitted_final_partition/profile_paper_event_pGC_handpicked_seed1.sqlite",
+      "source_bytes": 464973824,
+      "source_sha256": "deef3e27158513e95ba93262b7a2403541f805c4701a79f56bbcf43dd7bf5af3",
+      "tables": {
+        "NVTX_EVENTS": {
+          "compact": 10001,
+          "source": 4495104
+        }
+      }
+    },
+    {
+      "compact": "submitted_final_partition/profile_paper_event_pGC_handpicked_seed2.sqlite",
+      "compact_bytes": 794624,
+      "compact_sha256": "b6d37e0a4149aecf30cf4d12e40f6925b7e804602b1b66c1b45cf2365b7e113a",
+      "elapsed_seconds": 12.576,
+      "family": "submitted_final_partition",
+      "source": "submitted_final_partition/profile_paper_event_pGC_handpicked_seed2.sqlite",
+      "source_bytes": 464891904,
+      "source_sha256": "8ff426124cc6da8eafec60bf287b20aa52f31ef58b21c8464a77b86490b945e2",
+      "tables": {
+        "NVTX_EVENTS": {
+          "compact": 10001,
+          "source": 4495104
+        }
+      }
+    },
+    {
+      "compact": "submitted_final_partition/profile_paper_event_pGC_handpicked_seed3.sqlite",
+      "compact_bytes": 794624,
+      "compact_sha256": "8fb536b07da82f247a7edeb2b09200c89a5f93b34d9df64949a58094d7f1eb81",
+      "elapsed_seconds": 12.388,
+      "family": "submitted_final_partition",
+      "source": "submitted_final_partition/profile_paper_event_pGC_handpicked_seed3.sqlite",
+      "source_bytes": 464990208,
+      "source_sha256": "87018b918881da269de363a88f0b8770c088f3b11802dcb2679ff4666265a4f7",
+      "tables": {
+        "NVTX_EVENTS": {
+          "compact": 10001,
+          "source": 4495104
+        }
+      }
+    },
+    {
+      "compact": "zero_offset_cpu/profile_lockstep_event_nGC_seed0.sqlite",
+      "compact_bytes": 125571072,
+      "compact_sha256": "bda2f17f34540554f2e8e7c97b9bf4f50fd6eb5b5c28bc08b71107d2fd41ea97",
+      "elapsed_seconds": 16.422,
+      "family": "zero_offset_cpu",
+      "source": "zero_offset_cpu/profile_lockstep_event_nGC_seed0.sqlite",
+      "source_bytes": 465752064,
+      "source_sha256": "7cc20952a40ea886032b86f42b421ed3c3d8b149e88751c21f8770f7009869fb",
+      "tables": {
+        "CUPTI_ACTIVITY_KIND_RUNTIME": {
+          "compact": 2970529,
+          "source": 4181983
+        },
+        "NVTX_EVENTS": {
+          "compact": 50001,
+          "source": 4495104
+        },
+        "StringIds": {
+          "compact": 874,
+          "source": 874
+        }
+      }
+    },
+    {
+      "compact": "zero_offset_cpu/profile_lockstep_event_nGC_seed1.sqlite",
+      "compact_bytes": 125562880,
+      "compact_sha256": "d1d30f216b3925bf07f03c648792dec9a2c6f6c112af1e7f70a97d9f2f7c56f5",
+      "elapsed_seconds": 16.593,
+      "family": "zero_offset_cpu",
+      "source": "zero_offset_cpu/profile_lockstep_event_nGC_seed1.sqlite",
+      "source_bytes": 465727488,
+      "source_sha256": "97bfdffcd7212772985779c1e22b0fae9c41f2626df9e75516b3cfbd0cb9e50d",
+      "tables": {
+        "CUPTI_ACTIVITY_KIND_RUNTIME": {
+          "compact": 2970529,
+          "source": 4181983
+        },
+        "NVTX_EVENTS": {
+          "compact": 50001,
+          "source": 4495104
+        },
+        "StringIds": {
+          "compact": 874,
+          "source": 874
+        }
+      }
+    },
+    {
+      "compact": "zero_offset_cpu/profile_lockstep_event_nGC_seed2.sqlite",
+      "compact_bytes": 125566976,
+      "compact_sha256": "e13fa47905af3caeb08f960454407fc4829de94d79d02d04af5f26d844cdf6c8",
+      "elapsed_seconds": 16.996,
+      "family": "zero_offset_cpu",
+      "source": "zero_offset_cpu/profile_lockstep_event_nGC_seed2.sqlite",
+      "source_bytes": 465731584,
+      "source_sha256": "8527f8115bdd79bab0af7d212490d7d8aa1ec827ea9af5c5c7ea1df6bb00adfd",
+      "tables": {
+        "CUPTI_ACTIVITY_KIND_RUNTIME": {
+          "compact": 2970529,
+          "source": 4181983
+        },
+        "NVTX_EVENTS": {
+          "compact": 50001,
+          "source": 4495104
+        },
+        "StringIds": {
+          "compact": 874,
+          "source": 874
+        }
+      }
+    },
+    {
+      "compact": "zero_offset_cpu/profile_reference_greedy_nGC_seed0.sqlite",
+      "compact_bytes": 125603840,
+      "compact_sha256": "c75635cb0cd33b1faf92ce62aba72d1dbd4baede49db68db75b86fb494d8a9eb",
+      "elapsed_seconds": 17.005,
+      "family": "zero_offset_cpu",
+      "source": "zero_offset_cpu/profile_reference_greedy_nGC_seed0.sqlite",
+      "source_bytes": 465973248,
+      "source_sha256": "2bb50a6d0ee0dc1e9a4b5bc047925fc8d16839ab1ad47dd4f780a62d3cb4c821",
+      "tables": {
+        "CUPTI_ACTIVITY_KIND_RUNTIME": {
+          "compact": 2969982,
+          "source": 4181972
+        },
+        "NVTX_EVENTS": {
+          "compact": 50001,
+          "source": 4495103
+        },
+        "StringIds": {
+          "compact": 864,
+          "source": 864
+        }
+      }
+    },
+    {
+      "compact": "zero_offset_cpu/profile_reference_greedy_nGC_seed1.sqlite",
+      "compact_bytes": 125595648,
+      "compact_sha256": "3e4e3e9ac25bdfaaf36ad7d585af3d9b8c8220876f035579c7816995769e934e",
+      "elapsed_seconds": 17.319,
+      "family": "zero_offset_cpu",
+      "source": "zero_offset_cpu/profile_reference_greedy_nGC_seed1.sqlite",
+      "source_bytes": 465960960,
+      "source_sha256": "7bb6c1931f1e1c406e58809c89699b2ac8cbbcffdb725690561111f42c252fca",
+      "tables": {
+        "CUPTI_ACTIVITY_KIND_RUNTIME": {
+          "compact": 2969982,
+          "source": 4181972
+        },
+        "NVTX_EVENTS": {
+          "compact": 50001,
+          "source": 4495103
+        },
+        "StringIds": {
+          "compact": 862,
+          "source": 862
+        }
+      }
+    },
+    {
+      "compact": "zero_offset_cpu/profile_reference_greedy_nGC_seed2.sqlite",
+      "compact_bytes": 125595648,
+      "compact_sha256": "05f7b3960a0c3749c0f1ea2cbe68350ea7bf208e582432805adeb52ab1d3b383",
+      "elapsed_seconds": 16.519,
+      "family": "zero_offset_cpu",
+      "source": "zero_offset_cpu/profile_reference_greedy_nGC_seed2.sqlite",
+      "source_bytes": 465883136,
+      "source_sha256": "5439e64181ed6798a7ff23ac1d923947809acf55383479f6b0ddd363c076d26a",
+      "tables": {
+        "CUPTI_ACTIVITY_KIND_RUNTIME": {
+          "compact": 2969982,
+          "source": 4181972
+        },
+        "NVTX_EVENTS": {
+          "compact": 50001,
+          "source": 4495103
+        },
+        "StringIds": {
+          "compact": 862,
+          "source": 862
+        }
+      }
+    }
+  ],
+  "reduction_ratio": 14.026944813290063,
+  "source_bytes": 67239878656
+}

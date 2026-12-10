@@ -1,0 +1,27 @@
+{
+  "dataset": "compact-sqlite-v1",
+  "files": [
+    {
+      "bytes": 620781568,
+      "kind": "sqlite",
+      "path": "profile_random_offset_event_nGC_seed0.sqlite",
+      "sha256": "ee9ff38ee2f406347a184c3ff4ea62680c62a54a717c0fe46a87418342d248d2"
+    },
+    {
+      "bytes": 23269376,
+      "kind": "sqlite",
+      "path": "profile_reference_greedy_nGC_seed0.sqlite",
+      "sha256": "cfac1f441b9c98fec5b8b51ec22960c970e6f4540a53e2eb2afcb11fc2b29b8f"
+    }
+  ],
+  "frames_by_profile": {
+    "profile_random_offset_event_nGC_seed0.sqlite": 15000,
+    "profile_reference_greedy_nGC_seed0.sqlite": 13000
+  },
+  "profile_pairs": 2,
+  "raw_kinds": [
+    "sqlite"
+  ],
+  "schema": 2,
+  "total_bytes": 644050944
+}

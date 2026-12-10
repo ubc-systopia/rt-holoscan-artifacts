@@ -1,0 +1,10 @@
+.venv/
+data/
+results/
+rtss2026-compact-data-v1.tar.zst
+HARDWARE_STRESS_TEST.local.md
+inputs/figure_8_fresh_100/
+__pycache__/
+*.pyc
+/tests/
+.DS_Store

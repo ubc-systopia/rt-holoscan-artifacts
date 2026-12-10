@@ -1,0 +1,27 @@
+%YAML 1.2
+# microbench_app — default smoke-test config.
+# 5-op fan-in DAG: Source → {Mid1, Mid2, Mid3} → Sink. nGC by default.
+# Override scheduler via HOLOSCAN_SCHEDULER=event_based (5 worker threads).
+---
+
+# Source emits this many frames, then the pipeline drains and exits cleanly
+# (no shutdown timeout). The Source op has a CountCondition attached.
+replayer_count: 100
+
+# Green Context: disabled by default (nGC). For pGC, flip this and fill
+# policy.operator_groups below. GC_SWEEP_GROUPS env var also forces GC on.
+gc_disabled: true
+
+policy:
+  group_size: 2
+  # For pGC: keys are operator names (Source, Mid1, Mid2, Mid3, Sink), values
+  # are groups (SMs = groups * group_size). Empty means nGC (gc_disabled: true).
+  operator_groups: {}
+
+scheduler:
+  # 5 worker threads — one per operator (Source + 3 Mids + Sink).
+  # EventBasedScheduler maxes out around 8 on this hardware; 5 is comfortable.
+  worker_thread_number: 5
+  check_recession_period_ms: 0
+  stop_on_deadlock: true
+  stop_on_deadlock_timeout: 500

@@ -1,0 +1,39 @@
+{
+  "files": [
+    {
+      "bytes": 524525591,
+      "kind": "nsys-rep",
+      "path": "profile_random_offset_event_nGC_seed0.nsys-rep",
+      "sha256": "ede71e5986043023bde18ec5c0c43f5b4c5380d13c3d682f6a76efbf42013c65"
+    },
+    {
+      "bytes": 1464692736,
+      "kind": "sqlite",
+      "path": "profile_random_offset_event_nGC_seed0.sqlite",
+      "sha256": "9da6d96151a980fe161b48d78b3ef2c95063dd1391d07aa4f053c5e0c2955450"
+    },
+    {
+      "bytes": 402779770,
+      "kind": "nsys-rep",
+      "path": "profile_reference_greedy_nGC_seed0.nsys-rep",
+      "sha256": "758eb94bf8e086f532ae1072ef42a644f43988200d81a6c9a9f763bca8469cfe"
+    },
+    {
+      "bytes": 1204416512,
+      "kind": "sqlite",
+      "path": "profile_reference_greedy_nGC_seed0.sqlite",
+      "sha256": "befcf30955f55cff2a4da78fa47d200c1793d4fefdd321225f4c9ff5ec15b3a4"
+    }
+  ],
+  "frames_by_profile": {
+    "profile_random_offset_event_nGC_seed0.sqlite": 15000,
+    "profile_reference_greedy_nGC_seed0.sqlite": 13000
+  },
+  "profile_pairs": 2,
+  "raw_kinds": [
+    "sqlite",
+    "nsys-rep"
+  ],
+  "schema": 2,
+  "total_bytes": 3596414609
+}
